@@ -1,0 +1,29 @@
+article: '2000011841'
+lock-data: false
+data:
+- series: Bibi & Tina
+  series-id: bibi-tina
+  episode: 'Folge 126: Vorweihnachtschaos'
+  release: 1795996800
+  language: de-de
+  category: audio-play
+  runtime: 3114
+  age: 5
+  origin: tunes
+  image: https://cdn.tonies.de/o/images/1_b076da1d29c727d9c5f82b7035d30e85111578d63f12baaa331ee923/3_xHvmV.m4HF77CYr7/bibi_tina_126_folge_126__vorweihnachtschaos_530x530.jpg
+  sample: https://cdn.tonies.de/o/audio_samples/fd3571c320df2f4e5c5a41b780d4da3079bc99625be5c0365f310541/4033694221266_audiosample.mp3
+  web: https://tonies.com/de-de/audio-content/bibi-tina/bibi-tina-folge-126-vorweihnachtschaos/
+  shop-id: c19d5865-5182-47e8-8fb3-6ed5178311ba
+  track-desc:
+  - Kapitel 1
+  - Kapitel 2
+  - Kapitel 3
+  - Kapitel 4
+  - Kapitel 5
+  - Kapitel 6
+  - Kapitel 7
+  - Kapitel 8
+  - Kapitel 9
+  - Kapitel 10
+  - Kapitel 11
+  ids: []
