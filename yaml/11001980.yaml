@@ -25,9 +25,4 @@ data:
   - Interlude
   - Le petit paresseux
   - Conclusion
-  ids:
-  - audio-id: 1651572965
-    hash: fc342921708e0d3d2d9e034cbcf3d068042b5ebc
-    size: 31995853
-    tracks: 10
-    confidence: 0
+  ids: []
