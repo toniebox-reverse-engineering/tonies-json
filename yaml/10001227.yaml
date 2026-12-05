@@ -15,4 +15,9 @@ data:
   web: https://us.tonies.com/products/roald-dahl-revolting-rhymes-tonie
   shop-id: '8041066135703'
   track-desc: []
-  ids: []
+  ids:
+  - audio-id: 1732055509
+    hash: 7d97321c7209735eeb457d2fb3f17f6163997cf0
+    size: 45356523
+    tracks: 15
+    confidence: 1
