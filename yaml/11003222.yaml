@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sofia-the-First-11003222-PLPTB2MainImageTransparent.png?v=1786982833
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0901/3018/6550/files/Disney_Sofia_the_First_Audio_Sample.mp3?v=1787067703
   web: https://us.tonies.com/products/sofia-the-first-royal-magic-tonie
   shop-id: '9685640708247'
-  track-desc: []
+  track-desc:
+  - 'Sofia the First: Royal Magic Theme (song)'
+  - Time to Shine (song)
+  - My Castle Home (song)
+  - We’re Royal Heroes (song)
+  - 'Sofia the First: Royal Magic Story'
   ids:
   - audio-id: 1787048898
     hash: 1e21d7d3d37aa9bd7d057beef91f8678a1aae544

@@ -11,10 +11,33 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Baby-Shark-10000939-PLPTB2MainImageTransparent.png?v=1784304497
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Baby_Shark_Audio_Sample.mp3?v=1783353882
   web: https://us.tonies.com/products/baby-shark-tonie
   shop-id: '9673283174551'
-  track-desc: []
+  track-desc:
+  - Baby Shark 🎵
+  - Baby Shark on the Bus 🎵
+  - Good Morning 🎵
+  - Shark Finger Family 🎵
+  - Baby Shark is Lost in the Forest 🎵
+  - Monkey Banana 🎵
+  - Shark 123 🎵
+  - Shark ABC 🎵
+  - Wacky Sharky Family 🎵
+  - Eensy Weensy Baby Spiders 🎵
+  - Where Did My Color Go 🎵
+  - Pirate Baby Shark 🎵
+  - I Love You Super-Duper 🎵
+  - S-H-A-R-K 🎵
+  - Have You Ever Seen Shark’s Tail 🎵
+  - Baby Shark Hiccup 🎵
+  - Boogers 🎵
+  - Wash Your Hands with Baby Shark 🎵
+  - Dust Your Worries Away 🎵
+  - I’m Really Really Angry 🎵
+  - If Sharks Are Happy 🎵
+  - Twinkle Twinkle Little Shark 🎵
+  - Baby Shark Lullaby 🎵
   ids:
   - audio-id: 1777888881
     hash: 91810df2578098f75015faaaa58db9b0239e4a6b

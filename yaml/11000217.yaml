@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cap_n-Dreambeard-11000217-PLPTB2MainImageTransparent.png?v=1774883274
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Calm__Cap_n_Dreambeard_Audio_Clip_1.mp3?v=1676504365
   web: https://us.tonies.com/products/calm-tonie-capn-dreambeard
   shop-id: '7926749724823'
-  track-desc: []
+  track-desc:
+  - Pirates Breath
+  - Stormy Seas
+  - Sleep Story
+  - Waves
   ids:
   - audio-id: 1670578830
     hash: 0d9baa8c937614f299e9ce7bd4847a9f9b081c3e

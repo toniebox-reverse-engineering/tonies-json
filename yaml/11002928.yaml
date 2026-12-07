@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mission-Akio-11002928-PLPTB2MainImageTransparent.png?v=1776779056
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Akio_S2_Audio_Sample.wav?v=1773256792
   web: https://us.tonies.com/products/lalalinos-mission-akio-tonie
   shop-id: '9488878796951'
-  track-desc: []
+  track-desc:
+  - Akio-Bot
+  - Akio's Way
+  - Sounds of the wild
+  - Truth Not to be Told
   ids:
   - audio-id: 1773670560
     hash: d6a39422d5021ff999c24074807463d8c1755143

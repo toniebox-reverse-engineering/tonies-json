@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Finding-Nemo-10000513-PLPTB2MainImageTransparent.png?v=1774883294
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Finding_Nemo_Medley_V2__mixdown.mp3?v=1597971034
   web: https://us.tonies.com/products/disney-pixar-finding-nemo-tonie
   shop-id: '5519143960727'
-  track-desc: []
+  track-desc:
+  - Sea Cruise 🎵
+  - Fish School 🎵
+  - Under the Waves 🎵
+  - Fishin’ Blues 🎵
+  - Finding Nemo
   ids:
   - audio-id: 1598255592
     hash: 9d7f408a08bab7eac5f933d559d4dde6256cd511

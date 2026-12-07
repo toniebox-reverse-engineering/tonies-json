@@ -11,10 +11,26 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Rabbit-10002104-PLPTB2MainImageTransparent.png?v=1774883300
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Rabbit_sample.mp3?v=1677514024
   web: https://us.tonies.com/products/sleepy-friends-classical-music-sleepy-rabbit-tonie
   shop-id: '7926741532823'
-  track-desc: []
+  track-desc:
+  - 'Robert Schumann: Träumerei (from Scenes from Childhood, Op. 15, No 7) 🎵'
+  - 'Johann Pachelbel: Canon in D Major P.37 🎵'
+  - 'Frédéric Chopin: Nocturne in E-Flat Major, Op. 9, No. 2 🎵'
+  - 'Johann Sebastian Bach: Air (from Suite No. 3 in D Major, BWV 1068) 🎵'
+  - 'Wolfgang Amadeus Mozart: Eine kleine Nachtmusik (Serenade No. 13 for Strings
+    in G Major, K. 525) 🎵'
+  - 'Erik Satie: Gymnopédies 1-3 🎵'
+  - 'Claude Debussy: Clair de lune (from Suite bergamasque) 🎵'
+  - 'Pyotr Ilyich Tchaikovsky: VI. June, Barcarolle (from The Seasons, Op. 37a) 🎵'
+  - 'Ludwig van Beethoven: Für Elise 🎵'
+  - 'Edvard Grieg: At the Cradle (from Lyric Pieces, Op. 68) 🎵'
+  - 'Jules Massenet: Méditation 🎵'
+  - 'Wolfgang Amadeus Mozart: Piano Sonata No. 16 in C Major, K. 545 “Sonata facile”:
+    II. Andante 🎵'
+  - 'Camille Saint-Saëns: The Swan (from The Carnival of the Animals) 🎵'
+  - 'Johann Sebastian Bach: Arioso, Adagio in G (from Cantata BWV 156) 🎵'
   ids:
   - audio-id: 1673534137
     hash: 9fac5a685264aff9bea084cc201989e350fd7b11

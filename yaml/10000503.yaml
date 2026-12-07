@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Little-Mermaid-10000503-PLPTB2MainImageTransparent.png?v=1774883269
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Little_Mermaid_Medley_V2_mixdown.mp3?v=1597971035
   web: https://us.tonies.com/products/disney-little-mermaid-tonie
   shop-id: '5519197634711'
-  track-desc: []
+  track-desc:
+  - Part of Your World 🎵
+  - Under the Sea 🎵
+  - Kiss the Girl 🎵
+  - Poor Unfortunate Souls 🎵
+  - The Little Mermaid
   ids:
   - audio-id: 1597847986
     hash: d789bb9726d9f9b470ad7cf87473c5c4f8ae09e5

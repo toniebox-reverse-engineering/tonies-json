@@ -11,10 +11,46 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dino-Rockstars-11000624-PLPTB2MainImageTransparent.png?v=1790118613
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dino_Rockstars_sample.mp3?v=1790212255
   web: https://us.tonies.com/products/dino-rockstars-tonie
   shop-id: '9685640675479'
-  track-desc: []
+  track-desc:
+  - Intro to the Dino Rockstars
+  - Dino Rockstars Theme Song (song)
+  - Mel Introduces the Song
+  - The Dinosaur Stomp (song)
+  - That’s Not Real Music
+  - Metalsaurus Loud (song)
+  - Kicked Out of the Band
+  - The Way I Do (song)
+  - Meeting Frankie
+  - Frankie’s Music Shop (song)
+  - Sweet Time Travelin’ Guitar (song)
+  - OD the Bassist
+  - I Love Being a Coelophysis (song)
+  - Ahead of My Time (song)
+  - My Friends Are So Cool (song)
+  - Are We Missing Something?
+  - A Band Without Beats (song)
+  - We Need a Drummer
+  - I Was a Lonely Beast (song)
+  - Dean the Drummer
+  - Try Something New (song)
+  - The Band Is Complete
+  - Life Is Like a Wave (song)
+  - Blaze and Metalsaurus Return
+  - Ready 2 Rock (song)
+  - Let the Battle Begin
+  - Even Dinos Get Stage Fright (song)
+  - You Have to Trust Us
+  - That’s What Friends Do (song)
+  - Just Like My Dad
+  - Something Special (song)
+  - DRS Is Ready
+  - The Secret (song)
+  - The Winner
+  - Trust Your Fellow Dino (song)
+  - Outro & Dino Rockstars Theme (song)
   ids:
   - audio-id: 1791966435
     hash: b0920cb9aa81e02e7f24e22483dd74e95824ce85

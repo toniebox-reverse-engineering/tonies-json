@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Fireman-Sam-10000551-PLPTB2MainImageTransparent.png?v=1774883275
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Fireman_Sam_Sample.mp3?v=1701987280
   web: https://us.tonies.com/products/pontypandy-pack-fireman-sam-tonie
   shop-id: '8134366888087'
-  track-desc: []
+  track-desc:
+  - Wild Cheese Chase
+  - Troubled Waters
+  - Pontypandy Heatwave
+  - Pest in Show
+  - Garden Force
   ids:
   - audio-id: 1729893714
     hash: 7c6c107032b3099ebedcd6119b9067d1c3b3ce4f

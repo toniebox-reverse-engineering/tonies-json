@@ -11,10 +11,18 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alma-11000476-PLPTB2MainImageTransparent.png?v=1774883345
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alma_Audio_Sample_1.mp3?v=1727107604
   web: https://us.tonies.com/products/alma-tonie
   shop-id: '8517907742871'
-  track-desc: []
+  track-desc:
+  - Alma and How She Got Her Name (in english)
+  - Alma y Cómo Obtuvo Su Nombre (en español)
+  - Author's Note
+  - Esta soy yo 🎵
+  - Familia 🎵
+  - Casita 🎵
+  - Pajarito 🎵
+  - Translation Trivia Activity
   ids:
   - audio-id: 1728087478
     hash: 90a7b5d80a0175c0db215296ecdd8c0126c1c503

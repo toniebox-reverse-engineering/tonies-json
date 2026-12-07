@@ -11,10 +11,21 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Balto--Togo-11000213-PLPTB2MainImageTransparent.png?v=1786732213
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/AA_Balto_Togo_sample.mp3?v=1741792055
   web: https://us.tonies.com/products/balto-togo-tonie
   shop-id: '8614594379927'
-  track-desc: []
+  track-desc:
+  - Animal Adventures Theme Song 🎵
+  - Intro
+  - The Impossible
+  - Through the Storm
+  - The Hand-Off
+  - Balto's Pep Talk
+  - For Nome!
+  - The Polar Bear and the Runaway Sled
+  - Special Delivery
+  - Pawsome Adventures, Episode 1
+  - Animal Adventures
   ids:
   - audio-id: 1790758508
     hash: 38becbb7e19f989d6cee983b2bd52f83c932d4da

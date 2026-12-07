@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Learn-with-Peppa-11000263-PLPTB2MainImageTransparent.png?v=1774883296
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Learn_With_Peppa_Audio_Sample.mp3?v=1713367595
   web: https://us.tonies.com/products/peppa-pig-learn-with-peppa-tonie
   shop-id: '8143490744471'
-  track-desc: []
+  track-desc:
+  - All About Our World
+  - All About Emotions
+  - All About Community
+  - All About Being Creative
+  - All About My Body
   ids:
   - audio-id: 1712682319
     hash: 89b55db193bdb9bcd4ca13f1ec12f6e324b6fadf

@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Vanessa-Brantley-Newton-10002142-PLPTB2MainImageTransparent.png?v=1774883324
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Vanessa_Brantley_Newton_PDP_Sample.wav?v=1702915429
   web: https://us.tonies.com/products/vanessa-brantley-newton-tonie
   shop-id: '8134367019159'
-  track-desc: []
+  track-desc:
+  - Grandma's Purse
+  - Just Like Me
+  - Becoming Vanessa
+  - Nesting Dolls
   ids:
   - audio-id: 1704982760
     hash: e29fc2e169ecd9c212d0adbd6943bd086150a6c5

@@ -11,10 +11,22 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Story-Pirates-11000651-PLPTB2MainImageTransparent.png?v=1774883324
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PDP_StoryPirates.mp3?v=1745347138
   web: https://us.tonies.com/products/story-pirates-tonie
   shop-id: '8961020100759'
-  track-desc: []
+  track-desc:
+  - Backstroke Raptor 🎵
+  - A Girl With Superpowers 🎵
+  - All 8 Unicorns 🎵
+  - Humming 🎵
+  - Cats Sit On You 🎵
+  - The Music Trials (feat. Nick Blaemire) 🎵
+  - Driving Bumblebees 🎵
+  - Happy Fart Out Loud Day 🎵
+  - The Wizard Who Could Just Go Poof (feat. Lin-Manuel Miranda) 🎵
+  - Hedgie And The Cloud Kingdom (feat. Lili Cooper) 🎵
+  - Weird Sisters (feat. Stephanie Hsu and Monique Moses) 🎵
+  - A Perfect Horse 🎵
   ids:
   - audio-id: 1744998564
     hash: fb507a7bc1fbab3ca0b331c1cd0138c5b9e7e0cf

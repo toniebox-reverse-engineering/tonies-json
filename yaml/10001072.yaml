@@ -11,10 +11,15 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mickey-Clubhouse-10001072-PLPTB2MainImageTransparent.png?v=1779984675
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mickey_Mouse_Clubhouse_Audio_Sample_4.mp3?v=1778514892
   web: https://us.tonies.com/products/disney-mickey-mouse-clubhouse-tonie
   shop-id: '9614910652567'
-  track-desc: []
+  track-desc:
+  - Hot Dog! 🎵
+  - Me and My Pals 🎵
+  - Little Helper 🎵
+  - Mickey's Mail Mix-Up Story
+  - Martian Mickey's Clubhouse Story
   ids:
   - audio-id: 1778591622
     hash: 2aef0194dda579f48e7df1d9d33a74755c76a234

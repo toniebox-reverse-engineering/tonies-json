@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Toothless-11001960-PLPTB2MainImageTransparent.png?v=1774883298
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/HTTYD_-_Toothless_-_Audio_Sample.mp3?v=1760468182
   web: https://us.tonies.com/products/how-to-train-your-dragon-toothless-tonie
   shop-id: '9185415135383'
-  track-desc: []
+  track-desc:
+  - How to Start a Dragon Academy, Part 1
+  - How to Start a Dragon Academy, Part 2
+  - How to Trust Your Dragon
+  - How to Pick Your Dragon
   ids:
   - audio-id: 1761683374
     hash: cfb49bb3ae690b2d84cfa10c4db43b03db2d2298

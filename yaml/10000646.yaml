@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Owlette-10000646-PLPTB2MainImageTransparent.png?v=1774883272
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PJ_Masks_Owlette_sample_2463a169-cef8-4c5f-981b-b229ed38e8f8.mp3?v=1661290574
   web: https://us.tonies.com/products/pj-masks-owlette-tonie
   shop-id: '7745044775063'
-  track-desc: []
+  track-desc:
+  - PJ Masks Theme Song 🎵
+  - Best Friends Forever
+  - Asteroid Accident
+  - Owlette, the Pirate Queen
+  - Hey Hey Owlette 🎵
   ids:
   - audio-id: 1731457890
     hash: 8d338dd6962f5a6b1ebdbf51ea2a743a84db031c

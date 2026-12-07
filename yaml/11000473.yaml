@@ -15,10 +15,15 @@ data:
   web: https://tonies.com/en-gb/tonies/moshi/chirpy/
   shop-id: fcc84f03-d079-4668-a90e-fe0e5c4ee414
   track-desc:
-  - 'STORY: Chirpy and the Calming Cuckoo Crew'
-  - 'MEDITATION: Chirpy''s Happy Thoughts'
-  - 'MEDITATION: Rise and Shine with Chirpy'
-  - 'INSTRUMENTAL: Franzipan Farm Birdsong'
+  - 'STORY: Chirpy and the Calming Cuckoo Crew Part 1'
+  - 'STORY: Chirpy and the Calming Cuckoo Crew Part 2'
+  - 'STORY: Chirpy and the Calming Cuckoo Crew Part 3'
+  - 'MEDITATION: Chirpy''s Happy Thoughts Part 1'
+  - 'MEDITATION: Chirpy''s Happy Thoughts Part 2'
+  - 'MEDITATION: Rise And Shine With Chirpy'
+  - 'INSTRUMENTAL: Franzipan Farm Birdsong Part 1'
+  - 'INSTRUMENTAL: Franzipan Farm Birdsong Part 2'
+  - 'INSTRUMENTAL: Franzipan Farm Birdsong Part 3'
   ids:
   - audio-id: 1784547263
     hash: c8b50091ead6410098af92fc0ef60f17180f362e

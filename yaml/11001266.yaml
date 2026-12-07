@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/MerCat-11001266-PLPTB2MainImageTransparent.png?v=1774883307
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gabby_s_Dollhouse__Mercat_Audio_Sample.mp3?v=1760374721
   web: https://us.tonies.com/products/gabbys-dollhouse-mercat-tonie
   shop-id: '9185415233687'
-  track-desc: []
+  track-desc:
+  - Meet Mercat
+  - 'Episode 1: Gabby, I Shrunk the Kitties!'
+  - Spa Science Song
+  - 'Episode 2: Pete the Polar Bear'
   ids:
   - audio-id: 1759960562
     hash: f30ac0eda434c11dd277c0b3b428c35fd4e3db7f

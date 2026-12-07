@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Black-Panther-10001241-PLPTB2MainImageTransparent.png?v=1774883293
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Black_Panther_audio_sample.mp3?v=1709828428
   web: https://us.tonies.com/products/marvel-spidey-his-amazing-friends-black-panther-tonie
   shop-id: '8220488302743'
-  track-desc: []
+  track-desc:
+  - Marvel's Spidey and His Amazing Friends Theme Song 🎵
+  - Webs Up 🎵
+  - Spideys Don't Give Up 🎵
+  - Marvel’s Spidey and His Amazing Friends – Going Green Story
   ids:
   - audio-id: 1791975567
     hash: 4f04c9b92c7a96e40e8f91e6c4460d0551ef7b66

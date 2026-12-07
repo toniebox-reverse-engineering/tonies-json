@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Animal-World_-Record-Breakers-11000881-PLPTB2MainImageTransparent.png?v=1775052474
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Clever_Tonies_Animal_World_Record_Breakers_Audio_Sample_mixdown.mp3?v=1718722937
   web: https://us.tonies.com/products/clever-tonies-set-animal-world-record-breakers
   shop-id: '8134563168407'
-  track-desc: []
+  track-desc:
+  - Slowpokes and Speedsters
+  - Beasts and Brainiacs
+  - Mini Marvels and Towering Titans
+  - Charmers and Creeps
   ids:
   - audio-id: 1739269729
     hash: e44fdab918d00d14bb10d5a0a56c0742fc9ebbed

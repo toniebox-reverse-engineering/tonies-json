@@ -11,10 +11,32 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Raffi-10000772-PLPTB2MainImageTransparent.png?v=1775562906
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Raffi_sample.mp3?v=1770068822
   web: https://us.tonies.com/products/raffi-tonie
   shop-id: '9485293912215'
-  track-desc: []
+  track-desc:
+  - Let's Play 🎵
+  - Kitchen Sing Sing 🎵
+  - Bananaphone 🎵
+  - Shake a Toe 🎵
+  - Shake My Sillies Out 🎵
+  - Willoughby Wallaby Woo 🎵
+  - Bumping Up and Down 🎵
+  - Down By the Bay 🎵
+  - Baby Beluga 🎵
+  - Biscuits in the Oven 🎵
+  - Bathtime 🎵
+  - Brush Your Teeth 🎵
+  - Mr. Sun 🎵
+  - Peanut Butter Sandwich 🎵
+  - The More We Get Together 🎵
+  - Owl Singalong 🎵
+  - De Colores 🎵
+  - Apples and Bananas 🎵
+  - Anansi 🎵
+  - Love Bug 🎵
+  - Rise and Shine 🎵
+  - One Light, One Sun 🎵
   ids:
   - audio-id: 1769426126
     hash: da4eeda972c016f4436f0e65994ea58a6de3e263

@@ -11,10 +11,16 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Minnie-Mouse-10000655-PLPTB2MainImageTransparent.png?v=1774883304
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Minnie_Mouse_sample-2.mp3?v=1630083511
   web: https://us.tonies.com/products/disney-minnie-mouse-tonie
   shop-id: '7099444265111'
-  track-desc: []
+  track-desc:
+  - Minnie Mouse🎵
+  - Bake Sale 🎵
+  - Twinkle, Twinkle, Little Star, Baa, Baa, Black Sheep, ABCs 🎵
+  - Muffin Man 🎵
+  - Hey, Mickey 🎵
+  - When We Grow Up
   ids:
   - audio-id: 1628852934
     hash: 3cfce0d688d45c2dcf257cd5e5672fafc340e85e

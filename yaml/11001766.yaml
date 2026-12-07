@@ -11,14 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Crayola-Art-Adventures-11001766-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Crayola_Art_Adventures_Audio_Sample.wav?v=1756829124
   web: https://us.tonies.com/products/clever-tonies-set-crayola-art-adventures
   shop-id: '9165213663383'
   track-desc:
   - Places
   - Faces
-  - Sounds
   - Squiggles
+  - Sounds
   ids:
   - audio-id: 1758738686
     hash: b7976d1980bf7a2cbe165b5c7a44e8a5453b740e

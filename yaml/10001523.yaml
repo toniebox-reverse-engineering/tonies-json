@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/George-10001523-PLPTB2MainImageTransparent.png?v=1774883314
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peppa_Pig_George_audio_sample.mp3?v=1654638621
   web: https://us.tonies.com/products/peppa-pig-george-tonie
   shop-id: '7629784252567'
-  track-desc: []
+  track-desc:
+  - George's Dinosaur
+  - The Big Tale of Little Peppa
+  - The Biggest Muddy Puddle in the World
+  - Peppa's Circus
+  - Grampy Rabbit in Space
+  - Granny Pig's Perfume
+  - Mr Bull in a China Shop
+  - The Children's Fete
+  - The Sandpit
+  - Daddy Pig's Lost Keys
   ids:
   - audio-id: 1731447850
     hash: 4517008259e880aadba6939fc00ba67089bdc200

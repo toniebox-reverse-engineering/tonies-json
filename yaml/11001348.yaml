@@ -11,10 +11,11 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Whale-11001348-PLPTB2MainImageTransparent.png?v=1774883279
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Whale_Sample.mp3?v=1739983996
   web: https://us.tonies.com/products/sleepy-whale-tonie-lullabies-from-the-ocean-tonie
   shop-id: '8740305895575'
-  track-desc: []
+  track-desc:
+  - Lullabies from the Ocean 🎵
   ids:
   - audio-id: 1790758952
     hash: b54e9cc959327b9c3de8a6a598aeff86fea9d5ec

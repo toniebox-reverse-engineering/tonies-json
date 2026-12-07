@@ -2,9 +2,9 @@ article: '11000957'
 lock-data: false
 data:
 - series: Daniel Tiger
-  series-id: daniel-tiger
+  series-id: daniel-t-us
   episode: Daniel Tiger's Neighbourhood
-  release: 1750032000
+  release: 1750809600
   language: en-gb
   category: audio-play-songs
   runtime: 29

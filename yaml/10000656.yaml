@@ -11,10 +11,16 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Beauty--the-Beast-10000656-PLPTB2MainImageTransparent.png?v=1786732574
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Beauty_and_the_Beast_sample.mp3?v=1634143370
   web: https://us.tonies.com/products/disney-beauty-beast-tonie
   shop-id: '7219028885655'
-  track-desc: []
+  track-desc:
+  - Belle 🎵
+  - Gaston 🎵
+  - Be Our Guest 🎵
+  - Something There 🎵
+  - Beauty and the Beast 🎵
+  - Beauty and the Beast
   ids:
   - audio-id: 1730294463
     hash: bab2a6dd738b469cc32b1d45a03dca108a9f32ce

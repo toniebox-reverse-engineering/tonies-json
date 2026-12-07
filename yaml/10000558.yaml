@@ -11,10 +11,37 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Counting-Songs-10000558-PLPTB2MainImageTransparent.png?v=1774883288
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Counting_Medley_V4.mp3?v=1598277271
   web: https://us.tonies.com/products/counting-songs-tonie
   shop-id: '5519656485015'
-  track-desc: []
+  track-desc:
+  - 1, 2, 3, 4, 5 Once I Caught a Fish Alive 🎵
+  - Six Little Ducks 🎵
+  - Baa Baa Black Sheep 🎵
+  - Count With Me (Spanish Version) 🎵
+  - The Ants Go Marching 🎵
+  - Numbers Song 1 - 10 🎵
+  - Mrs O'Leary Cow 🎵
+  - Count With Me (French Version) 🎵
+  - Five Speckled Frogs 🎵
+  - Hickory Dickory Dock 🎵
+  - One Man Went to Mow 🎵
+  - Count With Me (German Version) 🎵
+  - Alice the Camel 🎵
+  - Seven Steps 🎵
+  - Head, Shoulders, Knees and Toes 🎵
+  - Count With Me (Mandarin Version) 🎵
+  - One Two Buckle My Shoe 🎵
+  - Numbers Song 1 - 20 🎵
+  - Over In The Meadow 🎵
+  - Count With Me (Arabic Version) 🎵
+  - This Old Man 🎵
+  - Ten in the Bed 🎵
+  - One Potato, Two Potato 🎵
+  - Count With Me (Tagalog Version) 🎵
+  - Three Blind Mice 🎵
+  - Numbers Song 10 - 100 🎵
+  - Ten Green Bottles 🎵
   ids:
   - audio-id: 1729946559
     hash: 0f823ae866c7ded149489aa476fc7ad6ce566e55

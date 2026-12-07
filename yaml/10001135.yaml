@@ -11,10 +11,21 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Brown-Bear-10001135-PLPTB2MainImageTransparent.png?v=1774883339
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Brown_Bear_and_Friends_Audio_Clip.mp3?v=1674241332
   web: https://us.tonies.com/products/brown-bear-friends-tonie
   shop-id: '7888456188055'
-  track-desc: []
+  track-desc:
+  - Brown Bear, Brown Bear, What Do You See?
+  - Polar Bear, Polar Bear, What Do You Hear?
+  - Panda Bear, Panda Bear, What Do You See?
+  - Baby Bear, Baby Bear What Do you See?
+  - Oso Pardo, Oso Pardo, ¿Qué Ves Ahí? (en español)
+  - Oso Polar, Oso Polar, ¿Qué Es Ese Ruido? (en español)
+  - Oso Panda, Oso Panda, ¿Qué Ves Ahí? (en español)
+  - Oso Bebé, Oso Bebé, ¿Qué Ves Ahí? (en español)
+  - Brown Bear, Brown Bear, What Do You See? (Read by Eric Carle)
+  - An Interview with Eric Carle
+  - A Conversation with Bill Martin Jr.
   ids:
   - audio-id: 1711377337
     hash: b9712da8ae917b2e5326cc171be5416fb96d3b3c

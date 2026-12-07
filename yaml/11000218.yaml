@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Nina-the-Red-Panda-11000218-PLPTB2MainImageTransparent.png?v=1774967460
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Conservation_Crew_-_Red_Panda_-_Audio_Clip.mp3?v=1684627562
   web: https://us.tonies.com/products/conservation-crew-nina-red-panda-tonie
   shop-id: '8008143700119'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Theme Song 🎵
+  - Flamingo Ballet
+  - The March of The Elephants
+  - Koala Calamity
+  - The Spirit of the Forest
   ids:
   - audio-id: 1732051519
     hash: f446284d7e0a940122c4b933083af592fbbb403a

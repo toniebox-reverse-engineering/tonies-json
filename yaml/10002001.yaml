@@ -11,10 +11,15 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/West-African-Tales-10002001-PLPTB2MainImageTransparent.png?v=1774883318
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/West_African_Tales_Audio_Clip.mp3?v=1674239603
   web: https://us.tonies.com/products/worldwide-tales-west-african-tales-tonie
   shop-id: '7907849568407'
-  track-desc: []
+  track-desc:
+  - Anansi and Thunder
+  - How The Tortoise Got Its Shell
+  - The Leopard and The Ram
+  - Why We See Ants Carrying Bundles as Big As Themselves
+  - King Chameleon and The Animals
   ids:
   - audio-id: 1727979690
     hash: 9b4b0df7a0215176f88a4235b53a0051558bb169

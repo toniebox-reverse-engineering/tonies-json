@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Inventions--Innovation-11000710-PLPTB2MainImageTransparent.png?v=1786730838
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tonies_Blocks_-_Inventions_Innovations_sample_Internet_d8e86d4b-449c-499e-a853-84b90e29c17b.mp3?v=1697573803
   web: https://us.tonies.com/products/clever-tonies-set-inventions-and-innovation
   shop-id: '8076775555223'
-  track-desc: []
+  track-desc:
+  - Printing Press
+  - Electricity
+  - Flight
+  - The Internet
   ids:
   - audio-id: 1739261703
     hash: eaea6c05e5bac352b3a6559b31af3b0b9fd48f57

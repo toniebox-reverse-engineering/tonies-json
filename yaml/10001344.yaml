@@ -11,10 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wonder-Woman-10001344-PLPTB2MainImageTransparent.png?v=1774883318
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wonder_Woman_audio_sample.mp3?v=1689619037
   web: https://us.tonies.com/products/dc-wonder-woman-tonie
   shop-id: '8032004931735'
-  track-desc: []
+  track-desc:
+  - Young Diana
+  - Ares
+  - Wonder Woman Training
+  - The Cheetah
+  - Wonder Woman Quiz
+  - Medusa
+  - Circe
   ids:
   - audio-id: 1688370316
     hash: 6f35ecc53663be0b03a514f450b817f5c8c3722a

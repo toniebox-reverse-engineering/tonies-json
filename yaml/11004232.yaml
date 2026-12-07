@@ -11,10 +11,33 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dorothy-The-Dinosaur-11004232-PLPTB2MainImageTransparent.png?v=1775562907
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Wiggles_Dororthy_Dinosaur_Sample.mp3?v=1771604827
   web: https://us.tonies.com/products/the-wiggles-dorothy-the-dinosaur-tonie
   shop-id: '9485293977751'
-  track-desc: []
+  track-desc:
+  - Hello from Dorothy
+  - Dorothy the Dinosaur 🎵
+  - Hot Potato 🎵
+  - Do the Propeller! 🎵
+  - Dance the Ooby Doo 🎵
+  - The Monkey Dance 🎵
+  - Hokey Pokey 🎵
+  - Bouncing Balls 🎵
+  - Banananana 🎵
+  - Dippy Do Dinosaur Dance 🎵
+  - Do the Wiggle Groove 🎵
+  - Swim Like A Fish 🎵
+  - Can You (Point Your Fingers and Do the Twist)? 🎵
+  - Do the Skeleton Scat! 🎵
+  - Friends of Dorothy The Dinosaur 🎵
+  - Get Ready To Wiggle 🎵
+  - Fruit Salad 🎵
+  - D.O.R.O.T.H.Y. (My Favourite Dinosaur) 🎵
+  - Ring a Ring a Rosie 🎵
+  - Dr. Knickerbocker 🎵
+  - Say the Dance, Do the Dance! 🎵
+  - Ready, Steady, Wiggle! 🎵
+  - Romp Bomp a Stomp 🎵
   ids:
   - audio-id: 1772446610
     hash: 29c9cf22b6b486204a1cc9b9c32410650c498735

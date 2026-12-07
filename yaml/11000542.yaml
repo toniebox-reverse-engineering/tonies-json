@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Miss-Piggy-11000542-PLPTB2MainImageTransparent.png?v=1774883333
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Miss_Piggy_Audio_Sample.mp3?v=1727118045
   web: https://us.tonies.com/products/miss-piggy-tonie
   shop-id: '8473936429207'
-  track-desc: []
+  track-desc:
+  - We're Doing A Sequel 🎵
+  - The Big House 🎵
+  - I'll Get You What You Want (Cockatoo in Malibu) 🎵
+  - Interrogation Song 🎵
+  - Something So Right 🎵
+  - Muppets Most Wanted
   ids:
   - audio-id: 1725993501
     hash: 13111f966bfb4969d471c1dd01bea6b99c91f73e

@@ -11,10 +11,18 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Xavier-Riddle-10001002-PLPTB2MainImageTransparent.png?v=1774883334
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Xavier_Riddle_Audio_Clip.mp3?v=1663611938
   web: https://us.tonies.com/products/xavier-riddle-tonie
   shop-id: '7695091630231'
-  track-desc: []
+  track-desc:
+  - 'Chapter 1: Arts'
+  - I am Tomioka Tessai
+  - I am Mary Shelley
+  - 'Chapter 2: Sports & Entertainment'
+  - I am Anna Pavlova
+  - I am Harry Houdini
+  - 'Chapter 3: Activism: Everyone Has a Story'
+  - I am Rosa Parks
   ids:
   - audio-id: 1731461505
     hash: 0f52092dbc2e60f9826ef743ebd22f824f4a4f86

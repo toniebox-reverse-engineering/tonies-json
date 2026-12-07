@@ -11,8 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Every-Body_s-Talkin_-11002210-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Every_Body_s_Talkin_PDP_Audio_Sample_1.mp3?v=1756922855
   web: https://us.tonies.com/products/clever-tonies-set-every-bodys-talkin
   shop-id: '9166229242007'
-  track-desc: []
+  track-desc:
+  - Nervous System
+  - Skeletal System
+  - Immune System
+  - Digestive System
   ids: []

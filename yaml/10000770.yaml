@@ -11,10 +11,58 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Beethoven_s-Wig-10000770-PLPTB2MainImageTransparent.png?v=1774883332
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/beethoven_s_wig_sample.mp3?v=1623784560
   web: https://us.tonies.com/products/beethovens-wig-tonie
   shop-id: '6897940005015'
-  track-desc: []
+  track-desc:
+  - Just For Elise (Fur Elise, Beethoven) 🎵
+  - Sing Verdi Very Loud (La donna è mobile, Verdi) 🎵
+  - It's The Same Every Verse (In the Hall of the Mountain King, Grieg) 🎵
+  - Wow What a Wedding Cake (The Wedding March, Mendelssohn) 🎵
+  - Beethoven's Wig (Symphony No. 5, Beethoven) 🎵
+  - Stuck in the Saddle Again (Light Cavalry Overture, Suppé) 🎵
+  - 'Musical B''s (Hungarian Dance #5, Brahms) 🎵'
+  - Bull In A China Shop (Toreador Song, Bizet) 🎵
+  - Play My Song (Work for Mandolin woO 44a, Beethoven) 🎵
+  - A Manly Man (Elephant from The Carnival of the Animals, Saint-Saëns) 🎵
+  - Take Me to Your Leader (Also sprach Zarathustra, Strauss) 🎵
+  - Chap in a Cap (Horn Concerto No. 4 in E flat, K. 495, Mozart) 🎵
+  - Beep Beep Beep (Moonlight Sonata, Beethoven) 🎵
+  - Oh No! (Maple Leaf Rag, Joplin) 🎵
+  - Midnight Snack (Habanera, Bizet) 🎵
+  - I Want My Diploma (Pomp and Circumstance, Elgar) 🎵
+  - 'Franz Liszt The Famous Pianist (Hungarian Rhapsody #2, Liszt) 🎵'
+  - Please Don’t Play Your Violin at Night (Eine Kleine Nachtmusik, Mozart) 🎵
+  - Hey Guitar Teacher (Bourrée, Bach) 🎵
+  - A Piano Is Stuck In The Door (The Entertainer, Joplin) 🎵
+  - Mozart Makes Kids Smart (Alla Turca, Mozart) 🎵
+  - Poor Uncle Joe (Funeral March, Chopin) 🎵
+  - La De Da Sonata (Sonata in C Major, Mozart) 🎵
+  - My Little Chicken (The Celebrated Chop Waltz, Alle) 🎵
+  - Fur Elise, Beethoven (Just For Elise) 🎵
+  - La donna è mobile, Verdi (Sing Verdi Very Loud) 🎵
+  - In the Hall of the Mountain King, Grieg (It's The Same Every Verse) 🎵
+  - The Wedding March, Mendelssohn (Wow What a Wedding Cake) 🎵
+  - Symphony No. 5, Beethoven (Beethoven's Wig) 🎵
+  - Light Cavalry Overture, Suppé (Stuck in the Saddle Again) 🎵
+  - 'Hungarian Dance #5, Brahms (Musical B’s) 🎵'
+  - Toreador Song, Bizet (Bull In A China Shop) 🎵
+  - Work for Mandolin woO 44a, Beethoven (Play My Song) 🎵
+  - Elephant from The Carnival of the Animals, Saint-Saëns (A Manly Man) 🎵
+  - Also sprach Zarathustra, Strauss (Take Me to Your Leader) 🎵
+  - Horn Concerto No. 4 in E flat, K. 495, Mozart (Chap in a Cap) 🎵
+  - Moonlight Sonata, Beethoven (Beep Beep Beep) 🎵
+  - Maple Leaf Rag, Joplin (Oh No!) 🎵
+  - Habanera, Bizet (Midnight Snack) 🎵
+  - Pomp and Circumstance, Elgar (I Want My Diploma) 🎵
+  - 'Hungarian Rhapsody #2, Liszt (Franz Liszt The Famous Pianist) 🎵'
+  - The Entertainer, Joplin (Please Don’t Play Your Violin at Night) 🎵
+  - Bourrée, Bach (Hey Guitar Teacher) 🎵
+  - The Entertainer, Joplin (A Piano Is Stuck In The Door) 🎵
+  - Alla Turca, Mozart (Mozart Makes Kids Smart) 🎵
+  - Funeral March, Chopin (Poor Uncle Joe) 🎵
+  - Sonata in C Major, Mozart (La De Da Sonata) 🎵
+  - The Celebrated Chop Waltz, Allen (My Little Chicken) 🎵
   ids:
   - audio-id: 1731596757
     hash: 266c1b314b0c97a293a9bcdbbc0ff013bf2223c6

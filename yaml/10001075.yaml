@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Arthur-10001075-PLPTB2MainImageTransparent.png?v=1774883340
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Arthur_AudioClip.mp3?v=1650990300
   web: https://us.tonies.com/products/arthur-tonie
   shop-id: '7531730993303'
-  track-desc: []
+  track-desc:
+  - What a Mess!
+  - Arthur Loses His Patience
+  - Arthur’s Promise
+  - Manners Matter
+  - Queen for a Day
+  - Try it, You’ll Like it
+  - Sir Arthur to the Rescue
+  - Arthur’s Science Project
   ids:
   - audio-id: 1730769927
     hash: f0ab0fca77b4f674e68b7cbd50004ddaff27196b

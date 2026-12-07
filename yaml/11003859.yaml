@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cuddle-Mickey-11003859-PLPTB2MainImageTransparent.png?v=1774883317
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/269509fb4c19059d39748144c701171f4a261fff6b09ec18a22ab0d9/mickeymouse_cuddletonie_audiosample.mp3
   web: https://us.tonies.com/products/cuddle-tonie-disney-mickey-mouse
   shop-id: '9425040605335'
-  track-desc: []
+  track-desc:
+  - Mickey Says Hello
+  - 'Story: Mickey’s Campout'
+  - Mickey’s Very Hot Afternoon
+  - 'Story: Chef Mickey'
+  - Picnic Pandemonium
+  - 'Story: A Surprise for Pluto'
+  - Mickey at the Barn
+  - Mickey’s Soundscape 🎵
   ids:
   - audio-id: 1769603791
     hash: c948cd07d6fcff73965aa2fa44cc0d3b4e039644

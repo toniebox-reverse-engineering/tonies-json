@@ -11,10 +11,16 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ratatouille-11000704-PLPTB2MainImageTransparent.png?v=1774883280
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ratatouille_sample.mp3?v=1730905399
   web: https://us.tonies.com/products/disney-pixar-ratatouille-tonie
   shop-id: '8614614433943'
-  track-desc: []
+  track-desc:
+  - Ratatouille Part 1
+  - Ratatouille Part 2
+  - Ratatouille Part 3
+  - Ratatouille Part 4
+  - Ratatouille Part 5
+  - Ratatouille Part 6
   ids:
   - audio-id: 1759218085
     hash: fcaaf05032a6f58367fe44a533afe6876d4f92d9

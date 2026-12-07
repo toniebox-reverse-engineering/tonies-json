@@ -11,8 +11,23 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Abby-Cadabby-en-Espanol-11002134-PLPTB2MainImageTransparent.png?v=1774883266
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Abby_SPANISH_PDP_Sample_1.mp3?v=1763136625
   web: https://us.tonies.com/products/sesame-street-abby-cadabby-espanol
   shop-id: '9229082525847'
-  track-desc: []
+  track-desc:
+  - Día de Sol 🎵 y ¡Bienvenidos a Sesame Street!
+  - Canción del saludo 🎵
+  - Conociendo la varita mágica de Abby Cadabby
+  - Juego de palabras y rimas
+  - Me encantan las palabras 🎵
+  - Cuentos de hadas
+  - Inventemos historias divertidas - Parte 1
+  - ¡El brócoli será mi nuevo plato favorito! 🎵
+  - Inventemos historias divertidas - Parte 2
+  - Rimas infantiles
+  - María tenía un corderito 🎵
+  - ¿Tú conoces al Pastelero? - Versión Abby 🎵
+  - Mi cuento de hadas 🎵
+  - Preparándonos para dormir
+  - Relajación monstruosa
   ids: []

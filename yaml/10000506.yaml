@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Red-Riding-Hood-10000506-PLPTB2MainImageTransparent.png?v=1774883290
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Red_Riding_Hood_sample.mp3?v=1629492062
   web: https://us.tonies.com/products/red-riding-hood-other-fairy-tales-tonie
   shop-id: '7099444756631'
-  track-desc: []
+  track-desc:
+  - Red Riding Hood
+  - Goldilocks and the Three Little Bears
+  - Thumbelina
+  - Jack and the Beanstalk
   ids:
   - audio-id: 1729880669
     hash: 5739904744b3ecb7db90b5209b8c9055b71a1498

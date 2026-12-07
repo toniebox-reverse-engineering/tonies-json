@@ -11,10 +11,25 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Caperucita-Roja-en-Espanol-11000928-PLPTB2MainImageTransparent.png?v=1774883338
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Caperucita_Sample_mixdown.mp3?v=1758592643
   web: https://us.tonies.com/products/caperucita-roja-en-espanol
   shop-id: '9161066315927'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Caperucita Roja – Parte 1
+  - Caperucita Roja – Parte 2
+  - Caperucita Roja – Parte 3
+  - Caperucita Roja – Parte 4
+  - Ricitos de Oro – Parte 1
+  - Ricitos de Oro – Parte 2
+  - Ricitos de Oro – Parte 3
+  - Ricitos de Oro – Parte 4
+  - Intermedio / Interstitial
+  - Juanito y los Frijoles Mágicos – Parte 1
+  - Juanito y los Frijoles Mágicos – Parte 2
+  - Juanito y los Frijoles Mágicos – Parte 3
+  - Juanito y los Frijoles Mágicos – Parte 4
+  - Outro
   ids:
   - audio-id: 1759335779
     hash: 8077235f16b40bfc67fb2427c357914897dc6701

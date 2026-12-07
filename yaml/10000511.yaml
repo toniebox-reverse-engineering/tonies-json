@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Woody-10000511-PLPTB2MainImageTransparent.png?v=1774883288
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Toy_Story_Medley_v2_mixdown.mp3?v=1597971034
   web: https://us.tonies.com/products/disney-pixar-toy-story-woody-tonie
   shop-id: '5519373369495'
-  track-desc: []
+  track-desc:
+  - You’ve Got a Friend in Me 🎵
+  - Cadence 🎵
+  - The Claw 🎵
+  - Woody’s Waltz 🎵
+  - Toy Story
   ids:
   - audio-id: 1598274871
     hash: 8fac5c837cc918611d38922bf9a0ebed148c5298

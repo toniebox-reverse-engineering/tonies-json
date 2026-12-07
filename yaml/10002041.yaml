@@ -11,10 +11,13 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Enormous-Crocodile-10002041-PLPTB2MainImageTransparent.png?v=1774883302
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Enormous_Crocodile_Audio_Clip.mp3?v=1686781050
   web: https://us.tonies.com/products/roald-dahl-the-enormous-crocodile-other-animal-stories-tonie
   shop-id: '8016778395799'
-  track-desc: []
+  track-desc:
+  - The Enormous Crocodile
+  - The Giraffe and the Pelly and Me
+  - Esio Trot
   ids:
   - audio-id: 1732104138
     hash: cbac796e6e20fab2baa7cad05d18b1c3cf6cc3f7

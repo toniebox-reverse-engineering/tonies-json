@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Lorax-10000938-PLPTB2MainImageTransparent.png?v=1774967461
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Lorax_Sample.mp3?v=1757359905
   web: https://us.tonies.com/products/dr-seuss-lorax-tonie
   shop-id: '9173752610967'
-  track-desc: []
+  track-desc:
+  - The Lorax, Part One
+  - The Humming Fish Song, Part One  🎵
+  - The Lorax, Part Two
+  - The Humming Fish Song, Part Two  🎵
+  - Thidwick the Big-Hearted Moose, Part One
+  - (There's A) Party In My Antlers Song  🎵
+  - Thidwick the Big-Hearted Moose, Part Two
+  - Yertle the Turtle, Part One
+  - King Of The Mud Song  🎵
+  - Yertle the Turtle, Part Two
   ids:
   - audio-id: 1759962105
     hash: ccb7e97049997ead944e3dea2d228592f9df7f7f

@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peter-Rabbit-10000542-PLPTB2MainImageTransparent.png?v=1774883280
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peter_Rabbit_sample_2.mp3?v=1613515457
   web: https://us.tonies.com/products/peter-rabbit-tonie
   shop-id: '6462410752151'
-  track-desc: []
+  track-desc:
+  - The Tale of Peter Rabbit
+  - The Tale of Mr. Tod
+  - The Tale of Benjamin Bunny
+  - The Tale of The Flopsy Bunnies
   ids:
   - audio-id: 1728042094
     hash: c4963b4004af5814ea22147ab699ca207f982022

@@ -11,14 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Space-Explorers-Club-11001775-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Space_Explorers_Club_sample.mp3?v=1757092013
   web: https://us.tonies.com/products/clever-tonies-set-space-explorers-club
   shop-id: '9160670806167'
   track-desc:
-  - Gas & Ice Giants
-  - Rocky Planets
   - The Moon
   - The Sun
+  - Rocky Planets
+  - Gas & Ice Giants
   ids:
   - audio-id: 1759350106
     hash: 37c5e34fa7bfaf4b89f658000322c376da1ba04e

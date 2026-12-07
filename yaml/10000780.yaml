@@ -11,10 +11,21 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pete-the-Cat-10000780-PLPTB2MainImageTransparent.png?v=1774883267
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PetetheCat_1_AudioClip.mp3?v=1650990300
   web: https://us.tonies.com/products/pete-the-cat-tonie
   shop-id: '7395920740503'
-  track-desc: []
+  track-desc:
+  - Pete the Cat and the Perfect Pizza Party
+  - Pete the Cat and the Magic Sunglasses
+  - 'Pete the Cat: Firefighter Pete'
+  - Pete the Cat and the Treasure Map
+  - 'Pete the Cat: Construction Destruction'
+  - Pete the Cat and the Missing Cupcakes
+  - Pete the Cat and the Cool Cat Boogie
+  - 'Pete the Cat: Secret Agent'
+  - Pete the Cat's World Tour
+  - 'Pete the Cat: Go, Pete, Go!'
+  - Pete the Cat and the Bedtime Blues
   ids:
   - audio-id: 1730760043
     hash: 2c04f251676de1d244a8c5cc47d0f0d2b9f7ad9d

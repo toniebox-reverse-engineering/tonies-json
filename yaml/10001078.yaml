@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Super-Why_-10001078-PLPTB2MainImageTransparent.png?v=1774883329
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/SuperWhy_Audio_Clip.mp3?v=1665769138
   web: https://us.tonies.com/products/super-why-tonie
   shop-id: '7806562599063'
-  track-desc: []
+  track-desc:
+  - 'Chapter 1: Introduction'
+  - 'Chapter 2: Dog Fair'
+  - 'Chapter 3: Book Club'
+  - 'Chapter 4: Super Readers Transform'
+  - 'Chapter 5: Inside the Book'
+  - 'Chapter 6: Build a Word with Alpha Pig'
+  - 'Chapter 7: Super Why Finds Super Letters'
+  - 'Chapter 8: The Search Continues…'
+  - 'Chapter 9: Spell with Princess Presto'
+  - 'Chapter 10: Rhyme with Wonder Red'
+  - 'Chapter 11: Super Why Finds More Super Letters'
+  - 'Chapter 12: The Jewel Sea'
+  - 'Chapter 13: Super Why Saves the Day'
+  - 'Chapter 14: The Super Story Answer'
+  - 'Chapter 15: Friends Forever'
   ids:
   - audio-id: 1731545648
     hash: d88987c5d82a0ab5c251263e62a0adfa4bd74487

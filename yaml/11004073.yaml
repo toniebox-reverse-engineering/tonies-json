@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Georges-New-Sounds-11004073-PLPTB2MainImageTransparent.png?v=1785168775
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peppa_Pig_George_s_New_Sounds_Audio_Sample.mp3?v=1787331221
   web: https://us.tonies.com/products/peppa-pig-georges-new-sounds-tonie
   shop-id: '9682017255575'
-  track-desc: []
+  track-desc:
+  - Hearing Test
+  - Favorite Sound
+  - Hearing Aid
+  - Sci-Fi Convention
+  - Oink and Seek
+  - Nee-Naw
+  - 'Bonus: Playgroup Visitor'
   ids:
   - audio-id: 1787571115
     hash: 31a044b7473ea7d6c7f14c1903d5bfc64e52dd4b

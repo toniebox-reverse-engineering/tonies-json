@@ -11,8 +11,12 @@ data:
   age: 9
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Goosebumps-11004459-PLPTB2MainImageTransparent.png?v=1786982969
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/BT_Goosebumps_Audio_Sample_V2.mp3?v=1783353883
   web: https://us.tonies.com/products/book-tonies-goosebumps
   shop-id: '9685640937623'
-  track-desc: []
+  track-desc:
+  - 'Book 1: Night of the Living Dummy, 1993'
+  - 'Book 2: Say Cheese and Die!, 1992'
+  - 'Book 3: The Haunted Mask, 1993'
+  - 'Book 4: One Day at HorrorLand, 1994'
   ids: []

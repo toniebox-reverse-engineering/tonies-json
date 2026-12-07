@@ -11,10 +11,18 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Batman-10000937-PLPTB2MainImageTransparent.png?v=1774883301
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Batman_audio_sample.mp3?v=1689619037
   web: https://us.tonies.com/products/dc-batman-tonie
   shop-id: '8032002211991'
-  track-desc: []
+  track-desc:
+  - Penguin
+  - Clayface
+  - Harley Quinn
+  - Batman Training
+  - Poison Ivy
+  - Batmobile Training
+  - Batman Quiz
+  - The Riddler
   ids:
   - audio-id: 1687174187
     hash: edc72ccc0f4ec28dad0ba9b8a04bdfa76216d3a1

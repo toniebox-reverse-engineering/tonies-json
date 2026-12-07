@@ -11,10 +11,21 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Octopus-11001330-PLPTB2MainImageTransparent.png?v=1774883274
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Octopus_Sample.mp3?v=1739998688
   web: https://us.tonies.com/products/sleepy-octopus-bedtime-story-from-the-ocean-tonie
   shop-id: '8756375290007'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Octopus Lullaby 🎵
+  - A Wonderful Day Comes to an End
+  - The Crab’s Trumpet Shell
+  - With the Clownfish in the Coral Reef
+  - The Seahorse’s Algae
+  - The Pufferfish Pebbles
+  - The Slumber Hollow
+  - The Whale
+  - The Slumber-Bloom
+  - Sleep Well, Little Octopus
   ids:
   - audio-id: 1740777299
     hash: 114d6a654c48290ea44e5a01f1393a551b076d54

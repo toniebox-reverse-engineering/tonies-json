@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lalalinos_-Cosmo-11000611-PLPTB2MainImageTransparent.png?v=1774883293
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/COSMO_Hero_Episode_PDP_Clip.wav?v=1737739833
   web: https://us.tonies.com/products/lalalinos-cosmo-tonie
   shop-id: '8753159831703'
-  track-desc: []
+  track-desc:
+  - Theme Song
+  - Intro
+  - The Longest Drum Solo
+  - Musical Ups and Downs
+  - Going Solo
+  - The Razzamoon Landing
   ids:
   - audio-id: 1747320530
     hash: c21a9bcb0ad07e31228b097b422ba83aa65594e5

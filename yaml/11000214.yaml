@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Velveteen-Rabbit-11000214-PLPTB2MainImageTransparent.png?v=1774883299
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Velveteen_Rabbit_30_Second_clip_Copy.wav?v=1698079880
   web: https://us.tonies.com/products/the-velveteen-rabbit-tonie
   shop-id: '8072085471383'
-  track-desc: []
+  track-desc:
+  - Intro
+  - The Velveteen Rabbit (Part 1)
+  - The Velveteen Rabbit (Part 2)
+  - Nursery Magic 🎵
   ids:
   - audio-id: 1732110549
     hash: 05b012106f3c755a07e03b0379c3e179c7fc2e9d

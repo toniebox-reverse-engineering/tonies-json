@@ -11,10 +11,16 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moana-10000623-PLPTB2MainImageTransparent.png?v=1774883273
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moana_sample.mp3?v=1632261148
   web: https://us.tonies.com/products/disney-moana-tonie
   shop-id: '7168607551639'
-  track-desc: []
+  track-desc:
+  - You're Welcome 🎵
+  - We Know the Way 🎵
+  - Where You Are 🎵
+  - How Far I'll Go 🎵
+  - Shiny 🎵
+  - Moana
   ids:
   - audio-id: 1627463680
     hash: c1e1bf89b4b74e54a6ea3603cbdfc059acd490c8

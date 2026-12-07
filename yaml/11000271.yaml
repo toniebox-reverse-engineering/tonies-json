@@ -11,10 +11,18 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Amazon-Rainforest-11000271-PLPTB2MainImageTransparent.png?v=1774967461
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/NGK_Amazon_Rainforest_sample.mp3?v=1730905399
   web: https://us.tonies.com/products/amazon-rainforest-tonie
   shop-id: '8614612205719'
-  track-desc: []
+  track-desc:
+  - The Adventure Begins
+  - Trekking the Forest Floor
+  - Did You Hear That?
+  - Into the Understory
+  - The Canopy
+  - Friends in the Canopy
+  - The Emergent Layer
+  - Watching the Sunset
   ids:
   - audio-id: 1733859098
     hash: a4b3abbd94c3fcfa554c0c71290a4145ff00fb54

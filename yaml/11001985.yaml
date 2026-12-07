@@ -11,10 +11,19 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Molly-of-Denali-11001985-PLPTB2MainImageTransparent.png?v=1774967463
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/11d58d109e80eb06566fcc10fa76c965a126aa0597220eabc0d9776b/molly_of_denali_sample.mp3
   web: https://us.tonies.com/products/molly-of-denali-tonie
   shop-id: '9409149993111'
-  track-desc: []
+  track-desc:
+  - Theme Song 🎵
+  - 'Episode 1: Let’s Host A Race'
+  - 'Episode 2: Welcome to Qyah'
+  - 'Episode 3: All Wet'
+  - 'Episode 4: Race Day'
+  - 'Episode 5: Molly the Musher'
+  - 'Episode 6: Camp Out'
+  - 'Episode 7: A Friend in Need'
+  - 'Episode 8: Teamwork'
   ids:
   - audio-id: 1763416153
     hash: c87c56f8bf71191821b1994b7c1ebee0f8f0d9f9

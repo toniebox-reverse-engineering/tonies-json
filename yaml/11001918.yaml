@@ -11,10 +11,36 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Snowflake-11001918-PLPTB2MainImageTransparent.png?v=1774883316
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Snowflake_The_Missing_Christmas_Lights_Sample.mp3?v=1758651970
   web: https://us.tonies.com/products/snowflake-advent-calendar-tonie
   shop-id: '9166191132823'
-  track-desc: []
+  track-desc:
+  - Welcome to your Advent Calendar Tonie / Introduction to Snowflake and the Winter
+    Forest Village
+  - 'Chapter 1: First of December'
+  - 'Chapter 2: Second of December'
+  - 'Chapter 3: Third of December'
+  - 'Chapter 4: Fourth of December'
+  - 'Chapter 5: Fifth of December'
+  - 'Chapter 6: Sixth of December'
+  - 'Chapter 7: Seventh of December'
+  - 'Chapter 8: Eighth of December'
+  - 'Chapter 9: Ninth of December'
+  - 'Chapter 10: Tenth of December'
+  - 'Chapter 11: Eleventh of December'
+  - 'Chapter 12: Twelfth of December'
+  - 'Chapter 13: Thirteenth of December'
+  - 'Chapter 14: Fourteenth of December'
+  - 'Chapter 15: Fifteen of December'
+  - 'Chapter 16: Sixteenth of December'
+  - 'Chapter 17: Seventeenth of December'
+  - 'Chapter 18: Eighteenth of December'
+  - 'Chapter 19: Nineteenth of December'
+  - 'Chapter 20: Twentieth of December'
+  - 'Chapter 21: Twenty First of December'
+  - 'Chapter 22: Twenty Second of December'
+  - 'Chapter 23: Twenty Third of December'
+  - 'Chapter 24: Twenty Fourth of December'
   ids:
   - audio-id: 1766642420
     hash: 2e4bbb850ab2494cc91a16ab8328a027f09a07d2

@@ -11,8 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Discovery-Crew-11004119-PLPTB2MainImageTransparent.png?v=1786983915
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/National_Museum_of_Natural_History_Discovery_Crew_Sample.mp3?v=1787657518
   web: https://us.tonies.com/products/discovery-crew-pocket-tonies
   shop-id: '9685640872087'
-  track-desc: []
+  track-desc:
+  - Prehistoric Mammals
+  - Museum at Night
+  - North American Mammals
+  - Underwater Volcanoes
   ids: []

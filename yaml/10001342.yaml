@@ -11,10 +11,11 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/We_re-Going-On-A-Bear-Hunt-10001342-PLPTB2MainImageTransparent.png?v=1774883298
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/We_re_Going_on_a_Bear_Hunt_Audio_Clip_138b84a4-5a07-488b-bddf-d10fdf8da5b6.mp3?v=1666106188
   web: https://us.tonies.com/products/were-going-on-bear-hunt-tonie
   shop-id: '7806506926231'
-  track-desc: []
+  track-desc:
+  - We're Going on a Bear Hunt
   ids:
   - audio-id: 1660916860
     hash: 77fe493d15cfcf3d483701d68491118230d876ac

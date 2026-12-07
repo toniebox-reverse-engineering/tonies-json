@@ -11,10 +11,32 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canciones-De-Celebracion-en-Espanol-11000744-PLPTB2MainImageTransparent.png?v=1774883333
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spanish_Celebration_Songs_Audio_Sample.mp3?v=1712164531
   web: https://us.tonies.com/products/favorite-childrens-songs-spanish-celebration-songs-tonie
   shop-id: '8225965408407'
-  track-desc: []
+  track-desc:
+  - Feliz Cumpleaños 🎵
+  - Canasta Canastita 🎵
+  - Ella Cruza La Montaña 🎵
+  - Tiburón bebé* 🎵
+  - En la bahía 🎵
+  - Abre, cierra 🎵
+  - Cabeza, hombros, rodillas y pies 🎵
+  - Cinco ranitas 🎵
+  - ¡Pop! La Comadreja 🎵
+  - Las ruedas del autobus 🎵
+  - Llévame a ver el beisbol 🎵
+  - La araña pequeñita 🎵
+  - Diez botellas 🎵
+  - El Pastelero 🎵
+  - La hierba creció alrededor 🎵
+  - BINGO 🎵
+  - Las hormiguitas van marchando 🎵
+  - Granjero en el valle 🎵
+  - El Viejo Mcdonald tenía un granja 🎵
+  - El Oso fue a la montaña 🎵
+  - A hornear 🎵
+  - Vámonos Lubi Lu 🎵
   ids:
   - audio-id: 1760032186
     hash: 552d0148563b1fb5c11de3772da252760be63c61

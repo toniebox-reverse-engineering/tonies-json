@@ -11,10 +11,22 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pigeon-11000855-PLPTB2MainImageTransparent.png?v=1774883321
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mo_Willems_Pigeon_Audio_Sample_1.mp3?v=1727193048
   web: https://us.tonies.com/products/mo-willems-tonie
   shop-id: '8558127120535'
-  track-desc: []
+  track-desc:
+  - Hello Listeners
+  - Don’t Let The Pigeon Drive The Bus!
+  - Bus Driver 🎵
+  - I Never Get To Do Anything 🎵
+  - The Pigeon Wants A Puppy!
+  - Let Me Drive The Bus 🎵
+  - The Duckling Gets A Cookie!?
+  - Panic At The Bus Stop! 🎵
+  - The Pigeon Has To Go To School!
+  - Keep Flappin’ 🎵
+  - Don’t Let The Pigeon Stay Up Late!
+  - Goodnight
   ids:
   - audio-id: 1727299133
     hash: 471ad4aa9d0993cefa5c34149d1bf1723a5e7add

@@ -11,10 +11,34 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spookley-11000399-PLPTB2MainImageTransparent.png?v=1774883327
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spookley_the_Square_Pumpkin_Audio_Clip_1.mp3?v=1694102925
   web: https://us.tonies.com/products/spookley-the-square-pumpkin-tonie
   shop-id: '8057951355031'
-  track-desc: []
+  track-desc:
+  - Holiday Hill Farm Theme 🎵
+  - Chapter 1
+  - Look at Spookley 🎵
+  - Chapter 2
+  - If I was Round 🎵
+  - Chapter 3
+  - The Boo Song 🎵
+  - Chapter 4
+  - I'm Gonna Try 🎵
+  - Chapter 5
+  - Bugs! I Love 'em all 🎵
+  - Chapter 6
+  - The Transylvania Twist 🎵
+  - Chapter 7
+  - I'm Gonna Try Reprise/Dreams Come True 🎵
+  - Story Outro
+  - What a Colorful Day 🎵
+  - It's Summertime 🎵
+  - First Times 🎵
+  - Be Thankful - Be Grateful 🎵
+  - Be Someone's Rainbow 🎵
+  - Wake Up Happy 🎵
+  - Me Being Me 🎵
+  - Outro
   ids:
   - audio-id: 1770197743
     hash: dfba95449dbc4bfeba86df64f5626418b939f37b

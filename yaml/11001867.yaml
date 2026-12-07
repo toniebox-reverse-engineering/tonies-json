@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/El-Rey-Leon-en-Espanol-11001867-PLPTB2MainImageTransparent.png?v=1774883295
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_El_Rey_Leon_The_Lion_King_Audio_Sample.mp3?v=1725978880
   web: https://us.tonies.com/products/disney-el-rey-leon-tonie
   shop-id: '8537910968471'
-  track-desc: []
+  track-desc:
+  - Ciclo Sin Fin 🎵
+  - Hakuna Matata 🎵
+  - Yo Quisiera Ya Ser El Rey 🎵
+  - Esta Noche Es Para Amar 🎵
+  - El Rey León Historia
   ids:
   - audio-id: 1729198683
     hash: dcd1cdab870c4a24b70e6fd30da75d3f4872d9d0

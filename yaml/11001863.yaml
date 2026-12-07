@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moana-en-Espanol-11001863-PLPTB2MainImageTransparent.png?v=1774883273
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Moana_Un_Mar_de_Aventuras_Audio_Sample.mp3?v=1727717667
   web: https://us.tonies.com/products/disney-moana-espanol
   shop-id: '8565784838295'
-  track-desc: []
+  track-desc:
+  - De nada 🎵
+  - Saber volver 🎵
+  - Tu lugar 🎵
+  - Cuán lejos voy 🎵
+  - Brillo 🎵
+  - 'Moana: un mar de aventuras'
   ids:
   - audio-id: 1729198571
     hash: a512aa5799779751c4baf63ac579573072c92a1c

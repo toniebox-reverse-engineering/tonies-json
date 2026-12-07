@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Marshall-10000731-PLPTB2MainImageTransparent.png?v=1774883308
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAWPatrolMarshall_AudioClip.mp3?v=1650990300
   web: https://us.tonies.com/products/paw-patrol-marshall-tonie
   shop-id: '7173595562135'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - Theme Song 🎵
+  - 'Ready, Race, Rescue: Part 1'
+  - 'Ready, Race, Rescue: Part 2'
+  - Closer
   ids:
   - audio-id: 1729890597
     hash: eac00d5adb9a3509772def1d5ac096e65f4bf93b

@@ -11,10 +11,19 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jimmy-Bear-10002570-PLPTB2MainImageTransparent.png?v=1774883344
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Steiff_Jimmy_Bear_audio_sample.mp3?v=1668541521
   web: https://us.tonies.com/products/steiff-jimmy-bear-tonie
   shop-id: '7580259451031'
-  track-desc: []
+  track-desc:
+  - Welcome to the Land of the Soft Cuddly Friends
+  - Soft Cuddly Friends Theme Song 🎵
+  - Let’s Roar
+  - Hide-and-Sneak
+  - Slip & Glide
+  - Jungle Band
+  - The Perfect Seashell
+  - Hand Over the Honey
+  - Goodbye from the Soft Cuddly Friends
   ids:
   - audio-id: 1667476206
     hash: ee8753ebc134b0ba39f92e26e3ffa1933c520012

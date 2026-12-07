@@ -11,10 +11,14 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Zootopia-11002285-PLPTB2MainImageTransparent.png?v=1774883308
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/915b83495fd19b3e2b51d94f080fcc93b192d72c92ece0d6f187694d/zootopia_audiosample.mp3
   web: https://us.tonies.com/products/disney-zootopia-tonie
   shop-id: '9185415463063'
-  track-desc: []
+  track-desc:
+  - Zootopia Storyteller
+  - Try Everything  🎵
+  - Zootopia 2 Storyteller
+  - Zoo 🎵
   ids:
   - audio-id: 1764180028
     hash: 80f11508f471581221f483674846a981722f8a4c

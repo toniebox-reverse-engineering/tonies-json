@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spidey-10001159-PLPTB2MainImageTransparent.png?v=1774883296
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spidey_and_His_Amazing_Friends_Spidey_sample.mp3?v=1696019484
   web: https://us.tonies.com/products/marvel-spidey-his-amazing-friends-spidey-tonie
   shop-id: '8072395751575'
-  track-desc: []
+  track-desc:
+  - Marvel’s Spidey and His Amazing Friends Theme Song 🎵
+  - Webs Up 🎵
+  - Super Hero 🎵
+  - Marvel's Spidey and His Amazing Friends - Too Much Fun Storyteller
   ids:
   - audio-id: 1690888547
     hash: cdf9ecfe0d8bd82410b8643691725579bad8f247

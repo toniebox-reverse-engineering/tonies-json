@@ -11,10 +11,13 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Reggie-11000567-PLPTB2MainImageTransparent.png?v=1774883340
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wow_in_the_World_Audio_Sample.mp3?v=1712164651
   web: https://us.tonies.com/products/wow-in-the-world-tonie
   shop-id: '8260132044951'
-  track-desc: []
+  track-desc:
+  - Poo Poo Panda Party
+  - Tour of Titan
+  - Reggie And The Chocolate Factory
   ids:
   - audio-id: 1724957032
     hash: 61bfd2a62987937a29d5bbd116522992e92ca793

@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mia-10000822-PLPTB2MainImageTransparent.png?v=1774883330
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mia_Audio_Clip.mp3?v=1679598558
   web: https://us.tonies.com/products/mia-tonie
   shop-id: '7912821817495'
-  track-desc: []
+  track-desc:
+  - Mia and the Too Big Tutu
+  - Pretty Pink Fluffy Tutu 🎵
+  - Mia and the Dance For Two
+  - Dance for Two 🎵
+  - Mia and the Girl with a Twirl
+  - Girl with a Twirl 🎵
+  - Mia Jazzes It Up!
+  - Jazz Shoes 🎵
   ids:
   - audio-id: 1675174841
     hash: d8a3e5d34f11f3f34d1d505ddd16e8b6d080d23d

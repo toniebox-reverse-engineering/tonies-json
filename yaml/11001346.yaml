@@ -11,10 +11,40 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Farm-Explorers-11001346-PLPTB2MainImageTransparent.png?v=1774883334
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/10d9db22c1e35068f119b0d976b3c10f9b11f60d93d370af4db56daf/baby_einstein_donald_the_sheep_sample.mp3
   web: https://us.tonies.com/products/baby-einstein-farm-explorers-tonie
   shop-id: '9409150091415'
-  track-desc: []
+  track-desc:
+  - Farm Explorers Theme Song 🎵
+  - Introduction
+  - Old MacDonald 🎵
+  - Part 1 - The Barn and The Barnyard
+  - Come Along 1 🎵
+  - Wheels on the Tractor 🎵
+  - Closer Look 1 🎵
+  - Still Learning 🎵
+  - Animal Sounds Song - Pigs 🎵
+  - Stacking Hay on the Farm Today 🎵
+  - Play the Chicken Way 🎵
+  - Part 2 - The Fields
+  - Come Along 2 🎵
+  - Closer Look 2 🎵
+  - Oats and Beans and Barley 🎵
+  - Picking Berries 🎵
+  - Animal Sounds Song - Bees 🎵
+  - Part 3 - The Pasture, the Pond and the Greenhouse
+  - Come Along 3 🎵
+  - Row Row Row Your  Boat 🎵
+  - Closer Look 3 🎵
+  - Animal Sounds Song - Cows 🎵
+  - Part 4 - the Petting Zoo
+  - Come Along 4 🎵
+  - Closer Look 4 🎵
+  - Animal Sounds Song - Sheep 🎵
+  - Binkie Bunny Hop 🎵
+  - Senses on the Farm 🎵
+  - At the Square Dance 🎵
+  - What a Day (instrumental) 🎵
   ids:
   - audio-id: 1764976953
     hash: 2ada25411e246c8b2417c5e2158fd2acbd2cac15

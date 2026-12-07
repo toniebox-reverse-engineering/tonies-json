@@ -11,10 +11,19 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Squirtle-11003602-PLPTB2MainImageTransparent.png?v=1782238553
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pokemon_-_Squirtle_PDP_Sample.wav?v=1783492660
   web: https://us.tonies.com/products/pokemon-squirtle-tonie
   shop-id: '9639364165783'
-  track-desc: []
+  track-desc:
+  - Meet Squirtle
+  - Introduction to the World and Characters
+  - 'Story 1: Splash into Summer!'
+  - 'Trainer Academy: Pokéballs'
+  - Pokémon Power Moves
+  - 'Story 2: Squirtle’s Beachside Mystery'
+  - 'Trainer Academy: First Partner Pokémon'
+  - 'Story 3: Camping Trip Troubles'
+  - Concluding Segment
   ids:
   - audio-id: 1787125994
     hash: 854015ddf9cf8c08411c38c5d23d5ff90e9f8926

@@ -11,10 +11,37 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peter--the-Wolf-10001789-PLPTB2MainImageTransparent.png?v=1786731534
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peter_and_the_Wolf_audio_sample.mp3?v=1701987482
   web: https://us.tonies.com/products/peter-and-the-wolf-tonie
   shop-id: '8134566903959'
-  track-desc: []
+  track-desc:
+  - 'Peter and the Wolf: Introduction'
+  - The Story Begins
+  - The Bird
+  - The Duck - Dialogue with the Bird - Attack of the Cat
+  - Grandfather
+  - The Wolf
+  - The Duck is Caught
+  - The Wolf Stalks the Bird and the Cat
+  - Peter Prepares to Catch the Wolf
+  - The Bird Diverts the Wolf
+  - Peter Catches the Wolf
+  - The Hunters Arrive
+  - The Procession to the Zoo
+  - 'The Carnival of the Animals: Introduction and Royal March of the Lion'
+  - Hens and Roosters
+  - Wild Donkeys and Swift Animals
+  - Tortoises
+  - The Elephant
+  - Kangaroos
+  - Aquarium
+  - Characters with Long Ears
+  - The Cuckoo in the Heart of the Woods
+  - Aviary
+  - Pianists
+  - Fossils
+  - The Swan
+  - Finale
   ids:
   - audio-id: 1732143263
     hash: d9c725182fe8c2644e449aedfade0e9441b2c385

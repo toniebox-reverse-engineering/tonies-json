@@ -11,8 +11,11 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/America-Creative-Tonie-11004910-PLPTB2MainImageTransparent.png?v=1776801859
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Patriotic_Sample.mp3?v=1771778131
   web: https://us.tonies.com/products/usa-250-anniversary-creative-tonie
   shop-id: '9493729018007'
-  track-desc: []
+  track-desc:
+  - You’re a Grand Old Flag 🎵
+  - America the Beautiful 🎵
+  - Create your own!
   ids: []

@@ -11,10 +11,12 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/WIsh-11000526-PLPTB2MainImageTransparent.png?v=1774883275
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/WISH_audio_sample.mp3?v=1700586272
   web: https://us.tonies.com/products/disney-wish-tonie
   shop-id: '8124400664727'
-  track-desc: []
+  track-desc:
+  - I'm A Star 🎵
+  - Wish Storyteller
   ids:
   - audio-id: 1721192604
     hash: cbeb617462fcc0e1aa9243e1c64423a654e9dd0c

@@ -11,10 +11,19 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Pout-Pout-Fish-10001082-PLPTB2MainImageTransparent.png?v=1774883341
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Pout-Pout_Fish-PDP_Sample.wav?v=1709146718
   web: https://us.tonies.com/products/the-pout-pout-fish-tonie
   shop-id: '8210621038743'
-  track-desc: []
+  track-desc:
+  - The Pout-Pout Fish
+  - The Pout-Pout Fish Goes to School
+  - The Pout-Pout Fish and the Mad, Mad Day
+  - The Pout-Pout Fish Cleans up the Ocean
+  - The Pout-Pout Fish and the Bully-Bully Shark
+  - The Pout-Pout Fish Goes to the Dentist
+  - The Pout-Pout Fish, Far, Far From Home
+  - The Pout-Pout Fish in the Big-Big Dark
+  - The Pout-Pout Fish and the Can't-Sleep Blues
   ids:
   - audio-id: 1769366751
     hash: 3f2973905516bf1dd1b87f25822e0366807e724e

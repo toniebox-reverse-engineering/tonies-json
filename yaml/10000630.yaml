@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cookie-Monster-10000630-PLPTB2MainImageTransparent.png?v=1774883297
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cookie_Monster_sample.mp3?v=1629744252
   web: https://us.tonies.com/products/sesame-street-cookie-monster-tonie
   shop-id: '7099212398743'
-  track-desc: []
+  track-desc:
+  - Welcome to Sesame Street!
+  - 'Sunny Days: Sesame Street Theme Song 🎵'
+  - Introducing Healthy Habits Pt. 1
+  - Hello Song 🎵
+  - Introducing Healthy Habits Pt. 2
+  - Super Snack Challenge
+  - Cookie Monsters Foodie Truck
+  - C Is For Cookie 🎵
+  - Cooking with Cookie Pt. 1
+  - Me Want It (But Me Wait) 🎵
+  - Cooking with Cookie Pt. 2
+  - Who’s Got The Moves
+  - Monster Games
+  - Cookie Monster Dance Party
+  - Monster Cool Down
   ids:
   - audio-id: 1729879910
     hash: 13ad7b021ab7c6728c5bac0cd294dc32fe7e7803

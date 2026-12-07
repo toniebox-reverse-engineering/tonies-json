@@ -11,10 +11,26 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canciones-Para-Jugar-en-Espanol-10001155-PLPTB2MainImageTransparent.png?v=1774883324
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spanish_Playtime_Medley_-_Master.mp3?v=1639514911
   web: https://us.tonies.com/products/spanish-playtime-songs-tonie
   shop-id: '7325087498391'
-  track-desc: []
+  track-desc:
+  - El patio de mi casa 🎵
+  - Chequi Morena 🎵
+  - La Bamba 🎵
+  - Los elefantes 🎵
+  - Aserrín aserrán
+  - Si tu tienes muchas ganas de aplaudir 🎵
+  - El puente está quebrado 🎵
+  - La Tía Mónica 🎵
+  - El Pequeño Juan 🎵
+  - Arroz con leche 🎵
+  - Don Gato 🎵
+  - Pinpón 🎵
+  - La víbora de la mar 🎵
+  - Compadre no compro coco 🎵
+  - La Vaca Lola 🎵
+  - A mi burro 🎵
   ids:
   - audio-id: 1638797871
     hash: 4de7ed34bf02b7570b205ad592ac48d6b1130715

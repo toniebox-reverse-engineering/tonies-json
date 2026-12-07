@@ -11,8 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Space-Explorers-Club-Part-2-11003268-PLPTB2MainImageTransparent.png?v=1779293476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Space_Explorers_Club_2_Audio_Sample.mp3?v=1780410096
   web: https://us.tonies.com/products/space-explorers-club-part-2-pocket-tonies
   shop-id: '9614910619799'
-  track-desc: []
+  track-desc:
+  - Asteroids, Comets, Meteors
+  - Galaxies
+  - Stars
+  - Black Holes
   ids: []

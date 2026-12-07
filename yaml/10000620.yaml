@@ -11,10 +11,11 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Thomas-the-Tank-Engine-10000620-PLPTB2MainImageTransparent.png?v=1774883310
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Thomas_The_Tank_Engine_audio_sample.mp3?v=1695847833
   web: https://us.tonies.com/products/thomas-friends-thomas-the-tank-engine-tonie
   shop-id: '8057956040855'
-  track-desc: []
+  track-desc:
+  - 'Thomas & Friends: The Adventure Begins'
   ids:
   - audio-id: 1636457663
     hash: a58bbb489e229623d2fa3c81bdd3f7eb3040dd58

@@ -11,10 +11,15 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Greek-Myths-11000215-PLPTB2MainImageTransparent.png?v=1774883307
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Greek_Myths_Sample.mp3?v=1690930573
   web: https://us.tonies.com/products/favorite-myths-greek-mythology-tonie
   shop-id: '8041065513111'
-  track-desc: []
+  track-desc:
+  - Creation of the World
+  - Theseus and the Minotaur
+  - Demeter and Persephone
+  - Perseus and Medusa
+  - Pegasus and Bellerophon
   ids:
   - audio-id: 1732055812
     hash: e881dd24030c9a059a52afa941dbff69161a80d4

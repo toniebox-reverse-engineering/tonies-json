@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Catboy-10000724-PLPTB2MainImageTransparent.png?v=1774883269
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PJ_Masks_Catboy_sample_91b2070b-635d-47e5-b84f-ab6fc5fa0023.mp3?v=1661290574
   web: https://us.tonies.com/products/pj-masks-catboy-tonie
   shop-id: '7745039204503'
-  track-desc: []
+  track-desc:
+  - PJ Masks Theme Song 🎵
+  - Catboy vs. Robo-Cat
+  - Catboy Squared
+  - Super Super Cat Speed
+  - The Bravest Cat 🎵
   ids:
   - audio-id: 1731454512
     hash: 81a7ee96f8a01720bc7e61bdbff4397e047ab840

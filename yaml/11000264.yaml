@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Carmen-Sandiego-11000264-PLPTB2MainImageTransparent.png?v=1774883335
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Carmen_Sandiego_PDP_Sample.wav?v=1702915423
   web: https://us.tonies.com/products/carmen-sandiego-tonie
   shop-id: '8134562775191'
-  track-desc: []
+  track-desc:
+  - Carmen Sandiego Theme Song 🎵
+  - The Fishy Doubloon Caper
+  - The Sticky Rice Caper
+  - The Chasing Paper Caper
   ids:
   - audio-id: 1705514445
     hash: 9e29f8eb74c76fd5564c74608f67d9b5773a4a53

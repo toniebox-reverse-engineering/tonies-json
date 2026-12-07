@@ -11,10 +11,29 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Daniel-Tiger-10001083-PLPTB2MainImageTransparent.png?v=1774883270
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Daniel_Tiger_Audio_Clip.mp3?v=1648828457
   web: https://us.tonies.com/products/daniel-tiger-tonie
   shop-id: '7371506385047'
-  track-desc: []
+  track-desc:
+  - Beautiful Day in the Neighborhood 🎵
+  - Good Morning, Daniel
+  - Potty Time with Daniel
+  - Bathroom Boogie 🎵
+  - Morning Routine with Daniel
+  - Breakfast Time 🎵
+  - Brushing Teeth 🎵
+  - Daniel’s Day of Many Feelings
+  - The Neighborhood Carnival
+  - Strategy Song 🎵
+  - Nighttime in the Neighborhood 1
+  - Goodnight Sun 🎵
+  - Nighttime in the Neighborhood 2
+  - Beautiful Night in the Neighborhood 🎵
+  - Goodnight, Daniel
+  - Sail to the Soapy Seas 🎵
+  - Brusha Brusha 🎵
+  - Goodnight Daniel 🎵
+  - It’s Such a Good Feeling 🎵
   ids:
   - audio-id: 1730768643
     hash: bd3a0905a2a80d0d0d441c9525b4bc8e66a1919d

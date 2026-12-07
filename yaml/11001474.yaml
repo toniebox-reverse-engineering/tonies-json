@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Precious-Pets-11001474-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Animal_World_3_Precious_Pets_sample.wav?v=1738085698
   web: https://us.tonies.com/products/animal-world-precious-pets
   shop-id: '8679945404567'
-  track-desc: []
+  track-desc:
+  - Exotic Pets
+  - Wagging Dogs
+  - Curious Cats
+  - Friends Outdoors
   ids:
   - audio-id: 1741896728
     hash: abb12af11b2847e39ee5b5a4f2ffaeecfa6276f3

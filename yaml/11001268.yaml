@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Kitty-Fairy-11001268-PLPTB2MainImageTransparent.png?v=1774883285
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gabby_s_Dollhouse_Kitty_Fairy_sample.wav?v=1753106593
   web: https://us.tonies.com/products/gabbys-dollhouse-kitty-fairy-tonie
   shop-id: '9128606302359'
-  track-desc: []
+  track-desc:
+  - Meet Kitty Fairy
+  - Theme Song 🎵
+  - 'Episode 1: Kitty Fairy’s Sleepover'
+  - Fairy Tale Garden Guessing Game
+  - 'Episode 2: Dollhouse Store Day'
   ids:
   - audio-id: 1753809025
     hash: 601ac9a4ea15c682b6b0d0a423370ab8ed1efd8b

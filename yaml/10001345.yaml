@@ -11,10 +11,28 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Sheep-10001345-PLPTB2MainImageTransparent.png?v=1774883293
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Sheep_sample.mp3?v=1675463054
   web: https://us.tonies.com/products/sleepy-friends-lullaby-melodies-with-sleepy-sheep
   shop-id: '7912828469399'
-  track-desc: []
+  track-desc:
+  - Instrumental Sleep Music 1 🎵
+  - Instrumental Sleep Music 2 🎵
+  - Instrumental Sleep Music 3 🎵
+  - Instrumental Sleep Music 4 🎵
+  - Instrumental Sleep Music 5 🎵
+  - Instrumental Sleep Music 6 🎵
+  - Instrumental Sleep Music 7 🎵
+  - Instrumental Sleep Music 8 🎵
+  - Instrumental Sleep Music 9 🎵
+  - Instrumental Sleep Music 10 🎵
+  - Instrumental Sleep Music 11 🎵
+  - Instrumental Sleep Music 12 🎵
+  - Instrumental Sleep Music 13 🎵
+  - Instrumental Sleep Music 14 🎵
+  - Instrumental Sleep Music 15 🎵
+  - Instrumental Sleep Music 16 🎵
+  - Instrumental Sleep Music 17 🎵
+  - Instrumental Sleep Music 18 🎵
   ids:
   - audio-id: 1758627087
     hash: 68b57681a46d1aa89abd2e42c4029e39af60393f

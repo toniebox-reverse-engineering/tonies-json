@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Poppy-10000633-PLPTB2MainImageTransparent.png?v=1774883289
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Trolls_sample.mp3?v=1628546978
   web: https://us.tonies.com/products/trolls-poppy-tonie
   shop-id: '7065882984599'
-  track-desc: []
+  track-desc:
+  - To Trollstopia 🎵
+  - Poppy’s Big Day
+  - Home (Only Better) 🎵
+  - Out of Branch's Bunker
+  - Living in Harmony 🎵
+  - Sound of Spring
+  - Leaves, Leaves, Leaves 🎵
+  - Coming For Ya 🎵
+  - Pet Problems
+  - Bring It In 🎵
+  - Everything that Glitters is Guy
+  - Chasing After You 🎵
+  - Get Closer 🎵
+  - Drop the Beat
+  - Best Day Ever 🎵
   ids:
   - audio-id: 1729858495
     hash: 5799e0210db5148fb41abe7a33b11903eab549de

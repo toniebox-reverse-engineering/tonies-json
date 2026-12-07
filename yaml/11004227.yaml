@@ -11,10 +11,26 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Piano-Sleep-Music-11004227-PLPTB2MainImageTransparent.png?v=1790118327
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Baby_Peaceful_Piano_Sleep_Music_Audio_Sample.mp3?v=1787072945
   web: https://us.tonies.com/products/disney-baby-peaceful-piano-sleep-music
   shop-id: '9685640839319'
-  track-desc: []
+  track-desc:
+  - How Far I’ll Go (song)
+  - A Whole New World (song)
+  - Part of Your World (song)
+  - Can You Feel the Love Tonight (song)
+  - The Bare Necessities (song)
+  - Hakuna Matata (song)
+  - For the First Time in Forever (song)
+  - Be Our Guest (song)
+  - Twinkle, Twinkle, Little Star (song)
+  - Alouette (song)
+  - Wiegenlied (song)
+  - Cuddle Up a Little Closer, Lovey Mine (song)
+  - Head, Shoulders, Knees and Toes (song)
+  - Here We Go Round the Mulberry Bush (song)
+  - It’s Raining, It’s Pouring (song)
+  - London Bridge Is Falling Down (song)
   ids:
   - audio-id: 1786520287
     hash: 4792f19701f33a85eff09f09c6ddf580f96214c9

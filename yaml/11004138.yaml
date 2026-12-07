@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Easter-11004138-PLPTB2MainImageTransparent.png?v=1774883290
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Easter_and_Spring_Stories_NEW_Sample.mp3?v=1772379487
   web: https://us.tonies.com/products/easter-and-spring-stories-tonie
   shop-id: '9425040244887'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Spring is Springing 🎵
+  - Get Ready, Here’s Frankie
+  - Yep, That’s Our Frankie 🎵
+  - A Very Special Game
+  - Our Friendship Song 🎵
+  - Not Bored At All!
+  - In the Country 🎵
+  - Soaking Wet Rainy Day Fun
+  - It’s Raining! 🎵
   ids:
   - audio-id: 1772104287
     hash: 6b7044c603db44f8a5d679314741499189bb9db7

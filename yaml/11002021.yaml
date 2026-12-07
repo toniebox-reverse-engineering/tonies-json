@@ -11,10 +11,31 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mister-Rogers-11002021-PLPTB2MainImageTransparent.png?v=1774883334
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mister_Rogers_Neighborhood_SAMPLE.mp3?v=1768239945
   web: https://us.tonies.com/products/mister-rogers-neighborhood-tonie
   shop-id: '9425040310423'
-  track-desc: []
+  track-desc:
+  - Won't You Be My Neighbor? 🎵
+  - Perfectly Beautiful Day 🎵
+  - It's You I Like 🎵
+  - You Are Special 🎵
+  - It’s Such a Good Feeling 🎵
+  - I Like to Take My Time 🎵
+  - It’s Very Hard to Wait 🎵
+  - Look and Listen 🎵
+  - We Are Elephants 🎵
+  - Tomorrow 🎵
+  - I Think I'm Going to Like Today 🎵
+  - Days of the Week 🎵
+  - What Do You Do with the Mad You Feel 🎵
+  - I’m Taking Care of You 🎵
+  - You’re Growing 🎵
+  - Happy Birthday, Happy Birthday 🎵
+  - You Can Never Go Down the Drain 🎵
+  - Let’s Be Together Today 🎵
+  - I’m Still Myself Inside 🎵
+  - Please Don’t Think It’s Funny 🎵
+  - Be Brave, Be Strong 🎵
   ids:
   - audio-id: 1773059297
     hash: 436dda217f26f1ab3a9d52fb0aa3458c045931a7

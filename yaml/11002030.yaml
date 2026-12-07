@@ -11,8 +11,12 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dory-Fantasmagory-11002030-PLPTB2MainImageTransparent.png?v=1775052472
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobooks_Dory_Fantasmagory_sample.wav?v=1756922856
   web: https://us.tonies.com/products/audiobook-tonies-dory-fantasmagory
   shop-id: '9166229274775'
-  track-desc: []
+  track-desc:
+  - Dory Fantasmagory
+  - Dory and the Real True Friend
+  - Dory Dory Black Sheep
+  - Head in the Clouds
   ids: []

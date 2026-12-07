@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rebel-Girls-11000893-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rebel_Girls_Creators_Series_Audio_Sample_1.mp3?v=1736268160
   web: https://us.tonies.com/products/rebel-girls-creators-series
   shop-id: '8679887798423'
-  track-desc: []
+  track-desc:
+  - The Musician
+  - The Artist
+  - The Performer
+  - The Writer
   ids:
   - audio-id: 1738703802
     hash: 02d08ee380e85c6f40e950e28afb31b3a4014d6e

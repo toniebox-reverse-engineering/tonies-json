@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pretzel-and-the-Puppies-11000480-PLPTB2MainImageTransparent.png?v=1774883326
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pretzel_and_the_Puppies_PDP_Sample.mp3?v=1720281930
   web: https://us.tonies.com/products/pretzel-and-the-puppies-tonie
   shop-id: '8143490810007'
-  track-desc: []
+  track-desc:
+  - Paws Up Theme Song 🎵
+  - Happy Barkday
+  - The Show Must Bark On
+  - Snuggle Trouble
   ids:
   - audio-id: 1736242053
     hash: 4cf8c49280f10670e321baa43a448a79514442d2

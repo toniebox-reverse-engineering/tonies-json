@@ -11,10 +11,24 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dora-11002052-PLPTB2MainImageTransparent.png?v=1774883311
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dora_PDP_Sample.mp3?v=1758561325
   web: https://us.tonies.com/products/dora-the-explorer-tonie
   shop-id: '9161066348695'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Dora’s Theme Song 🎵
+  - Catch The Quickatoo Part 1
+  - Catch The Quickatoo Part 2
+  - Interstitial 1
+  - The Mystery Gift Part 1
+  - The Mystery Gift Part 2
+  - Interstitial 2
+  - A Guayabera For Tico Part 1
+  - A Guayabera For Tico Part 2
+  - Interstitial 3
+  - Swiper's Birthday Surprise Part 1
+  - Swiper's Birthday Surprise Part 2
+  - Outro
   ids:
   - audio-id: 1759265143
     hash: 682e5d2d6fc07cb57cedb98d59680a68030c6733

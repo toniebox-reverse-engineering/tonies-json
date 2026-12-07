@@ -11,10 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/My-First-Album-11000456-PLPTB2MainImageTransparent.png?v=1774883308
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peppa_Pig_My_First_Album_Audio_Sample.mp3?v=1712164531
   web: https://us.tonies.com/products/peppa-pig-my-first-album-tonie
   shop-id: '8258465988759'
-  track-desc: []
+  track-desc:
+  - It's Peppa Pig 🎵
+  - Bing Bong Zoo 🎵
+  - Let's Get Ready! 🎵
+  - Expert Daddy Pig 🎵
+  - Rainbow, Rainbow 🎵
+  - Super Potato's Theme 🎵
+  - Peppa and Friends 🎵
+  - The Class of Madame Gazelle 🎵
+  - Festival Fun! 🎵
+  - Jumping in Muddy Puddles 🎵
+  - Holidays! 🎵
+  - Traffic 🎵
+  - Balloon Ride 🎵
+  - Busy Miss Rabbit 🎵
+  - Peppa Party Time 🎵
+  - Peppa's Lullaby 🎵
+  - Bing Bong Christmas 🎵
   ids:
   - audio-id: 1717675459
     hash: d7e41ef73fb79aaf3cc186efe377c4fc500236e2

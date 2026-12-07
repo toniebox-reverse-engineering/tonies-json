@@ -11,8 +11,12 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Baby-Sitters-Little-Sister-11004778-PLPTB2MainImageTransparent.png?v=1786983327
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/BT__Baby-Sitters_Little_Sister_Audio_Sample.mp3?v=1783353882
   web: https://us.tonies.com/products/book-tonies-baby-sitters-little-sister
   shop-id: '9685640741015'
-  track-desc: []
+  track-desc:
+  - 'Baby-Sitters Little Sister: Karen’s Witch'
+  - 'Baby-Sitters Little Sister: Karen’s Roller Skates'
+  - 'Baby-Sitters Little Sister: Karen’s Worst Day'
+  - 'Baby-Sitters Little Sister: Karen’s Kittycat Club'
   ids: []

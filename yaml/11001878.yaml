@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Woody-en-Espanol-11001878-PLPTB2MainImageTransparent.png?v=1774883288
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Toy_Story_Spanish_Audio_Sample.mp3?v=1727717696
   web: https://us.tonies.com/products/disney-pixar-toy-story-woody-espanol
   shop-id: '8565943992471'
-  track-desc: []
+  track-desc:
+  - Yo soy tu amigo fiel 🎵
+  - Cambios extraños 🎵
+  - No navegaré nunca más 🎵
+  - Toy Story Historia
   ids:
   - audio-id: 1729198508
     hash: 04d7e9f5f9d5cabc5c044788ebc6b9dd7b88f905

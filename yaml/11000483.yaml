@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moshi_-Fluttercup-11000483-PLPTB2MainImageTransparent.png?v=1774883339
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moshi__Fluttercup_Audio_PDP_Sample.mp3?v=1746554301
   web: https://us.tonies.com/products/moshi-fluttercup-tonie
   shop-id: '8984508006551'
-  track-desc: []
+  track-desc:
+  - Flying with Fluttercup
+  - Wishing Wells & Carousels
+  - The Journey Home
+  - Magic Harp Music 🎵
   ids:
   - audio-id: 1784547411
     hash: bc0639b10d30ffa22ca4a4d0aeccc9687a0ebe5a

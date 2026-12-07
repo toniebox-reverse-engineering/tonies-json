@@ -11,10 +11,13 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spooky-Tales-10001359-PLPTB2MainImageTransparent.png?v=1774883268
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spooky_Tales_Audio_Clip.mp3?v=1692819947
   web: https://us.tonies.com/products/favorite-tales-spooky-tales-tonie
   shop-id: '8041066004631'
-  track-desc: []
+  track-desc:
+  - Frankenstein
+  - Strange Case of Dr. Jekyll and Mr. Hyde
+  - The Legend of Sleepy Hollow
   ids:
   - audio-id: 1732055595
     hash: 76275fbbe91825325204fead4f2ef23ba21c9291

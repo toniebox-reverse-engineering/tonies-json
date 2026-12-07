@@ -11,8 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Bulbasaur-11003603-PLPTB2MainImageTransparent.png?v=1782238155
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pokemon_-_Bubasaur_PDP_Sample.wav?v=1783492660
   web: https://us.tonies.com/products/pokemon-bulbasaur-tonie
   shop-id: '9639364067479'
-  track-desc: []
+  track-desc:
+  - Meet Bulbasaur
+  - Introduction to the World and Characters
+  - 'Story 1: Bulbasaur’s Clever Escape'
+  - 'Trainer Academy: Pokémon Moves'
+  - Pokémon Power Moves
+  - 'Story 2: Bulbasaur and the Campfire Mystery'
+  - 'Trainer Academy: Where to Find Pokémon'
+  - 'Story 3: Bulbasaur to the Rescue!'
+  - Concluding Segment
   ids: []

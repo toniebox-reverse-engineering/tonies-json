@@ -11,10 +11,44 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Playtime-Songs-10000538-PLPTB2MainImageTransparent.png?v=1774883291
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Playtime_Action_Medley_Version_5.mp3?v=1598277273
   web: https://us.tonies.com/products/playtime-songs-tonie
   shop-id: '5519401975959'
-  track-desc: []
+  track-desc:
+  - The Wheels on the Bus 🎵
+  - If You're Happy and You Know It 🎵
+  - The Muffin Man 🎵
+  - Jack Be Nimble 🎵
+  - Itsy Bitsy Spider 🎵
+  - Rain Rain Go Away 🎵
+  - Baby Shark 🎵
+  - Let's Get Ready / Getting Out The Door 🎵
+  - Old MacDonald Had a Farm 🎵
+  - Mary Had a Little Lamb 🎵
+  - All the Little Raindrops 🎵
+  - Down by the Bay 🎵
+  - Jack and Jill 🎵
+  - Clean Up Song 🎵
+  - Bingo 🎵
+  - Hot Cross Buns 🎵
+  - One Potato, Two Potato 🎵
+  - Pat a Cake 🎵
+  - It's Raining, It's Pouring 🎵
+  - The Alphabet Song (ABCs) 🎵
+  - Miss Polly 🎵
+  - I Wanna Be Clean / Hygiene Song 🎵
+  - The Ants Go Marching 🎵
+  - I Know An Old Lady (Who Swallowed a Fly) 🎵
+  - Hickory Dickory Dock 🎵
+  - I Had A Little Nut Tree 🎵
+  - Row Row Row Your Boat 🎵
+  - I'm Growing Up / Milestone / Growing Up Song 🎵
+  - Skip to My Lou 🎵
+  - Peter Piper 🎵
+  - I'm a Little Teapot 🎵
+  - Oats, Peas, Beans, and Barley Grow 🎵
+  - Head, Shoulders, Knees, and Toes 🎵
+  - Skidarmarink 🎵
   ids:
   - audio-id: 1729944148
     hash: 959aac0b67b380c726d09d54e56bb88b229d2927

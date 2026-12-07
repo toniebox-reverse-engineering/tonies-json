@@ -11,10 +11,28 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Doc-McStuffins-10001074-PLPTB2MainImageTransparent.png?v=1774883283
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Doc_McStuffins_sample.mp3?v=1664752088
   web: https://us.tonies.com/products/disney-doc-mcstuffins-tonie
   shop-id: '7789732528279'
-  track-desc: []
+  track-desc:
+  - Doc McStuffins Theme Song 🎵
+  - Doc Mobile 🎵
+  - Everyone Gets Hurt Sometimes 🎵
+  - Baby Bath Time 🎵
+  - I Feel Better 🎵
+  - Welcome to the Hospital 🎵
+  - Wash Your Hands 🎵
+  - Do What the Doctor Says 🎵
+  - Water Water 🎵
+  - Eat Good Food 🎵
+  - Take Care 🎵
+  - If You Got the Hiccups 🎵
+  - You're Gonna Grow 🎵
+  - Brush Your Teeth 🎵
+  - Time for Your Check-up 🎵
+  - Be Good to Your Tummy 🎵
+  - Get Your Sleep On
+  - Doctoring the Doc
   ids:
   - audio-id: 1659685219
     hash: b5587e3433a6236e6af947337bd9f5d00ec906ca

@@ -11,10 +11,13 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Annie-Oakley-10001152-PLPTB2MainImageTransparent.png?v=1774883336
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/AnnieOakley_Audio_Clip_1.mp3?v=1665701319
   web: https://us.tonies.com/products/annie-oakley-tonie
   shop-id: '7789754515607'
-  track-desc: []
+  track-desc:
+  - Annie Oakley
+  - Davy Crockett
+  - Pecos Bill
   ids:
   - audio-id: 1773667025
     hash: f08864eb38f3833fdb9ceeb56140f377fa84bf0e

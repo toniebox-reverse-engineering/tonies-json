@@ -11,10 +11,16 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Anna-10000679-PLPTB2MainImageTransparent.png?v=1774883294
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Frozen_2_sample.mp3?v=1636756162
   web: https://us.tonies.com/products/disney-frozen-2-anna-tonie
   shop-id: '7274253025431'
-  track-desc: []
+  track-desc:
+  - Into the Unknown 🎵
+  - Show Yourself 🎵
+  - Some Things Never Change 🎵
+  - The Next Right Thing 🎵
+  - When I Am Older 🎵
+  - Frozen 2
   ids:
   - audio-id: 1633611479
     hash: 9c46d7e4a45d3a19140cd0748a910a3fd1dbbb52

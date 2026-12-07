@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Lion-Inside-10002102-PLPTB2MainImageTransparent.png?v=1774883305
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Lion_Inside_Audio_Clip.mp3?v=1681426884
   web: https://us.tonies.com/products/lion-inside-tonie
   shop-id: '7984531996823'
-  track-desc: []
+  track-desc:
+  - The Lion inside
+  - The Way Home for Wolf
+  - The Whale Who Wanted More
+  - The Lion Inside Quiz
   ids:
   - audio-id: 1730855302
     hash: 058eb5f13e5f9a7ca3bef4fcc8da518d94b3872e

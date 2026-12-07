@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Enredados-en-Espanol-11001865-PLPTB2MainImageTransparent.png?v=1774883302
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Enredados_Tangled_Audio_Sample.mp3?v=1725978880
   web: https://us.tonies.com/products/disney-enredados-tonie
   shop-id: '8537910837399'
-  track-desc: []
+  track-desc:
+  - Cuándo empezaré a vivir 🎵
+  - Mi vida empieza así 🎵
+  - Mi sueño ideal 🎵
+  - Veo en ti la luz 🎵
+  - Enredados
   ids:
   - audio-id: 1729198601
     hash: dd412a639a83dc9aecace7d3aa784ce92aeedb1e

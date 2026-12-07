@@ -11,10 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ancient-Egypt-11000461-PLPTB2MainImageTransparent.png?v=1774967463
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/nat_geo_egypt_sample.wav?v=1751321286
   web: https://us.tonies.com/products/national-geographic-kids-ancient-egypt-tonie
   shop-id: '9095581335703'
-  track-desc: []
+  track-desc:
+  - The Dig Site
+  - The Great Pyramid of Giza
+  - The Train to Luxor
+  - Sphinxes All the Way Down
+  - The Valley of the Kings
+  - Into the Tomb
+  - Back at the Dig
   ids:
   - audio-id: 1753809168
     hash: 4e32fd1ae1308004cbaf7cc278f910f0af35e378

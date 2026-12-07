@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Egyptian-Myths-11000212-PLPTB2MainImageTransparent.png?v=1774883272
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Egyptian_Myths_Sample.mp3?v=1690930573
   web: https://us.tonies.com/products/favorite-myths-egyptian-mythology-tonie
   shop-id: '8041065250967'
-  track-desc: []
+  track-desc:
+  - Creation of the World
+  - Ra’s Secret Name
+  - Isis and Osiris
+  - The Childhood of Horus
+  - Seth and Horus
+  - The Voyage of the Sun
   ids:
   - audio-id: 1732137844
     hash: c66ad11769dad0706bdec57058f2b6575dedc52b

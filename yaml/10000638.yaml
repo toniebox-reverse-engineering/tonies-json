@@ -11,10 +11,11 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mickey-Mouse-10000638-PLPTB2MainImageTransparent.png?v=1774883309
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mickey_Mouse_sample.mp3?v=1629492062
   web: https://us.tonies.com/products/disney-mickey-mouse-tonie
   shop-id: '7099444002967'
-  track-desc: []
+  track-desc:
+  - 'Robbery on the Overland Express: A Whodunnit Mystery Storyteller'
   ids:
   - audio-id: 1626706351
     hash: 286a6ab782989ec75a771df8f7f82ccaca755752

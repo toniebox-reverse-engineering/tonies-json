@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Zuma-10002050-PLPTB2MainImageTransparent.png?v=1774883282
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAW_Patrol__Zuma_Audio_Clip.mp3?v=1686781050
   web: https://us.tonies.com/products/paw-patrol-zuma-tonie
   shop-id: '8016774693015'
-  track-desc: []
+  track-desc:
+  - Pups Save a Walrus
+  - 'Sea Patrol: Pups Save a Wiggly Whale'
+  - Pups Save a Dolphin Pup
+  - Pups Make a Splash
   ids:
   - audio-id: 1731088372
     hash: a66567b246de1d36d5ad772783740fcdc4f53b64

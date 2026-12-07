@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Piney-11000499-PLPTB2MainImageTransparent.png?v=1774883320
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Piney_The_Lonesome_Pine_Audio_Sample.mp3?v=1725979889
   web: https://us.tonies.com/products/piney-the-lonesome-pine-tonie
   shop-id: '8225978941591'
-  track-desc: []
+  track-desc:
+  - 'Piney: The Lonesome Pine Special'
+  - 'Piney: The Lonesome Pine book'
+  - The Piney Prance – Perfect Christmas Tree 🎵
+  - Perfect Christmas Tree - Instrumental 🎵
   ids:
   - audio-id: 1723760045
     hash: 99f67a573695df9c8af92309e2a9f55f68e3e330

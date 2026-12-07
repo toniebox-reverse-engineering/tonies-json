@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moshi_-SleepyPaws-11000482-PLPTB2MainImageTransparent.png?v=1774883313
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moshi__SleepyPaws_Audio_PDP_Sample.mp3?v=1746554302
   web: https://us.tonies.com/products/moshi-sleepypaws-tonie
   shop-id: '8984506106007'
-  track-desc: []
+  track-desc:
+  - SleepyPaws' Teddy Bear Sleepover Part 1
+  - SleepyPaws' Teddy Bear Sleepover Part 2
+  - SleepyPaws' Teddy Bear Sleepover Part 3
+  - SleepyPaws' Pebbly Beach Walk Part 1
+  - SleepyPaws' Pebbly Beach Walk Part 2
+  - SleepyPaws' Pebbly Beach Walk Part 3
+  - Magical Moshlight Body Scan Part 1
+  - Magical Moshlight Body Scan Part 2
+  - Symphony For SleepyPaws Part 1
+  - Symphony For SleepyPaws Part 2
   ids:
   - audio-id: 1784540766
     hash: 4c6689bfb9f62979980539efdcc698fdf6929c33

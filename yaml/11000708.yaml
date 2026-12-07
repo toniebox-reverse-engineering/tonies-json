@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Marine-Life-11000708-PLPTB2MainImageTransparent.png?v=1775052472
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tonies_Blocks_-_Marine_Life_sample_Sharks_e22e22fc-54a8-403d-883e-9ad60c0b292c.mp3?v=1697573803
   web: https://us.tonies.com/products/clever-tonies-set-marine-life
   shop-id: '8076775293079'
-  track-desc: []
+  track-desc:
+  - Dolphins
+  - Sharks
+  - Octopus
+  - Sea Turtles
   ids:
   - audio-id: 1739791117
     hash: 50bb427474e08858bec241dffc58967149345554

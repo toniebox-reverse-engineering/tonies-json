@@ -11,10 +11,22 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Duck-11001516-PLPTB2MainImageTransparent.png?v=1774883309
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Duck_audio_sample_1.mp3?v=1756922855
   web: https://us.tonies.com/products/sleepy-duck-tonie
   shop-id: '9166229340311'
-  track-desc: []
+  track-desc:
+  - A Sound Journey through the Forest 1🎵
+  - A Sound Journey through the Forest 2🎵
+  - A Sound Journey through the Forest 3🎵
+  - A Sound Journey through the Forest 4🎵
+  - A Sound Journey through the Forest 5🎵
+  - A Sound Journey through the Forest 6🎵
+  - A Sound Journey through the Forest 7🎵
+  - A Sound Journey through the Forest 8🎵
+  - A Sound Journey through the Forest 9🎵
+  - A Sound Journey through the Forest 10🎵
+  - A Sound Journey through the Forest 11🎵
+  - A Sound Journey through the Forest 12🎵
   ids:
   - audio-id: 1758714097
     hash: 6413e8a04e934070f66b4313b648675e44d1cbc8

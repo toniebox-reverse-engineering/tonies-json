@@ -11,10 +11,18 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Whale-10000796-PLPTB2MainImageTransparent.png?v=1774967463
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Whale_Sample.mp3?v=1638994491
   web: https://us.tonies.com/products/national-geographic-kids-whale-tonie
   shop-id: '7227428667543'
-  track-desc: []
+  track-desc:
+  - Wonderful Whales
+  - Flip a Fin!
+  - Meet the Whales
+  - Ocean Home
+  - Whale Chat
+  - On the Menu
+  - Baby Whales
+  - Caring for Whales
   ids:
   - audio-id: 1765956103
     hash: 6ca0188ccb76f9ede8d74a445d81b4e1201f54bb

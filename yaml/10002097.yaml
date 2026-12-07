@@ -11,10 +11,32 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wizard-of-Oz-10002097-PLPTB2MainImageTransparent.png?v=1774883300
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wizard_of_Oz_Sample.mp3?v=1709156448
   web: https://us.tonies.com/products/the-wonderful-wizard-of-oz-tonie
   shop-id: '8143489269911'
-  track-desc: []
+  track-desc:
+  - 'Chapter 1: The Tornado'
+  - 'Chapter 2: The Council with the Munchkins'
+  - 'Chapter 3: How Dorothy Saved the Scarecrow'
+  - 'Chapter 4: The Road Through the Forest'
+  - 'Chapter 5: The Rescue of the Tin Woodman'
+  - 'Chapter 6: The Cowardly Lion'
+  - 'Chapter 7: The Journey to the Great Oz'
+  - 'Chapter 8: The Poppy Field'
+  - 'Chapter 9: The Queen of the Field Mice'
+  - 'Chapter 10: The Guardian of the Gates'
+  - 'Chapter 11: The Emerald City of Oz'
+  - 'Chapter 12: The Search for the Wicked Witch'
+  - 'Chapter 13: The Rescue'
+  - Chapter 14:The Winged Monkeys
+  - 'Chapter 15: The Discovery of Oz'
+  - 'Chapter 16: The Magic Art of the Great Humbug'
+  - 'Chapter 17: How the Balloon was Launched'
+  - 'Chapter 18: Away to the South'
+  - 'Chapter 19: The Lion Becomes the King of Beasts'
+  - Chapter 20:The Country of the Quadlings
+  - 'Chapter 21: Glinda, The Good Witch Grants Dorothy''s Wish'
+  - 'Chapter 22: Home Again'
   ids:
   - audio-id: 1724402794
     hash: bbe78fa0b7da5dda15a70098105b4adf8806f830

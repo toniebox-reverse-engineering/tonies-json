@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lalalinos_-Akio-11000617-PLPTB2MainImageTransparent.png?v=1774883270
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/AKIO_Hero_Episode_PDP_Clip.wav?v=1733794826
   web: https://us.tonies.com/products/lalalinos-akio-tonie
   shop-id: '8623894954135'
-  track-desc: []
+  track-desc:
+  - Theme Song 🎵
+  - Intro
+  - Pop Star!
+  - The Lalalinos Way
+  - The Magical Microphone
+  - Bumbaloo Bash
   ids:
   - audio-id: 1758911358
     hash: e502355c01f07bc3036e7b175306b7ffc13da60b

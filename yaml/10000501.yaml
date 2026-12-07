@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lightning-McQueen-10000501-PLPTB2MainImageTransparent.png?v=1774883309
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cars_Medley_v2_mixdown.mp3?v=1597971035
   web: https://us.tonies.com/products/disney-pixar-cars-lightning-mcqueen-tonie
   shop-id: '5519190294679'
-  track-desc: []
+  track-desc:
+  - Real Gone 🎵
+  - Life is a Highway 🎵
+  - Find Yourself 🎵
+  - Route 66 🎵
+  - Cars
   ids:
   - audio-id: 1598278178
     hash: 0066f4afd4766216239cde2a2f441a8a8e405e30

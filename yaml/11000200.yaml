@@ -11,10 +11,26 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Potty-Training-11000200-PLPTB2MainImageTransparent.png?v=1774883267
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Potty_Training_sample.mp3?v=1703890695
   web: https://us.tonies.com/products/potty-training-tonie
   shop-id: '8134364266647'
-  track-desc: []
+  track-desc:
+  - Introduction to Potty Training
+  - Potty Break 🎵
+  - Jamie & Juniper Part 1
+  - Try Again 🎵
+  - Jamie and Juniper Part 2
+  - The Underpants Dance 🎵
+  - Potty All Over the World 🎵
+  - Wiping
+  - Washing Hands
+  - 'Quiz: When Should You Go Potty?'
+  - Don’t Throw Everything in the Potty 🎵
+  - Why We Go Potty aka The Thrilling Extra Special Fantastic Roller Coaster Ride
+    Slide of Digestion
+  - Underpants are Awesome
+  - The Underpants Dance Reprise 🎵
+  - Outro
   ids:
   - audio-id: 1760213342
     hash: 5462071623e097438405204a0837254066c4f480

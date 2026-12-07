@@ -11,10 +11,24 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Smokey-Bear-10001514-PLPTB2MainImageTransparent.png?v=1774967460
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Smokey_Bear_Audio_Clip.mp3?v=1679330779
   web: https://us.tonies.com/products/smokey-bear-tonie
   shop-id: '7953347510423'
-  track-desc: []
+  track-desc:
+  - Meet Smokey
+  - A Day in the Forest with Smokey Bear
+  - Smokey’s Five Rules of Wildfire Prevention
+  - 'Wildfire Detective with Smokey: Case File #1'
+  - The Story of Smokey Bear
+  - Fun Facts About Smokey Bear’s Family
+  - 'Wildfire Detective with Smokey: Part Two'
+  - Meet Cindy and Sam
+  - Forest Treasures
+  - Leave No Trace
+  - 'Wildfire Detective with Smokey: Part Three'
+  - Smokey Bear Song 🎵
+  - Take the Pledge
+  - Only You Can Prevent Wildfires
   ids:
   - audio-id: 1730854041
     hash: 497303bd4bccec81b36cc880cce180bdd7242b96

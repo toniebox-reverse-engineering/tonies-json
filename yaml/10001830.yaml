@@ -11,10 +11,28 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Math_-10001830-PLPTB2MainImageTransparent.png?v=1774883332
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Math_Party_Audio_Clip.mp3?v=1684627578
   web: https://us.tonies.com/products/word-party-presents-math-tonie
   shop-id: '8007349731479'
-  track-desc: []
+  track-desc:
+  - Welcome to Math Party
+  - Math Party Theme 🎵
+  - Breakfast with Cookity Bot
+  - Party in the Playroom
+  - Hide and Seek with Kip and Lulu
+  - Counting to Ten 🎵
+  - Hide and Seek Continued
+  - Playing with Blocks
+  - Time to Eat
+  - I Love Noodles 🎵
+  - Time to Eat Continued
+  - Nature Walk
+  - Tilly's Pattern Dance 🎵
+  - Learning Potty Math
+  - Sharing with Kip
+  - Here Comes Stickitybot
+  - Tooth Brushing
+  - Bedtime for Pandas and Wallabies
   ids:
   - audio-id: 1731028602
     hash: 5b900a61187c86be62bed8588d69fd19fda32937

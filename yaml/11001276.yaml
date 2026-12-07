@@ -11,10 +11,22 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Qai-Qai-11001276-PLPTB2MainImageTransparent.png?v=1774883344
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Qai_Qai_sample.mp3?v=1745350105
   web: https://us.tonies.com/products/qai-qai-invisible-universe-tonie
   shop-id: '8961040810135'
-  track-desc: []
+  track-desc:
+  - A Doll's Life
+  - Dancing on the Moon 🎵
+  - The Lost Garden
+  - Last Dance 🎵
+  - A Robot Story
+  - Best Friend 🎵
+  - The Toymaster's Apprentice
+  - Find the Love 🎵
+  - Paper Dolls
+  - Queen Things 🎵
+  - Qai-larella
+  - Bring It On Home 🎵
   ids:
   - audio-id: 1744998647
     hash: 56afb9dca38a72c8c4234be95e89cff595e98a0f

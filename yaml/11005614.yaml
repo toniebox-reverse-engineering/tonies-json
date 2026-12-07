@@ -11,8 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Music-Legends-11005614-PLPTB2MainImageTransparent.png?v=1790784435
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0901/3018/6550/files/LPBD_Music_Legends_Audio_Sample.mp3?v=1788109765
   web: https://us.tonies.com/products/pocket-tonie-little-people-big-dreams-music-legends
   shop-id: '15403239866519'
-  track-desc: []
+  track-desc:
+  - Aretha Franklin
+  - Taylor Swift
+  - Harry Styles
+  - Beyoncé
+  - Prince
+  - Kylie Minogue
   ids: []

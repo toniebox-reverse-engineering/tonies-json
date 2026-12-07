@@ -11,10 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Chris-10000882-PLPTB2MainImageTransparent.png?v=1774967462
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wild_Kratts_-_Chris_Audio_Clip.wav?v=1643909352
   web: https://us.tonies.com/products/wild-kratts-chris-tonie
   shop-id: '7395915956375'
-  track-desc: []
+  track-desc:
+  - The Great Froggyback Ride
+  - Great Creature Tail Fail
   ids:
   - audio-id: 1730763208
     hash: 94f108a91fad6dd42c6615439cc30070e61c77b8

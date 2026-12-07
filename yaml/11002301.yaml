@@ -11,10 +11,32 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Caspar-Babypants-11002301-PLPTB2MainImageTransparent.png?v=1774883299
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/eefc18ff2f71f8197b2096dc5cd6fc99e29b92fcf866da3fd17b52bd/caspar_babypants_sample.mp3
   web: https://us.tonies.com/products/caspar-babypants-tonie
   shop-id: '9409150189719'
-  track-desc: []
+  track-desc:
+  - Run Baby Run 🎵
+  - Butterfly Driving a Truck 🎵
+  - Noodles and Butter 🎵
+  - Stompy The Bear 🎵
+  - All the Fish 🎵
+  - Baby's Driving a Car 🎵
+  - Summer Baby (Let It Ride) 🎵
+  - Jellyfish Jones 🎵
+  - Five White Ducks 🎵
+  - I'm a Nut 🎵
+  - Annabelle Pancake 🎵
+  - The Stump Hotel 🎵
+  - Chicken in the Cornbread 🎵
+  - Free Couch 🎵
+  - Bad Blue Jay 🎵
+  - Sleepy Snail and Speedy Spider 🎵
+  - Googly Eyes 🎵
+  - Woods Behind My Home 🎵
+  - Slugs in the Dust 🎵
+  - Just for You 🎵
+  - Groggy Baby 🎵
+  - All Of Your Life 🎵
   ids:
   - audio-id: 1765400127
     hash: 4e638fb8d305232d4d5818a10218ed532384841b

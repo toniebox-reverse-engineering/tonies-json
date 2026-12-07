@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jungle-Pups_-Chase-11000645-PLPTB2MainImageTransparent.png?v=1774883302
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PP_Chase_Audio_Sample.mp3?v=1716923500
   web: https://us.tonies.com/products/paw-patrol-jungle-pups-chase-tonie
   shop-id: '8258466644119'
-  track-desc: []
+  track-desc:
+  - Paw Patrol Theme Song 🎵
+  - 'Jungle Pups: Pups Save the Meerkat Pirates'
+  - Pups Solve the Mystery of the Missing Art
+  - Pups Save a High-Flying Hen
+  - Pups Save a Sloth
   ids:
   - audio-id: 1717715574
     hash: 0627dd5cb00896fb38ed97f0db0503af6e66ca56

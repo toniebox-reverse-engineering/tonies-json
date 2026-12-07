@@ -11,10 +11,24 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/El-Gato-Con-Botas-en-Espanol-11000927-PLPTB2MainImageTransparent.png?v=1774883336
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/El_Gato_con_Botas_Spanish_Tales_Sample.mp3?v=1760571456
   web: https://us.tonies.com/products/puss-in-boots-espanol
   shop-id: '9185415168151'
-  track-desc: []
+  track-desc:
+  - Intro
+  - El Gato con Botas – Parte 1
+  - El Gato con Botas – Parte 2
+  - El Gato con Botas – Parte 3
+  - El Gato con Botas – Parte 4
+  - Intermedio / Interstitial 1
+  - El Traje Nuevo del Emperador – Parte 1
+  - El Traje Nuevo del Emperador – Parte 2
+  - El Traje Nuevo del Emperador – Parte 3
+  - Intermedio / Interstitial 2
+  - El Rey Midas y el Toque Dorado – Parte 1
+  - El Rey Midas y el Toque Dorado – Parte 2
+  - El Rey Midas y el Toque Dorado – Parte 3
+  - Outro
   ids:
   - audio-id: 1761603311
     hash: b655fb373deb114576ca1eabada330b886730af0

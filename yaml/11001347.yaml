@@ -11,10 +11,28 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/In-Otter-Words-11001347-PLPTB2MainImageTransparent.png?v=1774968635
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/In_Otter_Words_I_Love_You_sample..mp3?v=1771778131
   web: https://us.tonies.com/products/in-otter-words-i-love-you-tonie
   shop-id: '9493729214615'
-  track-desc: []
+  track-desc:
+  - What is Love? 🎵
+  - Suki
+  - The More Love You Give 🎵
+  - How Do You Show Your Love? 🎵
+  - Friends Join the Dance Party
+  - I Love You Round the World and Back 🎵
+  - Pass It On 🎵
+  - Honeybees 🎵
+  - Never Running Out of Love
+  - Heart Beat 🎵
+  - I Love Me 🎵
+  - Loving Who You Are / Special Relationships
+  - Be My Valentine 🎵
+  - Love is Everywhere 🎵
+  - Unconditional Love
+  - Unconditional Love 🎵
+  - Celebrating Love
+  - In Otter Words I Love You 🎵
   ids:
   - audio-id: 1762465249
     hash: 813f1fbdc731a159ddd0c96cbb9e66e5b7f7e608

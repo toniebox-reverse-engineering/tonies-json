@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Word-Party-10001085-PLPTB2MainImageTransparent.png?v=1774883343
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Word_Party_Audio_Clip.mp3?v=1684627572
   web: https://us.tonies.com/products/word-party-tonie
   shop-id: '8007349600407'
-  track-desc: []
+  track-desc:
+  - Welcome to Word Party
+  - Word Party Theme 🎵
+  - Kip's Farm Adventure
+  - Old McKippy's Farm 🎵
+  - The Pickle Game
+  - Lulu Joins the Playdate
+  - Outer Space Adventure
+  - Twinkle Twinkle 🎵
+  - Outer Space Adventure Continued
+  - A Silly Break
+  - Silly Dance 🎵
+  - Submarine Adventure
+  - Kip's Nap time Story
+  - Happy Nappy Party
+  - Goodbye For Now
   ids:
   - audio-id: 1730857488
     hash: e46b76e1336a909f7b40d607b67b3713cf017f52

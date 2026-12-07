@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Percy-11000557-PLPTB2MainImageTransparent.png?v=1774883313
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Percy_Audio_Sample.mp3?v=1730905399
   web: https://us.tonies.com/products/percy-tonie
   shop-id: '8614676267159'
-  track-desc: []
+  track-desc:
+  - Where's Percy
+  - The Biggest Adventure Club
+  - Overnight Stop
+  - The Joke Is on Thomas
+  - Counting Cows
+  - A Very Sodor Valentine
+  - Not-So-Secret Mission
+  - The Mystery of Lookout Mountain
+  - Music Is Everywhere
+  - Let’s Go, Team!
   ids:
   - audio-id: 1733858726
     hash: 2457e3f4f327522a3d63e49395a958dcec5535a5

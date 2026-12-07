@@ -11,10 +11,16 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/How-to-Train-Your-Dragon-10000570-PLPTB2MainImageTransparent.png?v=1774883334
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/How_To_Train_Your_Dragon_sample.mp3?v=1627309993
   web: https://us.tonies.com/products/how-to-train-your-dragon-tonie
   shop-id: '7011182805143'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - What Flies Beneath
+  - Dragon Race
+  - Meet the New Dragon
+  - Homecoming
+  - Closing Music 🎵
   ids:
   - audio-id: 1729840852
     hash: d43fdfeac20e72b3c380fb5c1e3586f3680b02eb

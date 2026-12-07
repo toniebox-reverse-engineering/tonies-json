@@ -11,10 +11,19 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Puss-in-Boots-10000569-PLPTB2MainImageTransparent.png?v=1774883268
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Puss_in_Boots_Audio_Clip_1.mp3?v=1667858834
   web: https://us.tonies.com/products/favorite-tales-puss-in-boots-tonie
   shop-id: '7806510694551'
-  track-desc: []
+  track-desc:
+  - Puss In Boots Part 1
+  - Puss In Boots Part 2
+  - Puss In Boots Part 3
+  - The Emperor's New Clothes Part 1
+  - The Emperor's New Clothes Part 2
+  - The Emperor's New Clothes Part 3
+  - King Midas and the Golden Touch Part 1
+  - King Midas and the Golden Touch Part 2
+  - King Midas and the Golden Touch Part 3
   ids:
   - audio-id: 1758714495
     hash: 8ca98e46f5aa3f29c1f97c5000a7c0e271244ff7

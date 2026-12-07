@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Grinch-10000791-PLPTB2MainImageTransparent.png?v=1774883274
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/TheGrinch_Audio_Clip.mp3?v=1666377057
   web: https://us.tonies.com/products/dr-seuss-how-the-grinch-stole-christmas-tonie
   shop-id: '7801055510679'
-  track-desc: []
+  track-desc:
+  - How the Grinch Stole Christmas!
+  - You’re a Mean One, Mr. Grinch 🎵
+  - I Am Cindy-Lou Who
+  - I Am Max
+  - Whoville News Report
   ids:
   - audio-id: 1654078749
     hash: c17a03c148b2ce7194460ce032b7b6b317afd75d

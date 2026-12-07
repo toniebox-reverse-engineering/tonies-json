@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wild-Survivors-11001248-PLPTB2MainImageTransparent.png?v=1775052472
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/audio_sample_AnimalWorld2_Wild_Survivors_DeepSea.mp3?v=1738085697
   web: https://us.tonies.com/products/animal-world-wild-survivors
   shop-id: '8679950778519'
-  track-desc: []
+  track-desc:
+  - 'Conquerors of the Cold: Animals in the Arctic Regions'
+  - 'Monsters and Mysteries: Animals in the Deep Sea'
+  - 'Flying High: Animals in the Mountains'
+  - 'Dune Dwellers: Animals in the Desert'
   ids:
   - audio-id: 1755076788
     hash: 57d0a6aa3e07bae5651d5dcc887139507793d277

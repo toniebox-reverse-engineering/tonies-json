@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Olaf-10001133-PLPTB2MainImageTransparent.png?v=1774883282
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Olaf_Audio_Clip.mp3?v=1666377058
   web: https://us.tonies.com/products/disney-frozen-olaf-tonie
   shop-id: '7801040011415'
-  track-desc: []
+  track-desc:
+  - When We're Together 🎵
+  - Making Today a Perfect Day 🎵
+  - Olaf's Frozen Adventure
+  - Frozen Fever
+  - That Time of Year (Instrumental) 🎵
+  - Ring in the Season (Instrumental) 🎵
+  - In Summer (Instrumental) 🎵
   ids:
   - audio-id: 1660225952
     hash: 68b14fc549c52b2de061771c06ee59d5b69d041c

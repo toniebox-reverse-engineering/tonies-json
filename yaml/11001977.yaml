@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ryder-11001977-PLPTB2MainImageTransparent.png?v=1774883312
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Paw_Patrol_Ryder_Audio_Sample.mp3?v=1754423692
   web: https://us.tonies.com/products/paw-patrol-ryder-tonie
   shop-id: '9148582101143'
-  track-desc: []
+  track-desc:
+  - PAW Patrol Theme Song 🎵
+  - Pups Save Ryder
+  - Pups Save an Extreme Lunch
+  - Pups Save Ryder’s Surprise
   ids:
   - audio-id: 1758826642
     hash: b36ee799aba5875988d89ae02d4b1268cbd834ea

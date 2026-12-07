@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/101-Dalmatians-10000768-PLPTB2MainImageTransparent.png?v=1774883309
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/101_Dalmatians_audio_sample.mp3?v=1639519086
   web: https://us.tonies.com/products/disney-101-dalmatians-tonie
   shop-id: '7325056598167'
-  track-desc: []
+  track-desc:
+  - Cruella De Vil 🎵
+  - Kanine Krunchies 🎵
+  - Pongo 🎵
+  - 101 Dalmatians 🎵
+  - 101 Dalmatians
   ids:
   - audio-id: 1727876388
     hash: 645fb4f102c216d19c5c014b19ec603e02741aa5

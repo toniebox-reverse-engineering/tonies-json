@@ -11,10 +11,34 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canciones-Para-Contar-en-Espanol-11000743-PLPTB2MainImageTransparent.png?v=1774883324
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/FCS_Counting_Songs_in_Spanish_Sample.mp3?v=1736268371
   web: https://us.tonies.com/products/spanish-counting-songs-tonie
   shop-id: '8623955771543'
-  track-desc: []
+  track-desc:
+  - 1, 2, 3, 4, 5 - Una vez pesqué un pez vivo 🎵
+  - Seis patitos 🎵
+  - Ovejita 🎵
+  - Cuenta conmigo en español 🎵
+  - Las hormiguitas van marchando 🎵
+  - Canción de los números del 1 al 10 🎵
+  - La vaca de la señora O'Leary 🎵
+  - Cuenta conmigo en francés (1-10) 🎵
+  - Hickory Dickory Dock 🎵
+  - Un hombre fue a podar 🎵
+  - Cuenta conmigo en alemán 🎵
+  - Alicia la camella 🎵
+  - Siete pasos 🎵
+  - Cuenta conmigo en mandarín 🎵
+  - Uno, dos, ato el zapato 🎵
+  - Canción de los números del 1 al 20 🎵
+  - En la pradera 🎵
+  - Cuenta conmigo en árabe 🎵
+  - Este viejo 🎵
+  - Diez en la cama 🎵
+  - Una papa, dos papas 🎵
+  - Cuenta conmigo en inglés 🎵
+  - Tres ratones ciegos 🎵
+  - Canción de los números del 10 al 100 🎵
   ids:
   - audio-id: 1760032303
     hash: a41d9a97e43817ea75ef673cc30b8773fff77dfd

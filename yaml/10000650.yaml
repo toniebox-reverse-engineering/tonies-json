@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Curious-George-10000650-PLPTB2MainImageTransparent.png?v=1774883338
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Curious_George_Audio_Clip.mp3?v=1673462009
   web: https://us.tonies.com/products/curious-george-tonie
   shop-id: '7868717367447'
-  track-desc: []
+  track-desc:
+  - George and the Beat
+  - George and the Jug Owl
+  - Hot Dog!
+  - Dine-In Movie
   ids:
   - audio-id: 1673012393
     hash: df6e480cf6d03a691a0cfa4230bdb437b452840f

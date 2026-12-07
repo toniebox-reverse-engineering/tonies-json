@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Funshine-Bear-11000229-PLPTB2MainImageTransparent.png?v=1774883305
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Care_Bears_Funshine_Bear_audio_sample.mp3?v=1701987372
   web: https://us.tonies.com/products/care-bears-funshine-bear-tonie
   shop-id: '8134562447511'
-  track-desc: []
+  track-desc:
+  - Funshine Bear Intro
+  - Summer's Comin' 🎵
+  - Rise and Funshine
+  - I Love To LOL 🎵
+  - The Last Laugh
+  - I Like To Ride My Bike 🎵
+  - Let the Fun Shine
+  - Silver Lining 🎵
+  - Always Time To Care A Lot 🎵
+  - Funshine Outro
   ids:
   - audio-id: 1704752515
     hash: 65065acfacdcc7c773c14c0e439a6761af25894f

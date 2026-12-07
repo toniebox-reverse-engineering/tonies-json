@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Liberty-11000479-PLPTB2MainImageTransparent.png?v=1774883267
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAW_Patrol-Liberty_Audio_Clip.mp3?v=1694643248
   web: https://us.tonies.com/products/paw-patrol-liberty-tonie
   shop-id: '8041408004247'
-  track-desc: []
+  track-desc:
+  - PAW Patrol Theme Song 🎵
+  - Liberty Makes a New Friend
+  - Pups Save the Pup Pup Boogie Contest
+  - Pups Save a Jukebox
+  - Pups Save the Hatchlings
   ids:
   - audio-id: 1732145568
     hash: bfcab6ad612b4788ff3497858134cb9e3df6d09b

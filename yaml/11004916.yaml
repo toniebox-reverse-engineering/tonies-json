@@ -11,8 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Beginner_s-Bible--11004916-PLPTB2MainImageTransparent.png?v=1788962715
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/0eb89bcfbdb17e288dd543d4c9d3e5b459a48fc356f9f1cf2bd5e8a6/pt_the_beginners_bible_audio_sample.mp3
   web: https://us.tonies.com/products/the-beginners-bible-pocket-tonies
   shop-id: '9736971190423'
-  track-desc: []
+  track-desc:
+  - 'Old Testament Part 1 (The Beginning : Deborah Leads the Way)'
+  - 'Old Testament Part 2 (Gideon''s Battle : Jonah and the Big Fish)'
+  - 'New Testament Part 1 (An Angel Visits Mary : Mary and Martha)'
+  - 'New Testament Part 2 (The Lost Sheep : Jesus is Coming!)'
   ids: []

@@ -11,8 +11,12 @@ data:
   age: 8
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Last-Kids-on-Earth-11002572-PLPTB2MainImageTransparent.png?v=1775052475
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobooks_Last_Kids_on_Earth_audio_sample.wav?v=1756829124
   web: https://us.tonies.com/products/audiobook-tonies-last-kids-on-earth
   shop-id: '9095592476823'
-  track-desc: []
+  track-desc:
+  - The Last Kids on Earth
+  - The Last Kids on Earth and the Zombie Parade
+  - The Last Kids on Earth and the Nightmare King
+  - The Last Kids on Earth and the Cosmic Beyond
   ids: []

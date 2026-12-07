@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Hot-Wheels-11002209-PLPTB2MainImageTransparent.png?v=1774883285
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Hot_Wheels_Audio_Sample_Final.mp3?v=1759939893
   web: https://us.tonies.com/products/hot-wheels-tonie
   shop-id: '9185415200919'
-  track-desc: []
+  track-desc:
+  - Ultimate Racers
+  - Haunted Car
+  - Fast Food Cars
+  - Attack of the Octopus
+  - Snake Attack
+  - Dino Dash
   ids:
   - audio-id: 1759961328
     hash: 991197f7ae97273533e96c9824fa264208970bf7

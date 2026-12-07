@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Blippi-11000228-PLPTB2MainImageTransparent.png?v=1774883299
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Blippi_Audio_sample.mp3?v=1708457989
   web: https://us.tonies.com/products/blippi-tonie
   shop-id: '8134562676887'
-  track-desc: []
+  track-desc:
+  - Road Trip To The Construction Site!
+  - Road Trip To The Farm!
+  - Road Trip To The Moon!
+  - Road Trip To A Pirate Ship!
+  - Road Trip To The East African Savanna!
+  - Road Trip To The Outback!
   ids:
   - audio-id: 1710953203
     hash: 04f306387ae7a0b547413df7e6cd1dba7669de4a

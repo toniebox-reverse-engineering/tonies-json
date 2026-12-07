@@ -11,10 +11,28 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holiday-Songs-2-10001764-PLPTB2MainImageTransparent.png?v=1774883305
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holiday_Songs_2_sample_1.mp3?v=1697576908
   web: https://us.tonies.com/products/favorite-childrens-songs-holiday-songs-2-tonie
   shop-id: '8072072659095'
-  track-desc: []
+  track-desc:
+  - The Magic of the Season 🎵
+  - Jingle Bell Rock 🎵
+  - Let’s All Celebrate Hanukkah 🎵
+  - Run Run Rudolph 🎵
+  - We Wish You A Merry Christmas 🎵
+  - Mele Kalikimaka 🎵
+  - The Chipmunk Song (Christmas Don't Be Late) 🎵
+  - The First Noel 🎵
+  - I Saw Three Ships 🎵
+  - It Came Upon A Midnight Clear 🎵
+  - Thankful For You 🎵
+  - Sevivon, Sov, Sov, Sov 🎵
+  - Noche de Paz (Silent Night) 🎵
+  - O Christmas Tree 🎵
+  - Here We Come A-Caroling (Wassail Song) 🎵
+  - Happy New Year 🎵
+  - Auld Lang Syne 🎵
+  - Shchedryk (Instrumental) 🎵
   ids:
   - audio-id: 1760032043
     hash: 5d8004d294c6df959e3bf3471807678e768b5991

@@ -11,10 +11,19 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Avatar-Aang-11003604-PLPTB2MainImageTransparent.png?v=1785168642
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Avatar_the_Last_Airbender_sample.mp3?v=1786636459
   web: https://us.tonies.com/products/avatar-the-last-airbender-aang-tonie
   shop-id: '9682017222807'
-  track-desc: []
+  track-desc:
+  - Prologue
+  - Uncle Iroh’s Wisdom 1
+  - Story 1 - Water
+  - Uncle Iroh’s  Wisdom 2
+  - Story 2 - Earth
+  - Uncle Iroh’s Wisdom 3
+  - Story 3 - Fire
+  - Uncle Iroh’s Wisdom 4
+  - Story 4 - Air
   ids:
   - audio-id: 1788254016
     hash: a2535926952423f19f97f1382bd3434d58028b27

@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Simea-11001242-PLPTB2MainImageTransparent.png?v=1774883268
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Moana_2_sample.mp3?v=1737990162
   web: https://us.tonies.com/products/disney-moana-2-simea-tonie
   shop-id: '8757194457239'
-  track-desc: []
+  track-desc:
+  - Moana 2 Story Part 1
+  - Moana 2 Story Part 2
+  - Moana 2 Story Part 3
+  - Moana 2 Story Part 4
+  - Beyond 🎵
+  - Get Lost 🎵
+  - Can I Get A Chee Hoo? 🎵
   ids:
   - audio-id: 1759218085
     hash: a9ec1986d4092c2ab0f375b6de34e6b6df6c8f03

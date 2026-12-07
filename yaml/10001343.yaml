@@ -11,10 +11,13 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Giraffes-Can_t-Dance-10001343-PLPTB2MainImageTransparent.png?v=1774883309
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/GiraffesCantDance_Audio_Clip.mp3?v=1666381195
   web: https://us.tonies.com/products/giraffes-cant-dance-tonie
   shop-id: '7806566563991'
-  track-desc: []
+  track-desc:
+  - Giraffes Can’t Dance
+  - Giraffes Can’t Dance Read Along
+  - Giraffes Can’t Dance Songs 🎵
   ids:
   - audio-id: 1732157228
     hash: cb3a361d11df7aac7f237fcf7015ef85af374d39

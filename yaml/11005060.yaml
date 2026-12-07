@@ -11,8 +11,28 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Around-the-World-in-100-Words-11005060-PLPTB2MainImageTransparent.png?v=1790118193
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Around_the_World_in_100_Words_Sample.mp3?v=1790115085
   web: https://us.tonies.com/products/around-the-world-in-100-words-pocket-tonies
   shop-id: '9685640970391'
-  track-desc: []
+  track-desc:
+  - 'Spanish Episode 1: The Park'
+  - 'Spanish Episode 2: Supermarket'
+  - 'Spanish Episode 3: Movie Theater'
+  - 'Spanish Episode 4: Mexico City'
+  - 'Spanish Episode 5: Trip to the Zoo'
+  - 'French Episode 1: Paris'
+  - 'French Episode 2: Movie Theater'
+  - 'French Episode 3: Cafe'
+  - 'French Episode 4: The Park'
+  - 'French Episode 5: Family Birthday Party'
+  - 'German Episode 1: Family Photo'
+  - 'German Episode 2: Day in the Woods'
+  - 'German Episode 3: Movie Theater'
+  - 'German Episode 4: Berlin'
+  - 'German Episode 5: Restaurant'
+  - 'Mandarin Episode 1: The Park'
+  - 'Mandarin Episode 2: Movie Theater'
+  - 'Mandarin Episode 3: Beijing'
+  - 'Mandarin Episode 4: Snack Time'
+  - 'Mandarin Episode 5: Family Dance Party'
   ids: []

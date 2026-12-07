@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Everest-10001872-PLPTB2MainImageTransparent.png?v=1775511082
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Everest_Audio_Clip.mp3?v=1676675096
   web: https://us.tonies.com/products/paw-patrol-everest-tonie
   shop-id: '7926752051351'
-  track-desc: []
+  track-desc:
+  - Paw Patrol Theme Song 🎵
+  - The New Pup
+  - Pups Save the Deer
+  - Pups and a Whale of a Tale
   ids:
   - audio-id: 1730751324
     hash: de3532346d1e556250acc619288211da7895291e

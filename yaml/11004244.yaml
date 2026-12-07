@@ -11,8 +11,11 @@ data:
   age: 8
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ralph-S.-Mouse-11004244-PLPTB2MainImageTransparent.png?v=1775052476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ralph_S._Mouse_Audio_Sample.mp3?v=1770068765
   web: https://us.tonies.com/products/book-tonies-ralph-the-mouse-collection
   shop-id: '9485293879447'
-  track-desc: []
+  track-desc:
+  - 'Book 1: The Mouse and the Motorcycle'
+  - 'Book 2: Runaway Ralph'
+  - 'Book 3: Ralph S. Mouse'
   ids: []

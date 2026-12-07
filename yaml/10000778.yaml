@@ -11,10 +11,16 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mater-10000778-PLPTB2MainImageTransparent.png?v=1774883274
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mater_sample.mp3?v=1658180101
   web: https://us.tonies.com/products/disney-pixar-cars-mater-tonie
   shop-id: '7654007537815'
-  track-desc: []
+  track-desc:
+  - Our Town 🎵
+  - Sh-Boom 🎵
+  - Behind the Clouds 🎵
+  - My Heart Would Know 🎵
+  - Air Mater
+  - Moon Mater
   ids:
   - audio-id: 1651741649
     hash: 99d643066f7e46e952f7d86acebdfcdc5599a8fd

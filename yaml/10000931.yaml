@@ -11,10 +11,18 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Horse-10000931-PLPTB2MainImageTransparent.png?v=1774967462
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/NGK_Horse_Audio_Clip.mp3?v=1666377057
   web: https://us.tonies.com/products/national-geographic-kids-horse-tonie
   shop-id: '7806559486103'
-  track-desc: []
+  track-desc:
+  - Horse History
+  - Horses Around the World
+  - Super Senses
+  - Horse Talk
+  - Saddle Up!
+  - Walk, Trot, Canter, Gallop
+  - Wild Horses
+  - Horse Care and Preservation
   ids:
   - audio-id: 1658235195
     hash: edb5d9e07286b2c2cae6248ff2937aade04c8445

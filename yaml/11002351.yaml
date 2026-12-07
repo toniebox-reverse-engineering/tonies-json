@@ -11,10 +11,11 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Jaguar-11002351-PLPTB2MainImageTransparent.png?v=1774883266
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Jaguar_sample.mp3?v=1768239945
   web: https://us.tonies.com/products/sleepy-jaguar-tonie
   shop-id: '9425040474263'
-  track-desc: []
+  track-desc:
+  - Lullabies From the Sleepy Jungle 🎵
   ids:
   - audio-id: 1763593030
     hash: e232947029509e31fe18fe468d93c26ae9a36003

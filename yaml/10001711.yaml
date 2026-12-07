@@ -11,10 +11,48 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Maestro-10001711-PLPTB2MainImageTransparent.png?v=1774883267
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Maestro_sample.mp3?v=1696537128
   web: https://us.tonies.com/products/maestro-tonie
   shop-id: '8072079147159'
-  track-desc: []
+  track-desc:
+  - Maestro Introduction
+  - 'Mendelssohn: Symphony No. 4 in A Major, Op. 90 “Italian”: I. Allegro vivace  🎵'
+  - Composers, Music Notes & Melodies
+  - 'Prokofiev: Romeo & Juliet, Act. 1. Scene XIII, Dance of the Knights 🎵'
+  - Musical Time
+  - 'Strauss Jr.: The Blue Danube Waltz, Op. 314 🎵'
+  - Tempo
+  - 'Berlioz: Symphonie fantastique, Op. 14 H. 48: II. Un bal 🎵'
+  - Dynamics
+  - 'Elgar: Enigma Variations, Op. 36_ Variation IX. Nimrod 🎵'
+  - Instrument Families
+  - 'Debussy: Prelude to the Afternoon of a Faun, L. 86 🎵'
+  - Woodwinds
+  - 'Mozart: Serenade No. 10 in B-Flat Major, K. 361 “Gran Partita” I. Largo – Molto
+    Allegro 🎵'
+  - Strings
+  - 'Sibelius: Symphony No. 5 in E-Flat Major, Op. 82 III. Allegro Molto 🎵'
+  - Pizzicato
+  - 'Strauss Jr.: Pizzicato Polka 🎵'
+  - Brass
+  - 'Tchaikovsky: Capriccio Italien, Op. 45 🎵'
+  - Tchaikovsky
+  - 'Tchaikovsky: Symphony No. 4 in F Minor, Op. 36 I. Andante sostenuto 🎵'
+  - Percussion (Part 1)
+  - 'Mussorgsky: Pictures at an Exhibition_ XV. No 10. The Great Gate of Kiev 🎵'
+  - Percussion (Part 2)
+  - 'Holst: The Planets, Op. 32_ IV. Jupiter, the Bringer of Jollity 🎵'
+  - Piano & Harp (Part 1)
+  - 'Rachmaninov: Piano Concerto No. 2 in C Minor, Op. 18_ I. Moderato 🎵'
+  - Piano & Harp (Part 2)
+  - 'Bizet: Suite from Carmen_ III. Entr’acte, Act III (Intermezzo) 🎵'
+  - Voice (Part 1)
+  - 'Beethoven: Symphony No 9 Choral, IV. Presto - Allegro ma non troppo - Vivace
+    - Adagio cantabile _Ode to Joy 🎵'
+  - Voice (Part 2) & Recap
+  - 'Haydn: An Imaginary Orchestral Journey VII. Finale. Prestissimo (From Symphony
+    No. 60 in C Major, Hob.I_60) 🎵'
+  - Tuning & Maestro Farewell
   ids:
   - audio-id: 1732110329
     hash: fcc7f23864fdb032b5359f5ad3004eeaf666a202

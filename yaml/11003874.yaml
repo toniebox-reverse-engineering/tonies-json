@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cuddle-Minnie-11003874-PLPTB2MainImageTransparent.png?v=1774883316
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CuddleTonie_Minnie_AudioSample.mp3?v=1770045222
   web: https://us.tonies.com/products/cuddle-tonie-disney-minnie-mouse
   shop-id: '9425040375959'
-  track-desc: []
+  track-desc:
+  - Minnie Says Hello
+  - 'Story: Minnie''s Secret Scavenger Hunt'
+  - Baking with Minnie
+  - 'Story: A Nice Day for a Sail'
+  - Minnie at the Neighborhood Parade
+  - 'Story: The Bravest Dog'
+  - Birdwatching with Minnie
+  - Minnie’s Soundscape 🎵
   ids:
   - audio-id: 1770108995
     hash: 2dbbaf2f2a69543f421bba7db773923a86a96281

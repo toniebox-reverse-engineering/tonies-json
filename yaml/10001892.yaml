@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jessie-10001892-PLPTB2MainImageTransparent.png?v=1774883284
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Toy_Story_3_audio_sample.mp3?v=1703092653
   web: https://us.tonies.com/products/disney-pixar-toy-story-jessie-tonie
   shop-id: '8143489892503'
-  track-desc: []
+  track-desc:
+  - Toy Story 3 Story
+  - We Belong Together 🎵
+  - Toy Story 4 Story
+  - I Can't Let You Throw Yourself Away 🎵
   ids:
   - audio-id: 1721192977
     hash: 766c77b64e7d3f752669aba321e48fcdd1492ea2

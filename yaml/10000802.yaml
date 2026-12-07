@@ -11,10 +11,12 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gabby_s-Dollhouse-10000802-PLPTB2MainImageTransparent.png?v=1774883278
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gabby_s_Dollhouse_Audio_Clip.mp3?v=1663873442
   web: https://us.tonies.com/products/gabbys-dollhouse-tonie
   shop-id: '7789658374295'
-  track-desc: []
+  track-desc:
+  - DJ Catnip Gets His Groove Back
+  - Fairy Festival
   ids:
   - audio-id: 1731463861
     hash: c71dcf897640bf2398e38b2e3cfbe162a11f3ffd

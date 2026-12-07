@@ -11,8 +11,25 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sing-Along-Songs-11003419-PLPTB2MainImageTransparent.png?v=1793822537
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/FCS_Sing-Along_Songs_sample.mp3?v=1686781051
   web: https://us.tonies.com/products/fcs-sing-along-songs-tonie
   shop-id: '15475612975255'
-  track-desc: []
+  track-desc:
+  - John Jacob Jingleheimer Schmidt (song)
+  - I’ve Been Working on the Railroad (song)
+  - I’ve Got a Car That’s Made of Tin (song)
+  - Bate Bate Chocolate (song)
+  - Go Mango Walk (song)
+  - Baby Bumblebee (song)
+  - Little Red Caboose (song)
+  - An Austrian Went Yodeling (song)
+  - Sing A Song of Sixpence (song)
+  - When the Saints Go Marching In/This Train (song)
+  - Four White Horses (song)
+  - There’s a Hole in the Bottom of the Sea (song)
+  - Hey Diddle Diddle (song)
+  - Apples and Bananas (song)
+  - T-O-N-I-E (song)
+  - Where Oh Where Has My Little Dog Gone? (song)
+  - Rig-A-Jig-Jig (song)
   ids: []

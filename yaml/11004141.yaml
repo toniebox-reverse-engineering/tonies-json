@@ -11,8 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Barbie-11004141-PLPTB2MainImageTransparent.png?v=1787591355
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/b8fb5e17760032fc70ffca08d68030c3993f4ca39b130b6e13050c6b/barbie_audio_sample.mp3
   web: https://us.tonies.com/products/barbie-you-can-be-anything-tonie
   shop-id: '9699798843543'
-  track-desc: []
+  track-desc:
+  - Career Week Assignment
+  - Wildlife Veterinarian
+  - Fashion Designer
+  - Surf Shop CEO
+  - Video Game Developer
+  - Career Week Presentations
   ids: []

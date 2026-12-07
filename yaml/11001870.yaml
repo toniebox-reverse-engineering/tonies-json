@@ -11,8 +11,26 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Marty-the-Monkey-11001870-PLPTB2MainImageTransparent.png?v=1774883315
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Movement_Monkey_Audio_Sample.mp3?v=1748886895
   web: https://us.tonies.com/products/mindfulness-movement-with-marty-the-monkey-tonie
   shop-id: '8985771770007'
-  track-desc: []
+  track-desc:
+  - Tonies Original Intro
+  - Tree Trekking Intro
+  - Tree Climb Stretch
+  - Tuning in Moment
+  - Free Jumping
+  - Mindful Marching
+  - Waterfall Wading
+  - Star Jumps
+  - Synchronized Swimming Routine
+  - Small Steps Big Changes
+  - Squeeze and Release
+  - Curling Into a Ball + Game
+  - Rainfall Massage
+  - Flying Free
+  - Flamingo Flight Home
+  - Shake It Out
+  - Outro
+  - Tonies Original Outro
   ids: []

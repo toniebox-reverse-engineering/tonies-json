@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jungle-Pups_-Marshall-11000646-PLPTB2MainImageTransparent_e490e6e1-0818-4873-a06e-648aa60c6260.png?v=1774883270
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PP_Marshall_Audio_Sample.mp3?v=1716923500
   web: https://us.tonies.com/products/paw-patrol-jungle-pups-marshall-tonie
   shop-id: '8258467790999'
-  track-desc: []
+  track-desc:
+  - Paw Patrol Theme Song 🎵
+  - 'Jungle Pups: Pups Save the Big, Big Animals'
+  - Pups Save Alex’s Feathery Friends
+  - Pups Save a Trophy
   ids:
   - audio-id: 1717716578
     hash: 919e6a30c87343c73232b9658fec1ab957fcfa15

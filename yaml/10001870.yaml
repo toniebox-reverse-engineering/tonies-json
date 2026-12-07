@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pete-the-Cat_-Rock-On_-10001870-PLPTB2MainImageTransparent.png?v=1774883338
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pete_the_Cat__Rock_On__Audio_Clip.mp3?v=1666377056
   web: https://us.tonies.com/products/pete-the-cat-rock-on-tonie
   shop-id: '7806556897431'
-  track-desc: []
+  track-desc:
+  - Pete the Cat’s Groovy Imagination
+  - Pete the Cat and the New Guy
+  - 'Pete the Cat: The Wheels on the Bus'
+  - 'Pete the Cat: Out of This World'
+  - 'Pete the Cat: Crayons Rock!'
+  - 'Pete the Cat: Cavecat Pete'
+  - 'Pete the Cat: Old MacDonald Had a Farm'
+  - 'Pete the Cat: Robo-Pete'
+  - Pete the Cat Checks Out the Library
+  - 'Pete the Cat: Rock On, Mom and Dad!'
   ids:
   - audio-id: 1659527214
     hash: 0d875825aaafe4a92abcd8e976c2cc5aabde2769

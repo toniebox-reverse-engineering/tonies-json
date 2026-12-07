@@ -11,8 +11,23 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Comegalletas-en-Espanol-11002137-PLPTB2MainImageTransparent.png?v=1774883297
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cookie_Monster_SPANISH_PDP_Sample_1.mp3?v=1756389000
   web: https://us.tonies.com/products/sesame-street-cookie-monster-espanol
   shop-id: '9148582035607'
-  track-desc: []
+  track-desc:
+  - ¡Bienvenidos a Sesame Street
+  - 'Día de sol: Tema de Sesame Street'
+  - Introducción a los hábitos saludables - Parte 1
+  - Canción del saludo 🎵
+  - Introducción a los hábitos saludables - Parte 2
+  - Desafío del súper refrigerio
+  - El foodie truck de Comegalletas
+  - G de galleta 🎵
+  - Cocinando con Comegalletas - Parte 1
+  - Yo esperar, quererlas 🎵
+  - Cocinando con Comegalletas - Parte 2
+  - ¿Quién moverse? 🎵
+  - Juegos de Comegalletas
+  - Fiesta de baile de Comegalletas
+  - Relajación monstruosa
   ids: []

@@ -11,10 +11,25 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Revolting-Rhymes-10001227-PLPTB2MainImageTransparent.png?v=1774883273
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Revolting_Rhymes_AudioClip.mp3?v=1692819947
   web: https://us.tonies.com/products/roald-dahl-revolting-rhymes-tonie
   shop-id: '8041066135703'
-  track-desc: []
+  track-desc:
+  - Cinderella
+  - Jack and the Beanstalk
+  - Snow White and the Seven Dwarfs
+  - Goldilocks and the Three Bears
+  - Little Red Riding Hood and the Wolf
+  - The Three Little Pigs
+  - The Pig
+  - The Crocodile
+  - The Lion
+  - The Scorpion
+  - The Anteater
+  - The Porcupine
+  - The Cow
+  - The Toad and the Snail
+  - The Tummybeast
   ids:
   - audio-id: 1732055509
     hash: 7d97321c7209735eeb457d2fb3f17f6163997cf0

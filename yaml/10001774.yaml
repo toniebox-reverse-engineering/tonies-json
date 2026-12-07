@@ -11,10 +11,13 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Iron-Man-10001774-PLPTB2MainImageTransparent.png?v=1781892820
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/MARVEL_Iron_Man_Audio_Sample.mp3?v=1782150032
   web: https://us.tonies.com/products/marvel-iron-man-tonie
   shop-id: '9647753035927'
-  track-desc: []
+  track-desc:
+  - 'Iron Man: Invincible!'
+  - 'Iron Man: Time Warp Teamwork'
+  - 'Iron Man: Attack of the Sludge'
   ids:
   - audio-id: 1780999290
     hash: d3c609cc19dc43922d34b2c97d8bca4f5351ab24

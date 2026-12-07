@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Chicka-Chicka-Boom-Boom-10000926-PLPTB2MainImageTransparent.png?v=1774883325
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Chicka_Chicka_Boom_Boom_Audio_Clip.mp3?v=1647013834
   web: https://us.tonies.com/products/chicka-chicka-boom-boom-tonie
   shop-id: '7465440411799'
-  track-desc: []
+  track-desc:
+  - Chicka Chicka Boom Boom
+  - Chicka Chicka Boom Boom Song 🎵
+  - Chicka Chicka 1, 2, 3
+  - Words
+  - 10 Little Caterpillars
+  - Chicka Chicka Bum Bum (en español)
+  - Chicka Chicka Bum Bum Song (en español) 🎵
+  - Chicka Chicka Uno Dos Tres (en español)
+  - Palabras (en español)
+  - Diez Pequenas Orugas( en español)
   ids:
   - audio-id: 1730760892
     hash: 9bf6ab28975302999006ef284b68ae1107c56308

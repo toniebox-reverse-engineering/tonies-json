@@ -11,8 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sound-Atlas-11005054-PLPTB2MainImageTransparent.png?v=1790784255
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sound_Atlas_Sample.wav?v=1787779219
   web: https://us.tonies.com/products/pocket-tonies-sound-atlas
   shop-id: '15403239735447'
-  track-desc: []
+  track-desc:
+  - Asia
+  - Africa
+  - Europe
+  - South America
   ids: []

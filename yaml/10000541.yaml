@@ -11,10 +11,12 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Gruffalo-10000541-PLPTB2MainImageTransparent.png?v=1774883316
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/01_The_Gruffalo_Story_01_Snippet.mp3?v=1598036836
   web: https://us.tonies.com/products/julia-donaldson-gruffalo-tonie
   shop-id: '5458365776023'
-  track-desc: []
+  track-desc:
+  - The Gruffalo Story
+  - The Gruffalo Song 🎵
   ids:
   - audio-id: 1538986377
     hash: 843d8b52f017a517ec15d457d83711b72d84601c

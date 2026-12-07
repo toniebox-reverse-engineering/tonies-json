@@ -11,10 +11,19 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peppa-Pig-10000543-PLPTB2MainImageTransparent.png?v=1774883305
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peppa_Pig_audio_sample.mp3?v=1620837357
   web: https://us.tonies.com/products/peppa-pig-tonie
   shop-id: '6807578935447'
-  track-desc: []
+  track-desc:
+  - Peppa Goes Around the World
+  - George’s Balloon
+  - Peppa Goes on Holiday
+  - Peppa Goes Skiing
+  - Peppa Goes Boating
+  - Miss Rabbit’s Day Off
+  - Peppa’s New Neighbours
+  - Peppa’s Fishy Friends
+  - Peppa and the Noisy Baby
   ids:
   - audio-id: 1728048748
     hash: 7f05099d3a8ee4c0c2badb8e53dc42b5d6cd5b2b

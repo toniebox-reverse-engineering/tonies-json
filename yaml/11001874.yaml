@@ -11,10 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Greta-the-Elephant-11001874-PLPTB2MainImageTransparent.png?v=1774883312
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Affirmations_Elephant_Audio_Sample.mp3?v=1748886895
   web: https://us.tonies.com/products/mindfulness-affirmations-with-greta-the-elephant-tonie
   shop-id: '8985769050263'
-  track-desc: []
+  track-desc:
+  - Intro
+  - 'Exercise 1: Getting Ready'
+  - 'Affirmation 1: I Am Confident'
+  - The Forest of Affirmation
+  - 'Exercise 2: Worry Visualization'
+  - 'Exercise 3: Heart Hug'
+  - 'Exercise 4: Chanting With Om'
+  - 'Affirmation 2: I Am Brave'
+  - The Grasslands of Growth
+  - 'Exercise 5: The Power of Yet'
+  - 'Exercise 6: Flip It'
+  - 'Affirmation 3: I Am Capable'
+  - The Sea of Feelings
+  - 'Exercise 7: Count to Calm'
+  - 'Exercise 8: Mindful Minute'
+  - 'Exercise 9: Journey Home Meditation'
+  - Outro
   ids:
   - audio-id: 1751407840
     hash: 67711251579830442b7aaeac0b7a971cc11d750d

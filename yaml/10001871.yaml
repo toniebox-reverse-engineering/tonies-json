@@ -11,10 +11,21 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Soul-10001871-PLPTB2MainImageTransparent.png?v=1774883312
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Soul_sample.mp3?v=1701274943
   web: https://us.tonies.com/products/disney-pixar-soul-tonie
   shop-id: '8134366855319'
-  track-desc: []
+  track-desc:
+  - Soul
+  - Born to Play 🎵
+  - Bigger Than Us 🎵
+  - The Great Before/U Seminar 🎵
+  - Jump to Earth 🎵
+  - Joe's Lowdown Blues 🎵
+  - Terry Time 🎵
+  - Looking at Life 🎵
+  - Pursuit/Terry's World 🎵
+  - Spiritual Connection 🎵
+  - Just Us 🎵
   ids:
   - audio-id: 1695646253
     hash: 648c14b3ef05d4b8e8c045455d26cc3b1c8582f6

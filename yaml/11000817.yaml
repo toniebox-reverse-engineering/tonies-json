@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Monsters-University-11000817-PLPTB2MainImageTransparent.png?v=1774883312
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Monsters_University_sample.mp3?v=1752007076
   web: https://us.tonies.com/products/disney-pixar-monsters-university-tonie
   shop-id: '9095584383127'
-  track-desc: []
+  track-desc:
+  - Monsters University Story Part 1
+  - Monsters University Story Part 2
+  - Monsters University Story Part 3
+  - Monsters University Story Part 4
+  - Monsters University Story Part 5
+  - Monsters University Story Part 6
   ids:
   - audio-id: 1758703982
     hash: a4e02b400edbe8cfff32303ec610ccc3a45bb6fb

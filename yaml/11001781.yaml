@@ -11,10 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CoComelon-Cody-11001781-PLPTB2MainImageTransparent.png?v=1774883286
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cocomelon_Cody_Sample_679b1f5d-4fc6-411b-92a3-b10a1ab333b7.mp3?v=1745950977
   web: https://us.tonies.com/products/cocomelon-cody-tonie
   shop-id: '8961124434071'
-  track-desc: []
+  track-desc:
+  - Cody Song 🎵
+  - Mister Dinosaur Song 🎵
+  - African Melody Song 🎵
+  - Cody's Spy Song 🎵
+  - I'm Going to be a Big Brother 🎵
+  - Home Sweet Home (Nursery) 🎵
+  - Baby in the Mirror 🎵
+  - Anansi Song 🎵
+  - Cody's Dino Birthday 🎵
+  - Cody and Cece Nature Walk Song 🎵
+  - Car Seat Song 🎵
+  - Dinoland Birthday 🎵
+  - Cody's Bath Song 🎵
+  - Hair Wash Day 🎵
+  - Cody's Dino Day Comes True 🎵
+  - Bad Dream Song 🎵
+  - Goodbye Song 🎵
   ids:
   - audio-id: 1744998761
     hash: d0177c49fe74d8c325f5f99e470de80f538c41ec

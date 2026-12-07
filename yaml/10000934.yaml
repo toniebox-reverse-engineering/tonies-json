@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Fantasia-10000934-PLPTB2MainImageTransparent.png?v=1774883315
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Fantasia_sample.mp3?v=1634332941
   web: https://us.tonies.com/products/disney-fantasia-tonie
   shop-id: '7223007674519'
-  track-desc: []
+  track-desc:
+  - The Sorcerer’s Apprentice
+  - Toccata and Fugue in D Minor, BWV 565 🎵
+  - The Nutcracker Suite, Op. 71A, Dance of the Sugar Plum Fairy 🎵
+  - Symphony No. 6 (“Pastoral”), Op. 68, I. Allegro Ma Non Troppo 🎵
+  - Dance of the Hours from the opera “La Gioconda” 🎵
   ids:
   - audio-id: 1630941454
     hash: db422f7c96632f74f475756427d2d9fd58d309b6

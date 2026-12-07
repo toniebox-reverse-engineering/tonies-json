@@ -1,7 +1,7 @@
 article: '11002140'
 lock-data: false
 data:
-- series: Aprendiendo a ir al baño
+- series: Aprendiendo A Ir Al Baño Tonie (en Español)
   series-id: null
   episode: Potty Training Tonie (en Español)
   release: 1761782400
@@ -11,10 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Aprendiendo-A-Ir-Al-Bano-en-Espanol-11002140-PLPTB2MainImageTransparent.png?v=1774883267
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spanish_Potty_-_Aprendiendo_a_ir_al_bano_Sample_mixdown.mp3?v=1758592643
   web: https://us.tonies.com/products/potty-training-tonie-en-espanol
   shop-id: '9161066283159'
-  track-desc: []
+  track-desc:
+  - Introducción al aprendizaje para dejar el pañal
+  - La hora del bañito 🎵
+  - Jaime y Jazmin - Parte 1
+  - Trataré mañana 🎵
+  - Jaime y Jazmin - Parte 2
+  - Calzones a bailar 🎵
+  - Intermedio
+  - Toditos todos vamos al baño 🎵
+  - ¡A limpiarse!
+  - ¡A lavarse las manos!
+  - 'Quiz: ¿Cuándo deberías ir al baño?'
+  - No botes todo... al bañito 🎵
+  - Por qué vamos al baño, también conocido como el emocionante y extra especial viaje
+    de montaña rusa de la digestión
+  - Los mejores calzones de todos los tiempos
+  - Calzones a bailar 🎵 (Reprise)
+  - Despedida
   ids:
   - audio-id: 1760213397
     hash: 401af1731a2bebe36863a55612d6a35c481d7a95

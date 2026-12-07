@@ -11,8 +11,12 @@ data:
   age: 8
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/E.B.-White-11002619-PLPTB2MainImageTransparent.png?v=1775052475
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobooks_E.B._White_Collection_Audio_Sample_1.wav?v=1756917602
   web: https://us.tonies.com/products/audiobook-tonies-eb-white-collection
   shop-id: '9160670773399'
-  track-desc: []
+  track-desc:
+  - Stuart Little
+  - The Trumpet of the Swan
+  - Charlotte's Web (classic)
+  - Charlotte's Web (audioplay)
   ids: []

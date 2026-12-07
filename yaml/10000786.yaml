@@ -11,8 +11,32 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Frog-and-Toad-10000786-PLPTB2MainImageTransparent.png?v=1774968634
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Frog_and_Toad_Audio_Sample.mp3?v=1771778131
   web: https://us.tonies.com/products/frog-and-toad-tonie
   shop-id: '9493729116311'
-  track-desc: []
+  track-desc:
+  - Frog and Toad Are Friends – Intro
+  - Frog and Toad Are Friends – Spring
+  - Frog and Toad Are Friends – The Story
+  - Frog and Toad Are Friends – A Lost Button
+  - Frog and Toad Are Friends – A Swim
+  - Frog and Toad Are Friends – The Letter
+  - Frog and Toad Together – Intro
+  - Frog and Toad Together – A List
+  - Frog and Toad Together – The Garden
+  - Frog and Toad Together – Cookies
+  - Frog and Toad Together – Dragons and Giants
+  - Frog and Toad All Year – Intro
+  - Frog and Toad All Year – Down the Hill
+  - Frog and Toad All Year – Ice Cream
+  - Frog and Toad All Year – The Surprise
+  - Frog and Toad All Year – Christmas Eve
+  - Days with Frog and Toad – Intro
+  - Days with Frog and Toad – The Dream
+  - Days with Frog and Toad – Tomorrow
+  - Days with Frog and Toad – The Kite
+  - Days with Frog and Toad – Shivers
+  - Days with Frog and Toad – The Hat
+  - Days with Frog and Toad – Alone
+  - Days with Frog and Toad – Outro
   ids: []

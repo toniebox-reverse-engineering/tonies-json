@@ -11,10 +11,17 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Donatello-11002720-PLPTB2MainImageTransparent.png?v=1790118476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tales_of_Teenage_Mutant_Ninja_Turtles_Donatello_PDP_Sample_01.mp3?v=1788193926
   web: https://us.tonies.com/products/tmnt-donatello-tonie
   shop-id: '9685640773783'
-  track-desc: []
+  track-desc:
+  - Meet the Turtles
+  - Theme Song
+  - Adventure part 1
+  - Cliffhangers
+  - Adventure part 2
+  - Metalhead wonders
+  - Adventure part 3
   ids:
   - audio-id: 1788446085
     hash: 3bde5c76b935a1f46380f50226a977afb728a8ef

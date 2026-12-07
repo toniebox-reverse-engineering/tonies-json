@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Kid-Comedy-11000709-PLPTB2MainImageTransparent.png?v=1775052471
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tonies_Blocks_-_Kid_Comedy_sample_Knock_Knock_06208bd2-598d-4a3b-b461-070530880a75.mp3?v=1697573803
   web: https://us.tonies.com/products/clever-tonies-set-kid-comedy
   shop-id: '8076776112279'
-  track-desc: []
+  track-desc:
+  - Joke-Telling
+  - Knock-Knock Jokes
+  - Pranks
+  - Riddles
   ids:
   - audio-id: 1739266820
     hash: 4373addf23eb096ebc935bc1de2e6e9f34b5f9e4

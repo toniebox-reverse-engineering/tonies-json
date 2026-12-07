@@ -11,10 +11,20 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alice_s-Adventures-in-Wonderland-11000446-PLPTB2MainImageTransparent.png?v=1774883320
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alice_sample.mp3?v=1746554301
   web: https://us.tonies.com/products/alices-adventures-in-wonderland-tonie
   shop-id: '8984500895895'
-  track-desc: []
+  track-desc:
+  - 'Chapter 1: Down the Rabbit-Hole'
+  - 'Chapter 2: The Pool of Tears'
+  - 'Chapter 3: A Strange Race and a Long Tale'
+  - 'Chapter 4: The Rabbit Sends in a Little Bill'
+  - 'Chapter 5: Advice from a Caterpillar'
+  - 'Chapter 6: The Cheshire Cat and His Grin'
+  - 'Chapter 7: A Mad Tea-Party'
+  - 'Chapter 8: The Queen''s Croquet-Ground'
+  - 'Chapter 9: Who Stole the Tarts?'
+  - 'Chapter 10: Alice''s Evidence'
   ids:
   - audio-id: 1748878613
     hash: b40f62c5cebd58d52748b2545142a20f5a35e16f

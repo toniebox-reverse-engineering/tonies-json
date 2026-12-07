@@ -11,10 +11,11 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Sheep-Lullabies-11001285-PLPTB2MainImageTransparent.png?v=1774883271
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Sheep_2_Audio_Sample_shortened.mp3?v=1772133174
   web: https://us.tonies.com/products/sleepy-sheep-lullabies-meadow-tonie
   shop-id: '8539707605143'
-  track-desc: []
+  track-desc:
+  - Lullabies from the meadow 🎵
   ids:
   - audio-id: 1775668759
     hash: db62c729b5ad67ca10cbd0f3fbaca61671aaaa2b

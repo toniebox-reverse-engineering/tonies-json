@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Abby-Cadabby-11000749-PLPTB2MainImageTransparent.png?v=1774883266
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/abby._pdp_sample.wav?v=1734448643
   web: https://us.tonies.com/products/sesame-street-abby-cadabby-tonie
   shop-id: '8614605815959'
-  track-desc: []
+  track-desc:
+  - Sunny Days Theme Song & Welcome to Sesame Street! 🎵
+  - Hello song 🎵
+  - Introducing Abby Cadabby’s Wand
+  - Words and Rhymes game
+  - I Love Words song 🎵
+  - Fairytales
+  - Silly Story game
+  - For Broccoli Hurray-Hurrah song 🎵
+  - Silly Story 2 game
+  - Nursery Rhymes
+  - Mary Had a Little Lamb song 🎵
+  - Muffin Man
+  - My Own Fairytale Song 🎵
+  - An Abby Tale
+  - Getting Ready for Bed/Monster Cool Down
   ids:
   - audio-id: 1735411187
     hash: dc8429c5a346130ec5932da548fa8171fdbeb93c

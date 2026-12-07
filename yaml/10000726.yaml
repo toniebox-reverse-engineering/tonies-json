@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Skye-10000726-PLPTB2MainImageTransparent.png?v=1774883299
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAWPatrolSkye_AudioClip.mp3?v=1650990300
   web: https://us.tonies.com/products/paw-patrol-skye-tonie
   shop-id: '7173602246807'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - Theme Song 🎵
+  - Pups Save a High-Flying Skye
+  - Pups Go For the Gold
+  - Pups Save Ace's Birthday Surprise
+  - Closer
   ids:
   - audio-id: 1632404828
     hash: 62fcb54a0ef85e63921ac96ec35b55bd2501710d

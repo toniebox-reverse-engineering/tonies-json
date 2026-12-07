@@ -11,8 +11,11 @@ data:
   age: 9
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Chronicles-of-Narnia-Part-2-11003690-PLPTB2MainImageTransparent.png?v=1775052476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Chronicles_of_Narnia_Books_5-7_sample_2.mp3?v=1769022994
   web: https://us.tonies.com/products/audiobooks-chronicles-of-narnia-part-two
   shop-id: '9409150156951'
-  track-desc: []
+  track-desc:
+  - The Voyage of the Dawn Treader
+  - The Silver Chair
+  - The Last Battle
   ids: []

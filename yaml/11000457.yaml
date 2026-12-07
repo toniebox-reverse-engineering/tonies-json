@@ -11,10 +11,13 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Calm-11000457-PLPTB2MainImageTransparent.png?v=1775762518
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Calm_Creative_Tonie_Audio_Clip.mp3?v=1666369897
   web: https://us.tonies.com/products/calm-tonie
   shop-id: '7806525866135'
-  track-desc: []
+  track-desc:
+  - Blowing Candles Meditation
+  - Body Scan Meditation
+  - 'Sienna: Queen for a Night Sleep Story'
   ids:
   - audio-id: 1666861020
     hash: 602211a15846491c1e7ad759eb86c2e7c2d0d6a7

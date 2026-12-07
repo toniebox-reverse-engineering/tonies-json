@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Animals-of-Africa-11001497-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/US_Animals_of_Africa_Sample.wav?v=1756829182
   web: https://us.tonies.com/products/clever-tonies-set-animals-of-africa
   shop-id: '9095587758231'
-  track-desc: []
+  track-desc:
+  - Adventurous Lions
+  - Gentle Giraffes
+  - Mighty Hippopotamuses
+  - Connected Gorillas
   ids:
   - audio-id: 1754684587
     hash: 87cfd422570585b4b5811fb0eed8b1128249fa42

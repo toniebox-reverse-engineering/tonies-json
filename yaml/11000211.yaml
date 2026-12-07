@@ -11,10 +11,20 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Barry_-Buddy--Swansea-Jack-11000211-PLPTB2MainImageTransparent.png?v=1786732334
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/AA_Barry_sample.mp3?v=1741790857
   web: https://us.tonies.com/products/animal-adventures-barry-buddy-swansea-jack-tonie
   shop-id: '8899367567511'
-  track-desc: []
+  track-desc:
+  - Animal Adventures Theme Song 🎵
+  - Intro
+  - Barry (Part 1)
+  - Barry (Part 2)
+  - Swansea Jack (Part 1)
+  - Swansea Jack (Part 2)
+  - Buddy (Part 1)
+  - Buddy (Part 2)
+  - Super Service Dog Facts
+  - Outro
   ids:
   - audio-id: 1741299250
     hash: b0a28d65f92e954469d8b49206284664d4d82748

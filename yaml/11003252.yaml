@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ginny-11003252-PLPTB2MainImageTransparent.png?v=1778170828
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_SuperKitties_Ginny_Audio_Sample.mp3?v=1776188123
   web: https://us.tonies.com/products/disney-superkitties-ginny-tonie
   shop-id: '9568546291863'
-  track-desc: []
+  track-desc:
+  - SuperKitties Theme Song 🎵
+  - Su-Purr Wild (Extended Version) 🎵
+  - Oopsie Kitty 🎵
+  - New Friend Fiasco Story
+  - Cat-o-flauge Kitty Story
   ids:
   - audio-id: 1778055307
     hash: bc0d0f6670495973a42633c9e3d5af70af3055f2

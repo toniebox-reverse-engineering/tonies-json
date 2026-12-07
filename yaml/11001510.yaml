@@ -11,10 +11,16 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Camp-Cretaceous-11001510-PLPTB2MainImageTransparent.png?v=1774883280
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jurassic_World_Camp_Cretaceous_Audio_Sample.mp3?v=1727641202
   web: https://us.tonies.com/products/jurassic-world-camp-cretaceous-tonie
   shop-id: '8562972393623'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - Camp Cretaceous Part 1
+  - Camp Cretaceous Part 2
+  - Secrets Part 1
+  - Secrets Part 2
+  - Secrets Part 3
   ids:
   - audio-id: 1727303520
     hash: f17fdb24e5e40b1f0ec89c7b98fb6d7a2fd85917

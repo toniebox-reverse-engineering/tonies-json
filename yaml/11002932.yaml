@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mission-Cosmo-11002932-PLPTB2MainImageTransparent.png?v=1776779056
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cosmo_S2_AudioSample.wav?v=1773256793
   web: https://us.tonies.com/products/lalalinos-mission-cosmo-tonie
   shop-id: '9488878829719'
-  track-desc: []
+  track-desc:
+  - Bumbaloo Boogie
+  - A Case of the Bibbleups
+  - Cosmo's Thingy Try-a-Thon
+  - Beat the Cold
   ids:
   - audio-id: 1773672875
     hash: a250d597140f277d4f1dd4f6548f9f88443603e7

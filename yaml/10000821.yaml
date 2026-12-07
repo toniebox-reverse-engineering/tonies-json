@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mo-the-Sloth-10000821-PLPTB2MainImageTransparent.png?v=1774883315
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mindfulness_-_30_Second_Sample_-_MP3.mp3?v=1703890587
   web: https://us.tonies.com/products/mindfulness-tonie
   shop-id: '8134363578519'
-  track-desc: []
+  track-desc:
+  - Presentation
+  - Discovering the Jungle
+  - Excursion in the Savannah
+  - Underwater World
+  - Footprints in the Snow
+  - World from Above
+  - Walk Along the Water
   ids:
   - audio-id: 1729893535
     hash: 4ecd1867ca306ab10754d5e405725220f292bf9d

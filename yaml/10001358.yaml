@@ -11,10 +11,17 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Nightmare-Before-Christmas-10001358-PLPTB2MainImageTransparent.png?v=1774883296
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Nightmare_Before_Christmas_sample.mp3?v=1749501270
   web: https://us.tonies.com/products/disney-nightmare-before-christmas-tonie
   shop-id: '8985752076439'
-  track-desc: []
+  track-desc:
+  - The Nightmare Before Christmas Story Part 1
+  - The Nightmare Before Christmas Story Part 2
+  - The Nightmare Before Christmas Story Part 3
+  - The Nightmare Before Christmas Story Part 4
+  - This Is Halloween 🎵
+  - What’s This? 🎵
+  - Oogie Boogie's Song 🎵
   ids:
   - audio-id: 1758690511
     hash: 9c97b41d9bf9ab9dfe6d144c51c35fd977a3a4c4

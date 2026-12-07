@@ -11,10 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Martin-10000773-PLPTB2MainImageTransparent.png?v=1774967460
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wild_Kratts_-_Martin_Audio_Clip.wav?v=1679597678
   web: https://us.tonies.com/products/wild-kratts-martin-tonie
   shop-id: '7395889021079'
-  track-desc: []
+  track-desc:
+  - Uh-Oh Ostrich!
+  - Iron Wolverine
   ids:
   - audio-id: 1730761362
     hash: 7e5f86564dda052998d65e9fe6077b72d699d687

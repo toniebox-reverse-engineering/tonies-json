@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Very-Hungry-Caterpillar-10000785-PLPTB2MainImageTransparent.png?v=1774883296
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Very_Hungry_Caterpillar_sample.mp3?v=1650470495
   web: https://us.tonies.com/products/very-hungry-caterpillar-friends-tonie
   shop-id: '7536602120343'
-  track-desc: []
+  track-desc:
+  - The Very Hungry Caterpillar
+  - The Very Hungry Caterpillar Song 🎵
+  - Fun Facts about Caterpillars
+  - The Very Busy Spider
+  - The Very Busy Spider Song 🎵
+  - Fun Facts about Spiders
+  - The Very Quiet Cricket
+  - The Very Quiet Cricket Song 🎵
+  - Fun Facts about Crickets
+  - The Very Hungry Caterpillar (read by Eric Carle)
   ids:
   - audio-id: 1730771626
     hash: 2401258ee0aa3a0498dce2d6f611b9f069f9986b

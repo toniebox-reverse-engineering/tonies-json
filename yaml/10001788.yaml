@@ -11,10 +11,11 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tigger-10001788-PLPTB2MainImageTransparent.png?v=1774883313
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tigger_audio_sample.mp3?v=1695851331
   web: https://us.tonies.com/products/disney-tigger-tonie
   shop-id: '8057957810327'
-  track-desc: []
+  track-desc:
+  - The Tigger Movie Storyteller
   ids:
   - audio-id: 1691053032
     hash: fbee0d53e68eb88713479015baa138a9f6470cdf

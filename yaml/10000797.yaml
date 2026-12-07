@@ -11,10 +11,22 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Baby-Lullabies-10000797-PLPTB2MainImageTransparent.png?v=1774883302
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Baby_Lullabies_sample.mp3?v=1651002934
   web: https://us.tonies.com/products/disney-baby-lullabies-tonie
   shop-id: '7548265103511'
-  track-desc: []
+  track-desc:
+  - Hush, Little Baby 🎵
+  - Dreams Are the Flowers (That Bloom in Your Heart) 🎵
+  - Brahms’ Lullaby (Lullaby and Good Night) 🎵
+  - Stay Awake 🎵
+  - Mountain Lullaby 🎵
+  - All the Pretty Little Horses 🎵
+  - Golden Slumbers 🎵
+  - La La Lu 🎵
+  - Rock-a-Bye Baby 🎵
+  - Twinkle, Twinkle, Little Star 🎵
+  - Sleep, Little Child 🎵
+  - A Dream Is a Wish Your Heart Makes 🎵
   ids:
   - audio-id: 1645103911
     hash: 0a1376d3490dcf07cfca612ff827d0915ebaec2e

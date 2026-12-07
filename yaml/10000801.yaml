@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Angelina-Ballerina-10000801-PLPTB2MainImageTransparent.png?v=1774883335
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Angelina_Ballerina_sample.mp3?v=1681166348
   web: https://us.tonies.com/products/angelina-ballerina-tonie
   shop-id: '7984580919447'
-  track-desc: []
+  track-desc:
+  - Angelina Ballerina
+  - Angelina and the Princess
+  - Angelina’s Birthday
+  - Angelina at the Palace
+  - Angelina On Stage
+  - Angelina and Alice
+  - Angelina’s Cinderella
+  - Angelina’s Big City Ballet
+  - Angelina and the Royal Wedding
+  - Angelina Loves Ice Skating
   ids:
   - audio-id: 1730856741
     hash: f9605d358b7d7c759d8484caadb27d626b6d3722

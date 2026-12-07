@@ -11,10 +11,13 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lilo--Stitch-10000936-PLPTB2MainImageTransparent.png?v=1786731807
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lilo_Stitch_sample.mp3?v=1674239603
   web: https://us.tonies.com/products/disney-lilo-stitch-tonie
   shop-id: '7907852648599'
-  track-desc: []
+  track-desc:
+  - Hawaiian Roller Coaster Ride 🎵
+  - He Mele No Lilo 🎵
+  - Lilo & Stitch
   ids:
   - audio-id: 1668684767
     hash: fecb663862d0667ebe681096c64d1d0128700596

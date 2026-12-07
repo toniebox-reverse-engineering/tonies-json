@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spot-10000544-PLPTB2MainImageTransparent.png?v=1774883286
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spot_9780241366172_004_01_snippet.mp3?v=1608657518
   web: https://us.tonies.com/products/spots-fun-friends-tonie
   shop-id: '6220877955223'
-  track-desc: []
+  track-desc:
+  - Happy Birthday Spot
+  - Spot‘s New Game
+  - Spot Tidies Up
+  - Spot‘s Band
+  - Spot Dresses Up
+  - Spot‘s Horse
+  - Spot‘s Tent
+  - Spot‘s Favourite Toy
+  - Spot‘s Show and Tell
+  - Spot Plays Hide-and-Seek
   ids:
   - audio-id: 1729834614
     hash: 5e1961af17e333cf0d9a04066fe374d2e5d927ac

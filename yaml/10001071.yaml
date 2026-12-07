@@ -11,15 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pocahontas-10001071-PLPTB2MainImageTransparent.png?v=1774883286
-  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pocahontas_sample.mp3
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pocahontas_sample.mp3?v=1653518361
   web: https://us.tonies.com/products/disney-pocahontas-tonie
   shop-id: '7604933427351'
   track-desc:
-  - Steady as the Beating Drum (original soundtrack)
-  - Listen with Your Heart I (original soundtrack)
-  - Listen with Your Heart II (original soundtrack)
-  - Just Around the Riverbend
-  - Colors of the Wind
+  - Steady as the Beating Drum (original soundtrack) 🎵
+  - Listen with Your Heart I (original soundtrack) 🎵
+  - Listen with Your Heart II (original soundtrack) 🎵
+  - Just Around the Riverbend 🎵
+  - Colors of the Wind 🎵
   - Pocahontas
   ids:
   - audio-id: 1649162686

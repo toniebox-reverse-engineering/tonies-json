@@ -11,10 +11,23 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Penguin-11001621-PLPTB2MainImageTransparent.png?v=1774883288
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Penguin_Sample.mp3?v=1739993890
   web: https://us.tonies.com/products/sleepy-penguin-white-noise-from-the-ocean-tonie
   shop-id: '8756368703639'
-  track-desc: []
+  track-desc:
+  - White Noise from the Ocean 1 🎵
+  - White Noise from the Ocean 2 🎵
+  - White Noise from the Ocean 3 🎵
+  - White Noise from the Ocean 4 🎵
+  - White Noise from the Ocean 5 🎵
+  - White Noise from the Ocean 6 🎵
+  - White Noise from the Ocean 7 🎵
+  - White Noise from the Ocean 8 🎵
+  - White Noise from the Ocean 9 🎵
+  - White Noise from the Ocean 10 🎵
+  - White Noise from the Ocean 11 🎵
+  - White Noise from the Ocean 12 🎵
+  - White Noise from the Ocean 13 🎵
   ids:
   - audio-id: 1770815698
     hash: 142776e61ca7db3a6f09fc157f9e5d14de13886d

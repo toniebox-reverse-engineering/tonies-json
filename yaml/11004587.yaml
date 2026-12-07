@@ -11,10 +11,22 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dino-Movie-11004587-PLPTB2MainImageTransparent.png?v=1781892554
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAW_Patrol_The_Dino_Movie_Audio_Sample_1.mp3?v=1786546903
   web: https://us.tonies.com/products/paw-patrol-dino-movie-tonie
   shop-id: '9647752904855'
-  track-desc: []
+  track-desc:
+  - 'PAW Patrol: The Dino Movie part 1'
+  - 'PAW Patrol: The Dino Movie part 2'
+  - 'PAW Patrol: The Dino Movie part 3'
+  - 'PAW Patrol: The Dino Movie part 4'
+  - 'PAW Patrol: The Dino Movie part 5'
+  - 'PAW Patrol: The Dino Movie part 6'
+  - 'PAW Patrol: The Dino Movie part 7'
+  - 'PAW Patrol: The Dino Movie part 8'
+  - 'PAW Patrol: The Dino Movie part 9'
+  - 'PAW Patrol: The Dino Movie part 10'
+  - 'PAW Patrol: The Dino Movie part 11'
+  - 'PAW Patrol: The Dino Movie part 12'
   ids:
   - audio-id: 1786690814
     hash: eeb31107a7f364a3dc7666d4245e3a7915d2c1f3

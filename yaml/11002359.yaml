@@ -11,10 +11,11 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Toucan-11002359-PLPTB2MainImageTransparent.png?v=1774883266
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Toucan_sample.mp3?v=1768239944
   web: https://us.tonies.com/products/sleepy-toucan-tonie
   shop-id: '9425040539799'
-  track-desc: []
+  track-desc:
+  - Serene Sounds From the Jungle 🎵
   ids:
   - audio-id: 1764608948
     hash: f6dd5d27449322b7c96f8b28f64e263a60ac9c61

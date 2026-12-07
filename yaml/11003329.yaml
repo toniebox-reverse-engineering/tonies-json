@@ -11,10 +11,13 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Captain-America-11003329-PLPTB2MainImageTransparent.png?v=1781892690
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/MARVEL_Captain_America_Sample.mp3?v=1780509185
   web: https://us.tonies.com/products/marvel-captain-america-tonie
   shop-id: '9647752872087'
-  track-desc: []
+  track-desc:
+  - 'Captain America: The Awesome Origin of Captain America!'
+  - 'Captain America: America vs. Hydra'
+  - 'Captain America: Museum Mayhem'
   ids:
   - audio-id: 1780491008
     hash: c4fa09ea48038ac6b449b98a258fe43b2a2ab07f

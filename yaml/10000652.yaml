@@ -11,10 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Coco-10000652-PLPTB2MainImageTransparent.png?v=1774883295
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Coco_English_and_Spanish_sample.mp3?v=1695929588
   web: https://us.tonies.com/products/disney-pixar-coco-tonie
   shop-id: '7789751500951'
-  track-desc: []
+  track-desc:
+  - Remember Me (Dúo) (Bilingual) Miguel Version  🎵
+  - Dueto a Través del Tiempo (Spanish)  🎵
+  - Juanita (Spanish)  🎵
+  - Un Poco Loco (Bilingual)  🎵
+  - La Llorona (Spanish)  🎵
+  - Coco Storyette
+  - Coco Read-Along
   ids:
   - audio-id: 1661237072
     hash: a291ab6a82cb302665e534356f2939bc04cb13b8

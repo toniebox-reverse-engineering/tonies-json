@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tiny-Chef-11000244-PLPTB2MainImageTransparent.png?v=1774883327
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tiny_Chef_MP3_30_Sec_Sample.mp3?v=1700174211
   web: https://us.tonies.com/products/tiny-chef-tonie
   shop-id: '8085915074711'
-  track-desc: []
+  track-desc:
+  - Chef Calls
+  - Cozy Fashion Show
+  - The Tiny Chef And Da Mishing Weshipee Blook
+  - Wiggle Meditation
+  - The Tiny Chef And Da Nighttime Bladventure
+  - ASMR, Lullaby and Sign Off  🎵
   ids:
   - audio-id: 1732143915
     hash: c9e95c6e646cc3b6ce346cdb770ec0d2c54929af

@@ -11,10 +11,41 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Halloween--Spooky-Songs-2-11003888-PLPTB2MainImageTransparent.png?v=1785341233
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/FCS__Halloween_and_Spooky_Songs_2_sample.mp3?v=1784646791
   web: https://us.tonies.com/products/halloween-spooky-songs-2-tonie
   shop-id: '9647753166999'
-  track-desc: []
+  track-desc:
+  - 'Introduction: Kitty’s Costume Dilemma'
+  - What Should I Be? 🎵
+  - Classrooms, Cobwebs, and Costumes
+  - Dem Bones 🎵
+  - Spooky Scary Skeletons 🎵
+  - The Spooky School Parade
+  - Halloween Parade 🎵
+  - Halloween Night Begins
+  - Magic in the Air 🎵
+  - 'Trick or Treat: Who Will We Meet?'
+  - Addams Family 🎵
+  - House of Majesty
+  - Princess Heroes 🎵
+  - Skipping Feet Down Witchy Streets
+  - Five Little Witches 🎵
+  - Wiggles and Webs
+  - Itsy Bitsy Spider 🎵
+  - Haunted Mansion Party
+  - Grim Grinning Ghosts 🎵
+  - Into the Fog
+  - Down By the Bay 🎵
+  - Kitty’s Curious Feeling
+  - Somebody’s Watching Me 🎵
+  - A Friendly ‘Boo’
+  - Boo Boogie Woogie 🎵
+  - Candy Chaos
+  - Werecat 🎵
+  - Goodnight Kitty
+  - Sweet Dreams 🎵
+  - Too Much Candy to Sleep
+  - Zombie Parents 🎵
   ids:
   - audio-id: 1786010799
     hash: 068c9429ccbf43bb0495c203f3d222a041f1759f

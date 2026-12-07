@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cheer-Bear-11000234-PLPTB2MainImageTransparent.png?v=1774883317
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Care_Bears_Cheer_Bear_audio_sample.mp3?v=1701987372
   web: https://us.tonies.com/products/care-bears-cheer-bear-tonie
   shop-id: '8134562513047'
-  track-desc: []
+  track-desc:
+  - Cheer Bear Intro
+  - Like A Rainbow 🎵
+  - Out of the Cheer Zone
+  - See Yourself Be Yourself 🎵
+  - Three Cheers for Cheer!
+  - It's OK to Make Mistakes 🎵
+  - Nobody's Perfect
+  - Roller Skating's My Jam 🎵
+  - The Magic of Caring 🎵
+  - Cheer Outro
   ids:
   - audio-id: 1719497766
     hash: 128a76dc737d32bc3c24d92d1168ebd51777eba2

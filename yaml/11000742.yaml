@@ -11,10 +11,26 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canciones-De-Animales-en-Espanol-11000742-PLPTB2MainImageTransparent.png?v=1774883320
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/FCS_Animal_Songs_in_Spanish_Sample.mp3?v=1736268371
   web: https://us.tonies.com/products/spanish-animal-songs-tonie
   shop-id: '8623938011287'
-  track-desc: []
+  track-desc:
+  - Vienen los animales 🎵
+  - Los patos en la mañana 🎵
+  - Para el lago van 🎵
+  - Un elefante se balanceaba 🎵
+  - En la montaña del mono 🎵
+  - De un salto la rana llegó 🎵
+  - Oso pardo 🎵
+  - Un gato genial 🎵
+  - Dos pajaritos 🎵
+  - Magia acuática 🎵
+  - Cantando en la selva 🎵
+  - Mariposita 🎵
+  - Dulce canta el burro 🎵
+  - Duerme pequeño 🎵
+  - En el zoológico 🎵
+  - Mi ovejita 🎵
   ids:
   - audio-id: 1760032251
     hash: 46f900d2c299c919bbc2a5b67a02084fa9377099

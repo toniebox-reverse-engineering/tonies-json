@@ -11,10 +11,32 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Danny-Go_-Adventure-Beats-11003856-PLPTB2MainImageTransparent.png?v=1775052476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Danny_Go_Adventure_Beats_Audio_Sample.mp3?v=1759939894
   web: https://us.tonies.com/products/danny-go-adventure-beats-clever-tonies
   shop-id: '9185415299223'
-  track-desc: []
+  track-desc:
+  - Adventure Beats! - Sharks in the Water 2 ♫
+  - Adventure Beats! - Chug Like a Train ♫
+  - Adventure Beats! - Don't Stop Digging ♫
+  - 'Adventure Beats! - Floor is Lava: Into the Volcano ♫'
+  - Adventure Beats! - Gorilla Smash ♫
+  - Adventure Beats! - Pigs on the Loose ♫
+  - Adventure Beats! - Spooky Spiders Everywhere ♫
+  - Adventure Beats! - Robot Energy ♫
+  - Adventure Beats! - The Floor is Quicksand ♫
+  - Adventure Beats! - Boom Boom Dinosaur Drum-Along ♫
+  - Adventure Beats! - Escape from Tiger Island ♫
+  - Imagine and Move! - Kapow Super Hero ♫
+  - Imagine and Move! - The Robot Dance  ♫
+  - Imagine and Move! - The Monkey Dance ♫
+  - Imagine and Move! - The Cowboy Dance ♫
+  - Imagine and Move! - The Dinosaur Dance ♫
+  - Imagine and Move! - Little Cat ♫
+  - Imagine and Move! - The Animal Dance Game ♫
+  - Imagine and Move! - Ice King Freeze Dance ♫
+  - Imagine and Move! - Space Race ♫
+  - Imagine and Move! - Millipede March ♫
+  - Imagine and Move! - The Color Dance Game ♫
   ids:
   - audio-id: 1757701634
     hash: 755b6adec38d5099b1c1bc592ee705fda7627022

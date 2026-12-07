@@ -11,10 +11,15 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Monsters_-Inc.-10000517-PLPTB2MainImageTransparent.png?v=1774883296
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Monsters_Inc_sample.mp3?v=1621367573
   web: https://us.tonies.com/products/disney-pixar-monsters-inc-tonie
   shop-id: '6807592665239'
-  track-desc: []
+  track-desc:
+  - If I Didn’t Have You 🎵
+  - It's Our Job 🎵
+  - Under the Bed 🎵
+  - I Only Have Eye For You 🎵
+  - Monsters, Inc.
   ids:
   - audio-id: 1619191456
     hash: 05823d1b07985e9f2529e0ed090ed14f149535bd

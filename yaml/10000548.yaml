@@ -11,10 +11,13 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Stick-Man-10000548-PLPTB2MainImageTransparent.png?v=1774883268
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Stick_Man_sample.mp3?v=1650921184
   web: https://us.tonies.com/products/julia-donaldson-stick-man-tonie
   shop-id: '5519181971607'
-  track-desc: []
+  track-desc:
+  - Stick Man
+  - The Stick Man Action Game
+  - The Stick Man Song 🎵
   ids:
   - audio-id: 1598257590
     hash: ce3f61a41d9174956b7a4c8e98221a3005d321dc

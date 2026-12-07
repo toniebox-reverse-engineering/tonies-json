@@ -11,10 +11,17 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Leonardo-11002151-PLPTB2MainImageTransparent.png?v=1774883285
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/TMNT__Leonardo_Sample.wav?v=1755103512
   web: https://us.tonies.com/products/tmnt-leonardo-tonie
   shop-id: '9148582002839'
-  track-desc: []
+  track-desc:
+  - Meet Leo and His Brothers
+  - Theme Song  🎵
+  - Adventure part 1
+  - Know Your Turtles Game
+  - Adventure part 2
+  - April Interviews
+  - Adventure part 3
   ids:
   - audio-id: 1758827443
     hash: c23c2cb41c89f7dbbe3d7d752f271f8d869238fe

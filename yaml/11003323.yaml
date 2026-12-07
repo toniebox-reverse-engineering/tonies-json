@@ -11,8 +11,12 @@ data:
   age: 9
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/A-Series-of-Unfortunate-Events-11003323-PLPTB2MainImageTransparent.png?v=1775052475
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobook_Series_of_Unfortunate_Events_audio_sample.mp3?v=1762787627
   web: https://us.tonies.com/products/audiobooks-a-series-of-unfortunate-events
   shop-id: '9220712398999'
-  track-desc: []
+  track-desc:
+  - The Bad Beginning
+  - The Reptile Room
+  - The Wide Window
+  - The Miserable Mill
   ids: []

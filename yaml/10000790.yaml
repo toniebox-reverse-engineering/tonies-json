@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Clark-the-Shark-10000790-PLPTB2MainImageTransparent.png?v=1774883323
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Clark_the_Shark_Audio_Clip.mp3?v=1679598503
   web: https://us.tonies.com/products/clark-shark-tonie
   shop-id: '7806501912727'
-  track-desc: []
+  track-desc:
+  - Clark the Shark
+  - Clark the Shark Gets a Pet
+  - Clark the Shark and the Big Book Report
+  - Clark the Shark Dares to Share
+  - 'Clark the Shark: Too Many Treats'
+  - 'Clark the Shark: Friends Forever'
   ids:
   - audio-id: 1732149954
     hash: d886b3348d2a6272d2928111cd861cac43ff1f7f

@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/GoNoodle-Mindfulness-10001366-PLPTB2MainImageTransparent.png?v=1775762518
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/GoNoodle_audio_sample.mp3?v=1618506333
   web: https://us.tonies.com/products/gonoodle-tonie
   shop-id: '6664641773719'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Opposites Exercise
+  - Melting Meditation
+  - 'Opposites Exercise #2'
+  - Rainbow Breath Meditation
+  - Squatchy Not Sleepy Sleep Story
   ids:
   - audio-id: 1618228258
     hash: 31fc68590d790fd76ccaf3152627dd085508ca94

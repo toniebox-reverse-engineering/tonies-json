@@ -11,10 +11,25 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lunar-New-Year-11000568-PLPTB2MainImageTransparent.png?v=1774883316
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lunar_New_Year_sample.mp3?v=1730905399
   web: https://us.tonies.com/products/lunar-new-year-tonie
   shop-id: '8614600212631'
-  track-desc: []
+  track-desc:
+  - ACT I - Preparation
+  - A Fresh Start
+  - Shopping
+  - Luck Will Arrive
+  - Flowers and Honey
+  - ACT II - Lunar New Year's Eve
+  - Reunion Dinner
+  - Sui
+  - ACT III - Lunar New Year
+  - The Great Race
+  - The Nian
+  - The Swan
+  - The Lantern Festival
+  - Lunar New Year Highlights
+  - Outro
   ids:
   - audio-id: 1734385018
     hash: 6ec69588724ee19056efb9c973172f33f10038fd

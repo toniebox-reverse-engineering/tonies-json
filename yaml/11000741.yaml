@@ -11,10 +11,25 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canciones-De-Viaje-en-Espanol-11000741-PLPTB2MainImageTransparent.png?v=1774883329
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/FCS_Traveling_Songs_in_Spanish_Sample.mp3?v=1736268371
   web: https://us.tonies.com/products/spanish-traveling-songs-tonie
   shop-id: '8623950823575'
-  track-desc: []
+  track-desc:
+  - Vamos a viajar 🎵
+  - Mi equipaje 🎵
+  - Claro y fuerte es 🎵
+  - Veo veo 🎵
+  - Alrededor del mundo 🎵
+  - Ella cruza la montaña 🎵
+  - Los continentes 🎵
+  - Hola 🎵
+  - Las maravillas del mundo 🎵
+  - El sistema solar 🎵
+  - Una vuelta al sol 🎵
+  - Vamos a cazar osos 🎵
+  - Por toda la cocina 🎵
+  - El tren ya viene 🎵
+  - ¡Oh, el campo, mi hogar! 🎵
   ids:
   - audio-id: 1760032353
     hash: 94a148eb114f33472fae481fdfa95779de29f841

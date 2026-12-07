@@ -11,10 +11,12 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Room-on-the-Broom-10000550-PLPTB2MainImageTransparent.png?v=1774883274
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/AS_Room_On_The_Broom_Story_01_snippet.mp3?v=1608591376
   web: https://us.tonies.com/products/julia-donaldson-room-on-broom-tonie
   shop-id: '6042920288407'
-  track-desc: []
+  track-desc:
+  - Room on the Broom Story
+  - Room on the Broom Song 🎵
   ids:
   - audio-id: 1728040272
     hash: 87835dec8df0cc97e3fb52ee91a4da6e2e00e8aa

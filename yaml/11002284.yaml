@@ -11,10 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Up-11002284-PLPTB2MainImageTransparent.png?v=1775562906
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Pixar__Up_audiosample.mp3?v=1770068766
   web: https://us.tonies.com/products/disney-pixar-up-tonie
   shop-id: '9485293944983'
-  track-desc: []
+  track-desc:
+  - Up Storyteller
+  - Married Life 🎵
   ids:
   - audio-id: 1761602232
     hash: 40f965ab7dc7757786e22c55e482a14b55f0cd95

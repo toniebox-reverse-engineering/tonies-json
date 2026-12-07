@@ -11,10 +11,17 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Incredibles-10001301-PLPTB2MainImageTransparent.png?v=1774883298
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Incredibles_sample.mp3?v=1686781050
   web: https://us.tonies.com/products/disney-and-pixar-the-incredibles-tonie
   shop-id: '8016775446679'
-  track-desc: []
+  track-desc:
+  - The Incredibles Part 1
+  - The Incredibles Part 2
+  - The Incredibles Part 3
+  - The Incredibles Part 4
+  - The Incredibles Part 5
+  - The Incredibles Part 6
+  - The Incredibles Part 7
   ids:
   - audio-id: 1759218085
     hash: b843255865d1602767f2e0dd4526c5ee39040ada

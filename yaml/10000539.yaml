@@ -11,10 +11,37 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Bedtime-Songs-10000539-PLPTB2MainImageTransparent.png?v=1774883284
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tonies_Lullaby_Medley_256_kpbs_HDK_MSTR.mp3?v=1598299074
   web: https://us.tonies.com/products/bedtime-songs-lullabies-tonie
   shop-id: '5519468626071'
-  track-desc: []
+  track-desc:
+  - Twinkle Twinkle Little Star 🎵
+  - Rock A Bye Baby 🎵
+  - Hush Little Baby 🎵
+  - Brahms Lullaby 🎵
+  - All The Pretty Horses 🎵
+  - Golden Slumbers 🎵
+  - Pachelbels Canon in D (Instrumental) 🎵
+  - Are You Sleeping 🎵
+  - Sweet And Low 🎵
+  - Lavenders Blue 🎵
+  - Star Light Star Bright 🎵
+  - Little Bo Peep 🎵
+  - Schuberts Lullaby (Instrumental) 🎵
+  - To Bed To Bed Say Sleepyhead 🎵
+  - Sleep Baby Sleep 🎵
+  - Rain Rain Go Away 🎵
+  - This Little Light Of Mine 🎵
+  - Row Your Boat (Instrumental) 🎵
+  - Mozarts Lullaby 🎵
+  - Toura Loura Loura 🎵
+  - Danny Boy 🎵
+  - Day Is Done 🎵
+  - Swedish Cradle Song 🎵
+  - Little Boy Blue 🎵
+  - Sleep My Sweet Baby 🎵
+  - Au Claire De Lune (Instrumental) 🎵
+  - You Are My Sunshine 🎵
   ids:
   - audio-id: 1796224651
     hash: b35fd62d09291b8434c8ce4551bf670a18cfd13a

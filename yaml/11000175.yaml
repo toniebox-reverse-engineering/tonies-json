@@ -11,10 +11,30 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Getting-Ready-with-JJ-11000175-PLPTB2MainImageTransparent.png?v=1774883315
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CoComelon_2_Getting_Ready_with_JJ_audio_sample.mp3?v=1676659413
   web: https://us.tonies.com/products/cocomelon-getting-ready-jj-tonie
   shop-id: '7912829059223'
-  track-desc: []
+  track-desc:
+  - Finger Family 🎵
+  - Getting Ready For School 🎵
+  - This Is the Way 🎵
+  - Hickory Dickory Dock
+  - Hot Cross Buns 🎵
+  - Itsy Bitsy Spider 🎵
+  - Sick Song 🎵
+  - Nap Time Song 🎵
+  - Yes Yes Stay Healthy 🎵
+  - London Bridge is Falling Down 🎵
+  - Please and Thank You Song 🎵
+  - Clean Up Song 🎵
+  - The Socks Song 🎵
+  - Cody's Bath Song 🎵
+  - Yes Yes Brush Your Teeth 🎵
+  - Yes Yes Bedtime 🎵
+  - Five Little Monkeys Jumping on the Bed 🎵
+  - Twinkle Twinkle Little Star 🎵
+  - Rock-a-Bye Baby 🎵
+  - Brahms' Lullaby 🎵
   ids:
   - audio-id: 1730748935
     hash: d2b420dc23efd83217de7e3d60b2bc38d87635e6

@@ -11,10 +11,11 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spirit-Untamed-10000631-PLPTB2MainImageTransparent.png?v=1774883344
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spirit_Audio_Clip.mp3?v=1648048590
   web: https://us.tonies.com/products/spirit-untamed-tonie
   shop-id: '7395881812119'
-  track-desc: []
+  track-desc:
+  - Spirit Untamed
   ids:
   - audio-id: 1730764933
     hash: cdfec13dc3da5196bcb981196fab1f66b78437c4

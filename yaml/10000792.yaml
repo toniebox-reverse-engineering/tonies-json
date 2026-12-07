@@ -11,10 +11,16 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Cat-in-the-Hat-10000792-PLPTB2MainImageTransparent.png?v=1774883342
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CITH_audio_sample_updated.mp3?v=1697835199
   web: https://us.tonies.com/products/dr-seuss-cat-in-the-hat-tonie
   shop-id: '7373087670423'
-  track-desc: []
+  track-desc:
+  - The Cat in the Hat
+  - Dr. Seuss’ ABC
+  - There's a Wocket in My Pocket
+  - If I Ran the Circus
+  - Did I ever Tell You How Lucky You Are?
+  - The Cat in the Hat Comes Back`
   ids:
   - audio-id: 1731450187
     hash: f734b994f9701d83adc24b9307b1edecc948ad0d

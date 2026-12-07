@@ -11,10 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Camp-Snoopy-10001887-PLPTB2MainImageTransparent.png?v=1774883331
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Camp_Snoopy_Audio_Sample.mp3?v=1764623190
   web: https://us.tonies.com/products/peanuts-camp-snoopy-tonie
   shop-id: '9229082656919'
-  track-desc: []
+  track-desc:
+  - Welcome to Camp Spring Lake
+  - Fishing Badge
+  - Mechanic Badge
+  - Diving Badge
+  - Helping Paw Badge
+  - Foraging Badge
+  - Friendship Badge
   ids:
   - audio-id: 1764795411
     hash: 7edbb3ac535c826ae6c32a879e11e166ca44ff98

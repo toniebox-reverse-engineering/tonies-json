@@ -11,10 +11,26 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elmo-10000706-PLPTB2MainImageTransparent.png?v=1774883314
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elmo_sample_v2.mp3?v=1783267476
   web: https://us.tonies.com/products/sesame-street-elmo-tonie
   shop-id: '7099209973911'
-  track-desc: []
+  track-desc:
+  - Welcome to Sesame Street!
+  - 'Sunny Days: Sesame Street Theme Song  🎵'
+  - Introducing Music
+  - The ABCs 🎵
+  - Guess That Instrument
+  - Elmo Starts a Band
+  - Twinkle Twinkle Little Star - Pt. 1 🎵
+  - Twinkle Twinkle Little Star - Pt. 2 🎵
+  - If You're Happy and You Know It 🎵
+  - Dance Like An Animal
+  - Freeze Dance Party
+  - Head Shoulders Knees and Toes 🎵
+  - I Can Sing 🎵
+  - Elmo's Dance Party
+  - Elmo Loves You
+  - Monster Cool Down
   ids:
   - audio-id: 1624282221
     hash: 9085ae20ba158b44162b41502b28e33c41e8913f

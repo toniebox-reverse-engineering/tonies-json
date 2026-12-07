@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rocky-10002049-PLPTB2MainImageTransparent.png?v=1774883301
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rocky_Audio_Clip.mp3?v=1676675235
   web: https://us.tonies.com/products/paw-patrol-rocky-tonie
   shop-id: '7927272964247'
-  track-desc: []
+  track-desc:
+  - Pups Save the Honey
+  - Rocky Saves Himself
+  - 'Ultimate Fix-It Rescue: Pups and the Hidden Golden Bones'
+  - Pups Save a Trash-Digger
   ids:
   - audio-id: 1730853462
     hash: fa9d68081295aa3bf503ec86382d1672c3f2aa82

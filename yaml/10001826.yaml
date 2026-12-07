@@ -11,10 +11,22 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/LeVar-Burton-10001826-PLPTB2MainImageTransparent.png?v=1775762518
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Track_1_Web_site_04-1.mp3?v=1628545184
   web: https://us.tonies.com/products/levar-burton-tonie
   shop-id: '6978548727959'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - Interstitial 1
+  - The Rhino Who Swallowed the Storm
+  - Interstitial 2
+  - Emotions Activity
+  - Interstitial 3
+  - The Power of Storytelling
+  - Interstitial 4
+  - Audio Field Trip
+  - Interstitial 5
+  - The Lion and the Mouse
+  - Goodbye from LeVar
   ids:
   - audio-id: 1629876957
     hash: 127c09aebf9d36dacc54c726eeb3abe7388dc56a

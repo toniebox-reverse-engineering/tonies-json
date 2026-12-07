@@ -11,10 +11,31 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Miffy-11000220-PLPTB2MainImageTransparent.png?v=1774883287
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Miffy_Audio_Clip.mp3?v=1677784465
   web: https://us.tonies.com/products/miffy-tonie
   shop-id: '7940552360087'
-  track-desc: []
+  track-desc:
+  - Miffy 🎵
+  - Miffy and the Puddles
+  - Wet Pawprints
+  - Miffy and the Dragon
+  - The Egg
+  - Miffy and the Bird
+  - A Nest
+  - Miffy the Farmer
+  - The Next Day
+  - Miffy and the Tennis Match
+  - Snuffy Wants To Play Too
+  - Miffy the Fairy
+  - Red Apples
+  - Grunty the Ballerina
+  - The Lesson
+  - Miffy and the Leaves
+  - Raking
+  - Miffy’s Camping Adventure
+  - Later That Night
+  - Miffy’s Go Cart
+  - It’s Snowing!
   ids:
   - audio-id: 1731089362
     hash: ff35b4ff483b561546defa9bddb5c9df306969cd

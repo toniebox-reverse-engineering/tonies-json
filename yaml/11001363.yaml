@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Finding-Dory-11001363-PLPTB2MainImageTransparent.png?v=1774883269
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Finding_Dory_PDP_Audio_Sample.mp3?v=1727118045
   web: https://us.tonies.com/products/disney-pixar-finding-dory-tonie
   shop-id: '8517893259415'
-  track-desc: []
+  track-desc:
+  - Finding Dory Part 1
+  - Finding Dory Part 2
+  - Finding Dory Part 3
+  - Finding Dory Part 4
+  - Finding Dory Part 5
   ids:
   - audio-id: 1759218085
     hash: 19350104818982d081d526f630ce955a47e53e66

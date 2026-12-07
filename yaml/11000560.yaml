@@ -11,10 +11,29 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alejandro-the-Armadillo-11000560-PLPTB2MainImageTransparent.png?v=1774883329
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alejandro_the_Armadillo_Sample.mp3?v=1724340023
   web: https://us.tonies.com/products/alejandro-the-armadillo-tonie
   shop-id: '8491398594711'
-  track-desc: []
+  track-desc:
+  - I Dig Digging Song 🎵
+  - Hello Tonie Friends!
+  - A Letter? For Me?
+  - It Will Be Alright! Song 🎵
+  - Urraca the Magpie
+  - Urraca’s Song 🎵
+  - Ahoy! Who’s After Our Rock Collection?
+  - I Love Shiny Objects Song 🎵
+  - I Can’t Find It!
+  - We’re Going Too Slow!
+  - ¿Dónde Estás Amiga? Song 🎵
+  - The Music Is in Your Body!
+  - Music Makes You Happy Song 🎵
+  - Alejandro and Captain Zigzag Meet Again!
+  - Grandpa Pepe’s Party
+  - Bienvenidos Song 🎵
+  - Surprises for Alejandro
+  - Fiesta Song 🎵
+  - What a Journey!
   ids:
   - audio-id: 1728087520
     hash: b2a79d186fcbeeec1c947923c31eba9580d4db6f

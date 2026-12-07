@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jungle-Pups_-Skye-11000647-PLPTB2MainImageTransparent.png?v=1774883308
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Paw_Patrol_Jungle_Pups_Skye_Audio_Sample.mp3?v=1724339958
   web: https://us.tonies.com/products/paw-patrol-jungle-pups-skye-tonie
   shop-id: '8473934659735'
-  track-desc: []
+  track-desc:
+  - Paw Patrol Theme Song 🎵
+  - 'Jungle Pups: Pups Find a Hidden Jungle'
+  - 'Jungle Pups: Pups Save the Giant Ants'
+  - 'Jungle Pups: Pups Save a Hum-Hippo'
   ids:
   - audio-id: 1724959988
     hash: 39d0e020d428ccd320af0c336f179d536203f0f0

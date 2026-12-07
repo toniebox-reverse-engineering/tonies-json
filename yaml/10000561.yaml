@@ -11,10 +11,14 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Highway-Rat-10000561-PLPTB2MainImageTransparent.png?v=1774883311
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Highway_Rat_sample.mp3?v=1620090086
   web: https://us.tonies.com/products/julia-donaldson-highway-rat-tonie
   shop-id: '6807571431575'
-  track-desc: []
+  track-desc:
+  - The Highway Rat – the classic story
+  - The Highway Rat Song 🎵
+  - The Highway Rat’s Listening Game
+  - The Highway Rat Song (instrumental version) 🎵
   ids:
   - audio-id: 1728048098
     hash: 96cc8255b3cac70107b703ba2ca83136fe9f8fa9

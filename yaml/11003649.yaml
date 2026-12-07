@@ -11,8 +11,11 @@ data:
   age: 9
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Minecraft-11003649-PLPTB2MainImageTransparent.png?v=1775052476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobook_Minecraft__sample.wav?v=1762787629
   web: https://us.tonies.com/products/audiobooks-minecraft
   shop-id: '9220712431767'
-  track-desc: []
+  track-desc:
+  - 'Minecraft: The Island'
+  - 'Minecraft: The Mountain'
+  - 'Minecraft: The Village'
   ids: []

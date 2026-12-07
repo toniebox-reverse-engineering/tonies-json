@@ -11,10 +11,30 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pinocho-en-Espanol-11000926-PLPTB2MainImageTransparent.png?v=1774883326
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pinocho_Sample_mixdown.mp3?v=1758592643
   web: https://us.tonies.com/products/pinocho-en-espanol
   shop-id: '9161066381463'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Pinocho – Parte 1
+  - Pinocho – Parte 2
+  - Pinocho – Parte 3
+  - Pinocho – Parte 4
+  - Intermedio / Interstitial 1
+  - El Libro de la Selva – Parte 1
+  - El Libro de la Selva – Parte 2
+  - El Libro de la Selva – Parte 3
+  - El Libro de la Selva – Parte 4
+  - El Libro de la Selva – Parte 5
+  - El Libro de la Selva – Parte 6
+  - Intermedio / Interstitial 2
+  - La Isla del Tesoro – Parte 1
+  - La Isla del Tesoro – Parte 2
+  - La Isla del Tesoro – Parte 3
+  - La Isla del Tesoro – Parte 4
+  - La Isla del Tesoro – Parte 5
+  - La Isla del Tesoro – Parte 6
+  - Outro
   ids:
   - audio-id: 1759337150
     hash: cca31d47fd259acaa7eb3ca841c0ec7af113d03b

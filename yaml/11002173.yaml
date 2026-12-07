@@ -11,10 +11,15 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Minnie-Mouse-Clubhouse-11002173-PLPTB2MainImageTransparent.png?v=1779293788
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Minnie_MCH_audio_sample.mp3?v=1779199835
   web: https://us.tonies.com/products/disney-minnie-mouse-clubhouse-tonie
   shop-id: '9614910685335'
-  track-desc: []
+  track-desc:
+  - Hot Dog! 🎵
+  - Minnie Mouse Clubhouse 🎵
+  - If You're Happy and You Know It 🎵
+  - Minnie's Tune Train
+  - Minnie's Dinner Party
   ids:
   - audio-id: 1779199383
     hash: 26fcd042e0e52be187614fe7902204c316bdef29

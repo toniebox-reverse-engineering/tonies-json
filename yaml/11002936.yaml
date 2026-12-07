@@ -11,10 +11,14 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Mission-Scout-11002936-PLPTB2MainImageTransparent.png?v=1776779056
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Scout_S2_Audio_Sample.wav?v=1773256793
   web: https://us.tonies.com/products/lalalinos-mission-scout-tonie
   shop-id: '9488878895255'
-  track-desc: []
+  track-desc:
+  - LaLaLost chicks
+  - O Bumbaloo
+  - The Missing Music
+  - The Copy Cats
   ids:
   - audio-id: 1774348491
     hash: 3cc4d7c458771eed04453c2a369b9a3d75a21418

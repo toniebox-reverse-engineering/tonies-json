@@ -11,10 +11,19 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Horton-Hears-a-Who_-10000793-PLPTB2MainImageTransparent.png?v=1774883328
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Horton_Audio_Clip.mp3?v=1679598439
   web: https://us.tonies.com/products/dr-seuss-horton-hears-a-who-tonie
   shop-id: '7695092908183'
-  track-desc: []
+  track-desc:
+  - Horton Hears A Who, Part 1
+  - Tiny Things 🎵
+  - Horton Hears A Who, Part 2
+  - Horton Hatches The Egg, Part 1
+  - Faithful 🎵
+  - Horton Hatches The Egg, Part 2
+  - Horton And The Kwuggerbug, Part 1
+  - Beezlenuts 🎵
+  - Horton And The Kwuggerbug, Part 2
   ids:
   - audio-id: 1731453677
     hash: ac1ddb96dac4cb875ca72d51282cb2a244f4a025

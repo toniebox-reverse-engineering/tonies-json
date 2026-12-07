@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Buzz-Lightyear-10000685-PLPTB2MainImageTransparent.png?v=1774883303
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Toy_Story_2_-_Buzz_Lightyear_sample.mp3?v=1634665541
   web: https://us.tonies.com/products/disney-pixar-toy-story-2-buzz-lightyear-tonie
   shop-id: '7223047848087'
-  track-desc: []
+  track-desc:
+  - When She Loved Me 🎵
+  - Woody’s Roundup 🎵
+  - Jessie, the Yodelin’ Cowgirl 🎵
+  - Cadence 2 🎵
+  - Toy Story 2
   ids:
   - audio-id: 1630494599
     hash: dd98c550ec9fe2ccfec7b1b6fceada4801463f60

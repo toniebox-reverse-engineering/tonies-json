@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Make-Way-for-Ducklings-11000405-PLPTB2MainImageTransparent.png?v=1774883336
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Make_Way_for_Ducklings_Audio_Sample.wav?v=1706104220
   web: https://us.tonies.com/products/make-way-for-ducklings-tonie
   shop-id: '8134567002263'
-  track-desc: []
+  track-desc:
+  - Make Way for Ducklings
+  - Blueberries for Sal
+  - One Morning in Maine
+  - Time of Wonder
+  - Lentil
   ids:
   - audio-id: 1706133187
     hash: 359db4b3bd2bb71b17f4193e51028cf7f2e1a844

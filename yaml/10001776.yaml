@@ -11,10 +11,21 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Nutcracker-10001776-PLPTB2MainImageTransparent.png?v=1774883300
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Nutcracker_sample.mp3?v=1695928747
   web: https://us.tonies.com/products/favorite-masterpieces-the-nutcracker-tonie
   shop-id: '8072076656791'
-  track-desc: []
+  track-desc:
+  - Intro
+  - The Christmas Party
+  - The Nutcracker
+  - The Enchanted Forest and the Snow Queen
+  - The Land of Sweets
+  - The Parade and All the Sweets
+  - Waltz of the Flowers 🎵
+  - Pas de deux 🎵
+  - Dance of the Sugar Plum Fairies 🎵
+  - Princess Clara Stahlbaum
+  - Christmas Magic
   ids:
   - audio-id: 1732110487
     hash: 6b029c994e423b256f39c21de3c0c340e64051e9

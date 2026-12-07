@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canciones-de-Cuna-en-Espanol-10001154-PLPTB2MainImageTransparent.png?v=1774883326
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spanish_Lullabies_Medley_-_Master.mp3?v=1639514905
   web: https://us.tonies.com/products/spanish-lullabies-tonie
   shop-id: '7325088809111'
-  track-desc: []
+  track-desc:
+  - Los pollitos dicen 🎵
+  - Los elefantes 🎵
+  - Caballito blanco 🎵
+  - Una vez hubo un juez 🎵
+  - Tengo una muñeca 🎵
+  - El barco chiquito 🎵
+  - La arañita 🎵
+  - A la rueda rueda 🎵
+  - Cu cu cantaba la rana 🎵
+  - Sol Solecitio 🎵
+  - Arrurrú mi niño 🎵
+  - Debajo de un botón 🎵
+  - Naranja dulce limón partido 🎵
+  - Que llueva, que llueva 🎵
+  - Oh My Darling (Spanish adaptation) 🎵
   ids:
   - audio-id: 1737357609
     hash: a0d1ee338eb5d5eb268c4ddaf9e6b18bbca3771e

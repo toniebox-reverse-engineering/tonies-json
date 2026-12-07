@@ -11,10 +11,26 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Halloween--Spooky-Songs-10001766-PLPTB2MainImageTransparent.png?v=1786731400
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Halloween___Spooky_Songs_SAMPLE_v2.mp3?v=1662930504
   web: https://us.tonies.com/products/halloween-spooky-songs-tonie
   shop-id: '7772295594135'
-  track-desc: []
+  track-desc:
+  - Haunted House 🎵
+  - Five Little Pumpkins 🎵
+  - Monster Mash 🎵
+  - The Costume Party Song 🎵
+  - The Ghost In the House 🎵
+  - It's A Bat 🎵
+  - Ghostbusters 🎵
+  - Halloween Night 🎵
+  - Purple People Eater 🎵
+  - I Put A Spell On You (Hocus Pocus version) 🎵
+  - Toccata & Fugue 🎵
+  - What Witches Do 🎵
+  - Howlin' Like A Wolf 🎵
+  - Zombie Dance 🎵
+  - Jack O Lantern 🎵
+  - Trick or Treat 🎵
   ids:
   - audio-id: 1731458044
     hash: 78cfa0bc821ba1df582a61d151e3eddfbba68629

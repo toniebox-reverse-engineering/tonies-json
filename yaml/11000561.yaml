@@ -11,10 +11,19 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pikachu-11000561-PLPTB2MainImageTransparent.png?v=1782238424
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pokemon_-_Pikachu_PDP_Sample.wav?v=1783492661
   web: https://us.tonies.com/products/pokemon-pikachu-tonie
   shop-id: '9639364133015'
-  track-desc: []
+  track-desc:
+  - Meet Pikachu
+  - Introduction to the World and Characters
+  - 'Story 1: Pikachu and the Very Loud Something'
+  - 'Trainer Academy: Berries'
+  - Pokémon Power Moves
+  - 'Story 2: Pikachu and the Berry Hunt'
+  - 'Trainer Academy: Eevee’s Evolutions'
+  - 'Story 3: The Storm and the Picnic'
+  - Concluding Segment
   ids:
   - audio-id: 1787125202
     hash: 427a076044401bf5b5692e08c1d16972e2587622

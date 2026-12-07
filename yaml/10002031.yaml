@@ -11,10 +11,29 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/European-Children_s-Songs-10002031-PLPTB2MainImageTransparent.png?v=1774883286
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/European_Children_s_Songs_sample.mp3?v=1675463054
   web: https://us.tonies.com/products/european-childrens-songs-tonie
   shop-id: '7912819032215'
-  track-desc: []
+  track-desc:
+  - 'Ireland: Rattlin'' Bog 🎵'
+  - 'England: London Bridge 🎵'
+  - 'Netherlands: Poesje Mauw 🎵'
+  - 'Germany: Brüderchen, komm tanz mit mir 🎵'
+  - 'Denmark: Jeg gik mig over sø og land 🎵'
+  - 'Norway: Bjørnen Sover 🎵'
+  - 'Sweden: Små Grodorna 🎵'
+  - 'Finland: Piiri Pieni Pyörii 🎵'
+  - 'Russia: May There Always Be Sunshine 🎵'
+  - 'Ukraine: Dva Pivnyky 🎵'
+  - 'Turkey: Dağlar gibi dalgaları 🎵'
+  - 'Greece: Tik Tik Tak 🎵'
+  - 'Hungary: Én elmentem a vásárba félpénzzel 🎵'
+  - 'Poland: Wlazł kotek na płotek 🎵'
+  - 'Italy: Stella, Stellina 🎵'
+  - 'France: Sur le pont d’Avignon 🎵'
+  - 'Spain: La mar estaba serena 🎵'
+  - 'Portugal: Fui ao jardim da Celeste 🎵'
+  - 'Outro: Frère Jacques 🎵'
   ids:
   - audio-id: 1674126661
     hash: 3937dd9c5c5c405338e688667d93647d61cd6069

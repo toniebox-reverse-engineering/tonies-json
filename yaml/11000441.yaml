@@ -11,10 +11,19 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Octopus-11000441-PLPTB2MainImageTransparent.png?v=1774967463
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/NGK_Octopus_sample_2.mp3?v=1711465934
   web: https://us.tonies.com/products/national-geographic-kids-octopus-tonie
   shop-id: '8143490941079'
-  track-desc: []
+  track-desc:
+  - What’s a Cephalopod?
+  - Super Octopus Body Parts
+  - Octopus Hall of Fame
+  - Octopus Hide and Seek
+  - Brains and Heart
+  - Jet Propulsion
+  - Masters of Disguise
+  - Draw an Octopus
+  - Octopus's Garden 🎵
   ids:
   - audio-id: 1711739770
     hash: fe8d2d01d4aebb29ceedc030b035ce4017ab235c

@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Octonauts-10000629-PLPTB2MainImageTransparent.png?v=1774967462
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Octonauts_Audio_Sample.mp3?v=1642181048
   web: https://us.tonies.com/products/octonauts-cpt-barnacles-tonie
   shop-id: '7325111025815'
-  track-desc: []
+  track-desc:
+  - The Octonauts and the Spinner Dolphins
+  - The Octonauts and the Orcas
+  - The Octonauts and the Narwhal
+  - The Octonauts and the Decorator Crab
+  - The Octonauts and the Great Arctic Adventure
   ids:
   - audio-id: 1663080274
     hash: b2ebe2c97c94a8d18106c0426dabd4c4aaf30672

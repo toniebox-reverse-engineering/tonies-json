@@ -11,10 +11,38 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Harry-The-Chipmunk-11002080-PLPTB2MainImageTransparent.png?v=1782410981
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Laurie_Berkner_Harry_the_Chipmunk_s_Treasure_Hunt_Audio_Sample2.mp3?v=1780509269
   web: https://us.tonies.com/products/laurie-berkner-harry-the-chipmunk-tonie
   shop-id: '9632256098455'
-  track-desc: []
+  track-desc:
+  - Harry the Chipmunk Gets an Invitation
+  - I Got Invited 🎵
+  - A Party!
+  - Onyx the Octopus 🎵
+  - Treasure Hunt
+  - Who 🎵
+  - Hoo the Owl
+  - Hayride 🎵
+  - Layla the Mouse
+  - Top of the Hillside 🎵
+  - Bailey the Butterfly
+  - I Saw a Butterfly 🎵
+  - Victor and Freddie's Hodgepodge Shop
+  - Everyone's Demanding Bananas 🎵
+  - Follow the Music
+  - Take a Picture 🎵
+  - Tallulah Jones
+  - Amusement Park 🎵
+  - Oscar Beebee the Bumblebee
+  - Running Out of Time 🎵
+  - Philomena Flatback
+  - Piggyback Ride 🎵
+  - Old Friends and New Friends
+  - When I'm With You I'm Home 🎵
+  - The Setting of the Sun
+  - Chipmunk at the Gas Pump (Dance Remix) 🎵
+  - Harry's Thank You
+  - I Got Invited (Reprise) 🎵
   ids:
   - audio-id: 1761604797
     hash: 9c7d3155b5f32986bb617355401fb3eff8fc85f6

@@ -11,10 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Soccer-Games-11003089-PLPTB2MainImageTransparent.png?v=1774968634
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/All_Start_Animals_Audio_Sample.mp3?v=1771778131
   web: https://us.tonies.com/products/all-star-animals-the-golden-whistle-soccer-tonie
   shop-id: '9493728985239'
-  track-desc: []
+  track-desc:
+  - 'Intro: Series Theme'
+  - 'Episode 1: Hammy’s Big Idea (Act 1)'
+  - 'Episode 1: Hammy’s Big Idea (Act 2)'
+  - 'Episode 1: Hammy’s Big Idea (Act 3)'
+  - Mastering Control
+  - 'Episode 2: Teamwork Test (Act 1)'
+  - 'Episode 2: Teamwork Test (Act 2)'
+  - 'Episode 2: Teamwork Test (Act 3)'
+  - Teamwork in Action
+  - 'Episode 3: The Comeback Crew (Act 1)'
+  - 'Episode 3: The Comeback Crew (Act 2)'
+  - 'Episode 3: The Comeback Crew (Act 3)'
+  - Building Resilience
+  - 'Episode 4: Heart of a Champion (Act 1)'
+  - 'Episode 4: Heart of a Champion (Act 2)'
+  - 'Episode 4: Heart of a Champion (Act 3)'
+  - The Final Whistle
   ids:
   - audio-id: 1777276795
     hash: ebad4bdeebc45e7307e93d3d53c856eb7d3d4d8a

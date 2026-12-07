@@ -11,10 +11,25 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elmo--Tango-11000748-PLPTB2MainImageTransparent.png?v=1786731266
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elmo_Tango_Audio_Sample_1.mp3?v=1727641202
   web: https://us.tonies.com/products/sesame-street-elmo-tango-tonie
   shop-id: '8562891096215'
-  track-desc: []
+  track-desc:
+  - Sunny Days Theme Song & Welcome to Sesame Street!  🎵
+  - Hello Song 🎵
+  - Introducing Tango
+  - That’s Home Song 🎵
+  - Taking Care of Tango Game
+  - Hooray for Getting Clean Song 🎵
+  - Taking Care of Tango game Part 2
+  - This is the Way We Take Care of Tango Song 🎵
+  - Pet Friendship and Pet Tricks
+  - T-A-N-G-O Song 🎵
+  - Puppies in the Park Song 🎵
+  - Don’t Laugh Game
+  - You Tickle Me Song 🎵
+  - If You're Happy and You Know It Song 🎵
+  - Monster Cool Down
   ids:
   - audio-id: 1763072857
     hash: 4620412ca728d3d153889eb6a530e266900f80cf

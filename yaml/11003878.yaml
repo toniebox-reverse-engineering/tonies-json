@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cuddle-Stitch-11003878-PLPTB2MainImageTransparent.png?v=1774883284
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/eebb28f358eb1bb56989c199c8d75ab84f4af0a976cc68d15988f730/cuddletonie_stitch_audiosample.wav
   web: https://us.tonies.com/products/cuddle-tonie-disney-lilo-stitch
   shop-id: '9425040343191'
-  track-desc: []
+  track-desc:
+  - Stitch Says Hello
+  - 'Story: Doggone It, Stitch!'
+  - Super-Mega Sandcastle Madness!
+  - 'Story: Go, Stitch, Go!'
+  - Silly Stitch!
+  - 'Story: Stitch Goes to the Beach'
+  - Stitch Tells His Story
+  - Stitch’s Soundscape 🎵
   ids:
   - audio-id: 1769608379
     hash: 885729bce334577909ac082260a175408fb70203

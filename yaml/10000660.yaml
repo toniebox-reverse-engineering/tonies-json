@@ -11,10 +11,28 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holiday-Songs-10000660-PLPTB2MainImageTransparent.png?v=1774883292
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holiday_Songs_sample_medley.mp3?v=1650920973
   web: https://us.tonies.com/products/holiday-songs-tonie
   shop-id: '7255819845783'
-  track-desc: []
+  track-desc:
+  - Jingle Bells
+  - Joy To The World
+  - Deck The Halls
+  - Feliz Navidad
+  - Gratitude
+  - I Want A Hippopotamus For Christmas
+  - Oh Chanukah
+  - Rudolph The Red Nose Reindeer
+  - Jolly Old St. Nicholas
+  - Holly Jolly Time
+  - Rockin Around The Christmas Tree
+  - Days Of Christmas
+  - Frosty The Snowman
+  - Jing A Ling
+  - Dreidel Song
+  - Up On The Housetop
+  - We Wish You A Merry Christmas
+  - Happy New Year
   ids:
   - audio-id: 1730320607
     hash: 64424c9813343cb31dd0663247a31ed986e119e6

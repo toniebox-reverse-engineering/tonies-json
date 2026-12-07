@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rex-10002048-PLPTB2MainImageTransparent.png?v=1774883312
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAW_Patrol__Rex_Audio_Clip.mp3?v=1686781050
   web: https://us.tonies.com/products/paw-patrol-rex-tonie
   shop-id: '8016774168727'
-  track-desc: []
+  track-desc:
+  - 'Dino Rescue: Pups Save a Sore Dino'
+  - 'Dino Rescue: Pups Save a Hum-Dino'
+  - 'Dino Rescue: Pups and the Big Rumble'
+  - 'Dino Rescue: Pups Save the Triceratops Tag-Alongs'
   ids:
   - audio-id: 1731030358
     hash: f668bee519259430b0513101fa8279e0887d51d1

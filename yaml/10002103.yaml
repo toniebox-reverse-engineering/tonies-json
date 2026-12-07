@@ -11,10 +11,22 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Bear-10002103-PLPTB2MainImageTransparent.png?v=1774883292
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Bear_sample.mp3?v=1675463054
   web: https://us.tonies.com/products/sleepy-friends-bedtime-stories-sleepy-bear-tonie
   shop-id: '7912828829847'
-  track-desc: []
+  track-desc:
+  - Slumber Forest
+  - Bear's Lullaby 🎵
+  - Squirrels
+  - Bunnies
+  - Pigs
+  - Badgers
+  - Raccoons
+  - Bear's Lullaby (Reprise) 🎵
+  - Deer
+  - Bobcats
+  - Bedtime at Home
+  - Bonus Instrumental 🎵
   ids:
   - audio-id: 1670590270
     hash: 09d10d12ceeac18aa69ecc083b0ccccf7b218565

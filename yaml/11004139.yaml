@@ -11,10 +11,48 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Emma-Memma-11004139-PLPTB2MainImageTransparent.png?v=1796392813
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0726/3905/4066/files/Emma_Memma_audio_sample.mp3?v=1759366742
   web: https://us.tonies.com/products/emma-memma-tonie
   shop-id: '9215748407447'
-  track-desc: []
+  track-desc:
+  - Dance Island Party! 🎵
+  - Hello, How Are you? 🎵
+  - Dance with me BB 🎵
+  - Twirl Twirl With Emma 🎵
+  - Beach Trolley 🎵
+  - Five Starfish 🎵
+  - Jellyfish Blob 🎵
+  - Coconut Tree 🎵
+  - Row Row Row Your Boat 🎵
+  - Up & Down (extended mix) 🎵
+  - BB Butterfly 🎵
+  - Boop On Your Nose 🎵
+  - Wombat Butterfly Drum 🎵
+  - Crocodile Snap 🎵
+  - Turtle Hide & Seek 🎵
+  - Making Monday 🎵
+  - Elvin Melvin Yeah! 🎵
+  - Twirly Tuesday (extended exclusive mix) 🎵
+  - Waffles the Wombat 🎵
+  - Wombat Wednesday 🎵
+  - Dance Dad 🎵
+  - I Love You 🎵
+  - Beach Waves 🎵
+  - Ballet Crab 🎵
+  - Bend and Stretch 🎵
+  - Balancing Ballet 🎵
+  - Thank You Thursday 🎵
+  - Rainbow Round 🎵
+  - Clap, Clap, Clap 🎵
+  - Friendship Friday 🎵
+  - Pasta Necklace 🎵
+  - Dino Dig 🎵
+  - Sporty Saturday 🎵
+  - Wheels on the bus 🎵
+  - Green Planes 🎵
+  - Signing Sunday 🎵
+  - Wave Goodbye to the Sun 🎵
+  - Butterfly Goodbye 🎵
   ids:
   - audio-id: 1758752247
     hash: 7885e4468059e7c4243690c63e6166bab805ad74

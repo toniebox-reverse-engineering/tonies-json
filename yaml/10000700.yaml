@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Winnie-the-Pooh-10000700-PLPTB2MainImageTransparent.png?v=1774883316
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Winnie_the_Pooh_sample.mp3?v=1626717525
   web: https://us.tonies.com/products/disney-winnie-pooh-tonie
   shop-id: '6972819964055'
-  track-desc: []
+  track-desc:
+  - Winnie the Pooh 🎵
+  - Little Black Rain Cloud 🎵
+  - Rumbly In My Tumbly 🎵
+  - Up, Down and Touch the Ground 🎵
+  - Winnie the Pooh and the Honey Tree
+  - Winnie the Pooh and the Blustery Day
+  - Winnie the Pooh and Tigger Too
   ids:
   - audio-id: 1623418368
     hash: 38c76e2bb73bd1d6568c6870c46ad04fe5eba68a

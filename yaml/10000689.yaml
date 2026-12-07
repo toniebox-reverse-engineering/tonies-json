@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Princess--The-Frog-10000689-PLPTB2MainImageTransparent.png?v=1786732076
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Princess_and_the_Frog_sample.mp3?v=1643146105
   web: https://us.tonies.com/products/disney-princess-frog-tonie
   shop-id: '7371505664151'
-  track-desc: []
+  track-desc:
+  - Everyday Princess 🎵
+  - I Was Born to Blow This Horn 🎵
+  - Mama Odie's Kitchen Song 🎵
+  - When You're in Love You'll Understand 🎵
+  - The Princess and the Frog
   ids:
   - audio-id: 1639569296
     hash: 1b82407f2f907a753f19705a3db984bb9d5f8bbc

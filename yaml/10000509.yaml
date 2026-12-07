@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Aladdin-10000509-PLPTB2MainImageTransparent.png?v=1774883301
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Aladdin_new_sample.mp3?v=1617907066
   web: https://us.tonies.com/products/disney-aladdin-tonie
   shop-id: '6462404657303'
-  track-desc: []
+  track-desc:
+  - A Whole New World 🎵
+  - One Jump Ahead 🎵
+  - Friend Like Me 🎵
+  - Prince Ali 🎵
+  - Aladdin
   ids:
   - audio-id: 1611139300
     hash: ce91213854e59400e0d371065248d6f0cc5c7d1b

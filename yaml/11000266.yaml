@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tracker-11000266-PLPTB2MainImageTransparent.png?v=1774883279
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PP_TRACKER_30_SEC.wav?v=1700175377
   web: https://us.tonies.com/products/paw-patrol-tracker-tonie
   shop-id: '8081283317911'
-  track-desc: []
+  track-desc:
+  - PAW Patrol Theme Song 🎵
+  - Tracker Joins the Pups
+  - Pups Save Big Hairy
+  - Pups Save the Mail
+  - Pups Save Big Paw
   ids:
   - audio-id: 1732111055
     hash: 5565315ae57fe58d752c73f040e7807a492d9716

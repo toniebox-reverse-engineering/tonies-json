@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Guess-How-Much-I-Love-You-10000556-PLPTB2MainImageTransparent.png?v=1774883285
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/GHMILY_audio_clip.mp3?v=1616006884
   web: https://us.tonies.com/products/guess-how-much-i-love-you-tonie
   shop-id: '6462409015447'
-  track-desc: []
+  track-desc:
+  - Guess How Much I Love You Story with Music
+  - Let’s Join In! Games
+  - Guess How Much I Love You Song 🎵
+  - Guess How Much I Love You (Instrumental) 🎵
+  - Get moving! Music, Dance and Drama 🎵
+  - To the Moon and Back Song 🎵
+  - To the Moon and Back (Instrumental) 🎵
+  - Guess How Much I Love You Read-Along
   ids:
   - audio-id: 1615471552
     hash: 534e22d7c30b87bf8fd85b16fdbc8a1ee96257f8

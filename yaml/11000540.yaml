@@ -11,10 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Viva-11000540-PLPTB2MainImageTransparent.png?v=1774883297
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/TrollsViva_AudioSample.mp3?v=1700594061
   web: https://us.tonies.com/products/trolls-viva-tonie
   shop-id: '7806499094679'
-  track-desc: []
+  track-desc:
+  - The Family Band
+  - John Dory Returns
+  - Velvet And Veneer's Plan
+  - On The Road
+  - Welcome To Vacay Island
+  - Meanwhile, At The Diamond Dome
+  - One Bro To Go
+  - It Takes Two 🎵
+  - Viva Closes The Gates
+  - Floyd Tries To Escape
+  - Family Harmony Fail
+  - Brozone Hits The Rage Dome
+  - On The Red Carpet
+  - The Perfect Family Harmony
+  - Band Together
+  - The Biggest Family Reunion Ever
+  - We Are Family 🎵
   ids:
   - audio-id: 1700851299
     hash: bf0b3a1f0715c85ce48234f07e6a92d44b6b0246

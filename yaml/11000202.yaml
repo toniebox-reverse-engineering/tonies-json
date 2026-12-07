@@ -11,10 +11,21 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Encanto-11000202-PLPTB2MainImageTransparent.png?v=1774883284
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Encanto_English_Spanish_sample.mp3?v=1695929588
   web: https://us.tonies.com/products/disney-encanto-tonie
   shop-id: '7988035354775'
-  track-desc: []
+  track-desc:
+  - The Family Madrigal 🎵
+  - Surface Pressure 🎵
+  - We Don't Talk About Bruno 🎵
+  - What Else Can I Do? 🎵
+  - Dos Oruguitas 🎵
+  - Encanto Story Part 1
+  - Encanto Story Part 2
+  - Encanto Story Part 3
+  - Historia de Encanto Parte 1 (en español)
+  - Historia de Encanto Parte 2 (en español)
+  - Historia de Encanto Parte 3 (en español)
   ids:
   - audio-id: 1759176165
     hash: ac4631e0338c5ad8a348f969e6e379092ab98712

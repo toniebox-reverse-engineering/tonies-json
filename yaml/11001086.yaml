@@ -11,10 +11,29 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canticos-11001086-PLPTB2MainImageTransparent.png?v=1774883338
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Canticos_Sample.mp3?v=1743016550
   web: https://us.tonies.com/products/encantos-canticos-tonie
   shop-id: '8921888882839'
-  track-desc: []
+  track-desc:
+  - Los Pollitos / Little Chickies 🎵
+  - La Araña Chiquitita / Itsy Bitsy Spider 🎵
+  - El Barquito Chiquitito / Teeny Tiny Boat 🎵
+  - Elefantitos / Little Elephants 🎵
+  - Dale Dale Dale / The Piñata Song 🎵
+  - Arroz con Leche (ES and EN) 🎵
+  - Las Ruedas del Bus / The Wheels on the Bus 🎵
+  - Pin Pon (ES and EN) 🎵
+  - La Muñequita / Little Dolly 🎵
+  - De Colores / All the Colors 🎵
+  - Sol Solecito / Little Sunny Sunshine 🎵
+  - Marinerito / Little Sailor 🎵
+  - Tres Pecesitos / Three Little Fishies 🎵
+  - Sana Sana / The Boo Boo Song 🎵
+  - Las Mañanitas / The Birthday Song 🎵
+  - Estrellita de la Nochecita / Star Light, Star Bright 🎵
+  - Estrellita / Twinkle, Twinkle Little Star 🎵
+  - Duérmete Pollito / Sleep Little Baby 🎵
+  - Thank you, Gracias 🎵
   ids:
   - audio-id: 1744998457
     hash: 9e691c75f51b33a447114c46b5d9eafcdc678255

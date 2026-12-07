@@ -11,10 +11,26 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elmo-en-Espanol-11002136-PLPTB2MainImageTransparent.png?v=1774883314
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elmo_PDP_Sample_1.mp3?v=1756389001
   web: https://us.tonies.com/products/sesame-street-elmo-espanol
   shop-id: '9148582133911'
-  track-desc: []
+  track-desc:
+  - ¡Bienvenidos a Sesame Street!
+  - 'Día de sol: Tema de Sesame Street 🎵'
+  - Introducción a la música
+  - El abecedario 🎵
+  - Adivina el instrumento
+  - Elmo forma una banda
+  - Estrellita, ¿dónde estás? - Parte 1 🎵
+  - Estrellita, ¿dónde estás? - Parte 2 🎵
+  - Si estás feliz 🎵
+  - Vamos a bailar como animal 🎵
+  - Fiesta de baile congelada
+  - Cabeza, hombros, rodillas y pies 🎵
+  - Puedo cantar 🎵
+  - Fiesta de baile con Elmo
+  - Elmo te ama
+  - Relajación monstruosa
   ids:
   - audio-id: 1756311810
     hash: 995d101e95058a238f49a6c417b2bd5959e6ec91

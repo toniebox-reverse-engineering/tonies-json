@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/New-Baby-Sister-11003322-PLPTB2MainImageTransparent.png?v=1774883318
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peppa_Pig_New_Baby_audiosample.mp3?v=1768239944
   web: https://us.tonies.com/products/peppa-pig-new-baby-sister-tonie
   shop-id: '9425040572567'
-  track-desc: []
+  track-desc:
+  - The Big Announcement
+  - Patchwork Quilt
+  - Sibling School
+  - New Baby
+  - Baby Names
+  - Holding the Baby
+  - Mummy Time (Bonus!)
   ids:
   - audio-id: 1763498051
     hash: 2fc94f62ecb7e8511de4058a31b7d18b5a79c17d

@@ -11,10 +11,32 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Danny-Go_-Dance-Party-11003801-PLPTB2MainImageTransparent.png?v=1775052476
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Danny_Go_Dance_Party_Audio_Sample.mp3?v=1759939894
   web: https://us.tonies.com/products/danny-go-dance-party-clever-tonies
   shop-id: '9185415397527'
-  track-desc: []
+  track-desc:
+  - Dance Party! - Bouncing Time ♫
+  - Dance Party! - The Wiggle Dance ♫
+  - Dance Party! - Fire & Ice Freeze Dance ♫
+  - Dance Party! - Great Big Party ♫
+  - Dance Party! - Glow in the Dark Shapes Dance ♫
+  - Dance Party! - Slip and Slide Dance ♫
+  - Dance Party! - Superstar Sing-Along Dance ♫
+  - Dance Party! - Candy Cane Crush ♫
+  - Dance Party! - The Stomp Clap Dance Song ♫
+  - Dance Party! - Rabbit Turtle Rodeo ♫
+  - Dance Party! - Twist and Shake ♫
+  - Dance All Day! - Brand New Day ♫
+  - Dance All Day! - In the Mood For Food ♫
+  - Dance All Day! - Gimme That Garbage ♫
+  - Dance All Day! - Drive Drive Vehicle Dance ♫
+  - Dance All Day! - Swipe and Scan (Grocery Store Dash) ♫
+  - Dance All Day! - Math Whiz (Addition) ♫
+  - Dance All Day! - The Color Beat Dance Song ♫
+  - Dance All Day! - Swab the Deck ♫
+  - Dance All Day! - The Floor is Lava ♫
+  - Dance All Day! - The Tooth Brushing Song ♫
+  - Dance All Day! - Happy Moon ♫
   ids:
   - audio-id: 1757702264
     hash: 2110c4d80ab8a1431389917e75467c102a9ecc91

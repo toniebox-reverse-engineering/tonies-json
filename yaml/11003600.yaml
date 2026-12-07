@@ -11,8 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Charmander-11003600-PLPTB2MainImageTransparent.png?v=1782238286
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pokemon_-_Charmander_PDP_Sample.wav?v=1783492660
   web: https://us.tonies.com/products/pokemon-charmander-tonie
   shop-id: '9639364100247'
-  track-desc: []
+  track-desc:
+  - Meet Charmander
+  - Introduction to the World and Characters
+  - 'Story 1: Charmander Searches for It''s Spark'
+  - 'Trainer Academy: Type Advantages'
+  - Pokémon Power Moves
+  - 'Story 2: Cleffa’s Day Out'
+  - 'Trainer Academy: How Pokémon get Stronger'
+  - 'Story 4: Fire and Ice'
+  - Concluding Segment
   ids: []

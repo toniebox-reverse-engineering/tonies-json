@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Chase-10000571-PLPTB2MainImageTransparent.png?v=1774883304
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PAWPatrolChase_AudioClip.mp3?v=1650990300
   web: https://us.tonies.com/products/paw-patrol-chase-tonie
   shop-id: '7101766893719'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - Theme Song 🎵
+  - 'Mission PAW: Quest for the Crown'
+  - 'Dino Rescue: Pups and the Lost Dino Eggs'
   ids:
   - audio-id: 1747852964
     hash: ef80dd29f964d9ef727c6e520d7e44209ac0b1b1

@@ -11,10 +11,22 @@ data:
   age: 8
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Diary-of-a-Wimpy-Kid-10000701-PLPTB2MainImageTransparent.png?v=1774883340
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/DiaryofaWimpyKid_AudioClip.mp3?v=1650990300
   web: https://us.tonies.com/products/diary-of-a-wimpy-kid-tonie
   shop-id: '6972818555031'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - September
+  - Part 2
+  - October
+  - November
+  - December
+  - January
+  - February
+  - March
+  - April
+  - May
+  - June
   ids:
   - audio-id: 1623331285
     hash: 151c84edccd3db247cb37e9852d9b43555a24a00

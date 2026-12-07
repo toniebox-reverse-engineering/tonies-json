@@ -11,8 +11,12 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Letter-Carriers-11003301-PLPTB2MainImageTransparent.png?v=1775052475
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Letter_Carriers_Audio_Sample.mp3?v=1758917183
   web: https://us.tonies.com/products/clever-tonies-set-the-letter-carriers
   shop-id: '9165213696151'
-  track-desc: []
+  track-desc:
+  - Letter Sounds
+  - Blending
+  - Segmenting
+  - Rhyming
   ids: []

@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/My-Little-Pony-10000626-PLPTB2MainImageTransparent.png?v=1774883311
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/My_Little_Pony_sample.mp3?v=1663707242
   web: https://us.tonies.com/products/my-little-pony-tonie
   shop-id: '7785751150743'
-  track-desc: []
+  track-desc:
+  - 'My Little Pony: A New Generation'
+  - Gonna Be My Day 🎵
+  - I’m Lookin' Out For You 🎵
+  - Danger, Danger (Angry Mob) 🎵
+  - Fit Right In 🎵
   ids:
   - audio-id: 1731464446
     hash: cc90573df2d3a60ce83bddb546d990f4912d39c7

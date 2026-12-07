@@ -11,10 +11,28 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gracie_s-Corner-11001341-PLPTB2MainImageTransparent.png?v=1774883337
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gracie_s_Corner_sample_1.mp3?v=1760454988
   web: https://us.tonies.com/products/gracies-corner-tonie
   shop-id: '9185415266455'
-  track-desc: []
+  track-desc:
+  - Happy Dance Song 🎵
+  - Veggie Dance 🎵
+  - Floor is Lava 🎵
+  - Miss Mary Mack 🎵
+  - Humpty Dumpty Song 🎵
+  - Jack and Jill 🎵
+  - Skip to My Lou 🎵
+  - Get Ready for School 🎵
+  - Phonics Songs 2 🎵
+  - The Counting Song 🎵
+  - Play Outside 🎵
+  - Once I Caught A Fish Alive 🎵
+  - Wheels on the Bus 🎵
+  - Twinkle Twinkle Little Star 🎵
+  - I Love My Hair 🎵
+  - Promise to Love Myself
+  - Deep Breath 🎵
+  - Just Be Brave 🎵
   ids:
   - audio-id: 1764002604
     hash: 737cf3c7e834f1a7d98a55df0cffa461a0de0ce1

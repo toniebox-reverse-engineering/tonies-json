@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Bobby-the-Sea-Turtle-11000219-PLPTB2MainImageTransparent.png?v=1774967462
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Conservation_Crew_-_Sea_Turtle_-_Audio_Clip.mp3?v=1681765107
   web: https://us.tonies.com/products/conservation-crew-bobby-sea-turtle-tonie
   shop-id: '7984585965719'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Theme Song 🎵
+  - A Stairway For Salmon
+  - Dylan the Dolphin
+  - The Frog’s Chorus
+  - Beaver Rescue
   ids:
   - audio-id: 1732051321
     hash: a6fde19b327152f892424459dc0a5c9bc6f6c7f3

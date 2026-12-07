@@ -11,10 +11,40 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Celebration-Songs-10000540-PLPTB2MainImageTransparent.png?v=1774883311
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Birthday_Celebration_Medley_V2.mp3?v=1598277275
   web: https://us.tonies.com/products/celebration-songs-tonie
   shop-id: '5519481045143'
-  track-desc: []
+  track-desc:
+  - Happy Birthday 🎵
+  - Hot Cross Buns 🎵
+  - A Tisket, A Tasket 🎵
+  - She'll Be Coming Round the Mountain 🎵
+  - Baby Shark 🎵
+  - Hokey Pokey 🎵
+  - Down By The Bay 🎵
+  - Open Shut Them 🎵
+  - Head, Shoulders, Knees, and Toes 🎵
+  - Five Little Speckled Frogs 🎵
+  - Pop Goes the Weasel 🎵
+  - Lucy Locket 🎵
+  - The Wheels on the Bus 🎵
+  - Take Me Out to the Ball Game 🎵
+  - The Itsy Bitsy Spider 🎵
+  - Ten Green Bottles 🎵
+  - Skip To My Lou 🎵
+  - Make New Friends 🎵
+  - Oats, Peas, Beans, and Barley Grow 🎵
+  - The Muffin Man 🎵
+  - The Green Grass Grew All Around 🎵
+  - BINGO 🎵
+  - Michael Finnegan 🎵
+  - The Ants Go Marching 🎵
+  - The Farmer in the Dell 🎵
+  - Old MacDonald Had a Farm 🎵
+  - Bear Went Over the Mountain 🎵
+  - Pat a Cake 🎵
+  - Here We Go Looby Loo 🎵
+  - Musical Chairs 🎵
   ids:
   - audio-id: 1729946014
     hash: dd6fa9e543ff95c6da7f7dec27222d91fd6bdb92

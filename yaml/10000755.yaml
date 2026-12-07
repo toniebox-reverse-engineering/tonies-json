@@ -11,10 +11,11 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Nature-Sounds-10000755-PLPTB2MainImageTransparent.png?v=1774883314
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Nap_Time_Nature_sounds_Forest_US_Sample02_01.mp3?v=1610740012
   web: https://us.tonies.com/products/nap-time-nature-sounds-tonie
   shop-id: '6220646252695'
-  track-desc: []
+  track-desc:
+  - Forest Sounds 🎵
   ids:
   - audio-id: 1610702237
     hash: 437ed370650281cf35610ad8e798f36a688a588f

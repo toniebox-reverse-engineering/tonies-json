@@ -11,10 +11,17 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/King-of-Kindergarten-11000265-PLPTB2MainImageTransparent.png?v=1774883326
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/King_Of_Kingergarten_PDP_Sample.mp3?v=1720281636
   web: https://us.tonies.com/products/king-of-kindergarten-tonie
   shop-id: '8260127948951'
-  track-desc: []
+  track-desc:
+  - King of Kindergarten
+  - King of Kindergarten Listening Activity
+  - I Am Every Good Thing
+  - I Am Every Good Thing Listening Activity
+  - Queen of Kindergarten
+  - Queen of Kindergarten Listening Activity
+  - Jazz Outro 🎵
   ids:
   - audio-id: 1722021996
     hash: 06996d1f8a2331734791c303fd80c33889fe3920

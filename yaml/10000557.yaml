@@ -11,10 +11,26 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Animal-Songs-10000557-PLPTB2MainImageTransparent.png?v=1774883334
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Animals_Medley.mp3?v=1629492062
   web: https://us.tonies.com/products/animal-songs-tonie
   shop-id: '7099440169111'
-  track-desc: []
+  track-desc:
+  - Here Come The Animals 🎵
+  - When Ducks Wake Up In The Morning 🎵
+  - Down By The Waterhole 🎵
+  - One Elephant Went Out To Play 🎵
+  - Monkey Mountain 🎵
+  - Frog Went A-Hoppin' 🎵
+  - Grizzly Bear 🎵
+  - Cool Cat 🎵
+  - Two Little Blackbirds 🎵
+  - Deep Sea Wilderness 🎵
+  - Jammin' In The Jungle 🎵
+  - Fly Little Butterfly 🎵
+  - Sweetly Sings The Donkey 🎵
+  - Hush Little Baby (Mockingbird) 🎵
+  - At The Zoo 🎵
+  - My Little Lamb 🎵
   ids:
   - audio-id: 1730377875
     hash: 1060dc54ef1ed54c80d5f111c84e28d4e4381901

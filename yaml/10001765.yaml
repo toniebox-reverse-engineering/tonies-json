@@ -11,10 +11,33 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Healthy-Habits-10001765-PLPTB2MainImageTransparent.png?v=1774883272
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Healthy_Habits_sample.mp3?v=1679351987
   web: https://us.tonies.com/products/healthy-habits-tonie
   shop-id: '7955212730519'
-  track-desc: []
+  track-desc:
+  - Introduction to Healthy Habits
+  - The Best I Can Be 🎵
+  - Affirmations
+  - I Am A Superstar 🎵
+  - Exercise
+  - Gym Class 🎵
+  - Healthy Eating
+  - I Can Eat A Rainbow 🎵
+  - Getting Sunlight
+  - Outside 🎵
+  - Feelings
+  - I'm Happy 🎵
+  - Playtime
+  - Can You Jump? 🎵
+  - Stay Hydrated
+  - Drink Some Water 🎵
+  - Be Present
+  - Enjoy The Moment 🎵
+  - Mindful Breathing
+  - Breathing In Breathing Out Exercise
+  - Sleep
+  - Go To Sleep 🎵
+  - Outro
   ids:
   - audio-id: 1760031985
     hash: 928971aca82a872873b5c2397c12b71a555df097

@@ -11,10 +11,30 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Outdoor-Adventures-with-JJ-11000178-PLPTB2MainImageTransparent.png?v=1774883296
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CoComelon_3_Outdoor_Adventures_with_JJ_audio_sample.mp3?v=1676659413
   web: https://us.tonies.com/products/cocomelon-outdoor-adventures-jj-tonie
   shop-id: '7912829288599'
-  track-desc: []
+  track-desc:
+  - Old MacDonald 🎵
+  - 12345 Once I Caught A Fish Alive 🎵
+  - Animal Dance Song 🎵
+  - Ants Go Marching 🎵
+  - Baa Baa Black Sheep 🎵
+  - Mary Had a Little Lamb 🎵
+  - My Dog Song (Bingo) 🎵
+  - Guess the Animal Song 🎵
+  - Dinosaur Song 🎵
+  - Ten Little Duckies 🎵
+  - Numbers Song with Little Chicks 🎵
+  - Musical Instruments Song 🎵
+  - One Potato Two Potato 🎵
+  - Humpty Dumpty 🎵
+  - Helping Song 🎵
+  - Daisy Bell 🎵
+  - Wash Your Hands Song 🎵
+  - Balloon Boat Race 🎵
+  - Rain Rain Go Away 🎵
+  - Jobs and Career Song 🎵
   ids:
   - audio-id: 1730750095
     hash: 26bf698c188814c8b06b32ec9bab652be73ab4a2

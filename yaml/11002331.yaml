@@ -11,8 +11,12 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Junie-B.-Jones-11002331-PLPTB2MainImageTransparent.png?v=1775052475
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobooks_Junie_B_Jones_sample.wav?v=1756922855
   web: https://us.tonies.com/products/audiobook-tonies-junie-b-jones
   shop-id: '9166229209239'
-  track-desc: []
+  track-desc:
+  - Junie B. Jones and the Stupid Smelly Bus
+  - Junie B. Jones and a Little Monkey Business
+  - Junie B. Jones and Her Big Fat Mouth
+  - Junie B. Jones and Some Sneaky Peeky Spying
   ids: []

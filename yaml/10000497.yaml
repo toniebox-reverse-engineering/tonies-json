@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Jungle-Book-10000497-PLPTB2MainImageTransparent.png?v=1774883311
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jungle_Book_Medley_v2_mixdown.mp3?v=1597971035
   web: https://us.tonies.com/products/disney-the-jungle-book-tonie
   shop-id: '5439113101463'
-  track-desc: []
+  track-desc:
+  - Colonel Hathi’s March (The Elephant Song) 🎵
+  - The Bare Necessities 🎵
+  - I Wanna Be Like You (The Monkey Song) 🎵
+  - My Own Home (The Jungle Book Theme) 🎵
+  - The Jungle Book
   ids:
   - audio-id: 1597847510
     hash: 413c7ba679ba0557b7e27e12d24b1f8300a60d59

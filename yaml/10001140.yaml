@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tinker-Bell-10001140-PLPTB2MainImageTransparent.png?v=1774883275
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Tinker_Bell_audio_sample.mp3?v=1695850217
   web: https://us.tonies.com/products/disney-tinker-bell-tonie
   shop-id: '8057957023895'
-  track-desc: []
+  track-desc:
+  - To The Fairies They Draw Near  🎵
+  - Fly To Your Heart  🎵
+  - To The Fairies They Draw Near - Pt. 2  🎵
+  - Tinker Bell Storyteller
   ids:
   - audio-id: 1691492547
     hash: a985d8ee7b013113bc22da19fe19f1de06dc6126

@@ -11,10 +11,28 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rapunzel-en-Espanol-11000937-PLPTB2MainImageTransparent.png?v=1774883328
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Rapunzel_Spanish_Tales_Sample.mp3?v=1760571457
   web: https://us.tonies.com/products/rapunzel-and-tales-espanol
   shop-id: '9185415364759'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Rapunzel – Parte 1
+  - Rapunzel – Parte 2
+  - Rapunzel – Parte 3
+  - Rapunzel – Parte 4
+  - Rapunzel – Parte 5
+  - Intermedio / Interstitial 1
+  - El Ganso de Oro – Parte 1
+  - El Ganso de Oro – Parte 2
+  - El Ganso de Oro – Parte 3
+  - El Ganso de Oro – Parte 4
+  - El Ganso de Oro – Parte 5
+  - Intermedio / Interstitial 2
+  - Cenicienta – Parte 1
+  - Cenicienta – Parte 2
+  - Cenicienta – Parte 3
+  - Cenicienta – Parte 4
+  - Outro
   ids:
   - audio-id: 1761603909
     hash: 63111198498cd2e5069ad42bceb782974369dfef

@@ -11,10 +11,30 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Jodi-Platypus-11000853-PLPTB2MainImageTransparent.png?v=1774883343
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/DTN_Jodi_SAMPLE_3.mp3?v=1737139518
   web: https://us.tonies.com/products/daniel-tigers-neighborhood-jodi-platypus-tonie
   shop-id: '8679927546007'
-  track-desc: []
+  track-desc:
+  - Jodi’s Welcome
+  - Daniel Tiger’s Neighborhood Theme Song 🎵
+  - Meet the New Neighbors Song 🎵
+  - First Day of School
+  - Jodi and Daniel’s Playdate Part 1
+  - Wherever You Go Song 🎵
+  - Jodi and Daniel’s Playdate Part 2
+  - Big City Song 🎵
+  - Jodi’s Mom Travels
+  - Grown-Ups Come Back Song 🎵
+  - Jodi and Daniel Play in the Park
+  - Swing Song 🎵
+  - Lunchtime Part 1
+  - Racecar Song 🎵
+  - Lunchtime Part 2
+  - Making Mozies
+  - I Love the Special Things I Do With My Nana Song 🎵
+  - Grown-Ups Come Back Song 2🎵
+  - Goodbye from Jodi
+  - It’s Such a Good Feeling Song 🎵
   ids:
   - audio-id: 1742316053
     hash: d54a277ac7316af1769adf516366854c26ecf39d

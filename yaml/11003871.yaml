@@ -11,10 +11,18 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Cuddle-Winnie-The-Pooh-11003871-PLPTB2MainImageTransparent.png?v=1774883282
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/76cc0fb7f1b5dc870fd5259aa56ad64b0a8eb1e994e417f3d54833df/pooh_audiosample.mp3
   web: https://us.tonies.com/products/cuddle-tonie-disney-winnie-the-pooh
   shop-id: '9425040441495'
-  track-desc: []
+  track-desc:
+  - Pooh Says Hello
+  - 'Story: Pooh Goes Sledding'
+  - Pooh’s Honey Heist
+  - 'Story: Who Cares? Pooh Cares!'
+  - Pooh and Piglets’ Punchlines
+  - 'Story: Pooh’s Secret Garden'
+  - A Blustery Adventure
+  - Pooh’s Soundscape 🎵
   ids:
   - audio-id: 1769604505
     hash: 91cc061cf8fdd82cec3556e2fe055d19c1ab6862

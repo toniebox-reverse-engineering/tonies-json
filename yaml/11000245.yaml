@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dino-Ranch-11000245-PLPTB2MainImageTransparent.png?v=1774883277
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Dino_Ranch_audio_sample.wav?v=1697559529
   web: https://us.tonies.com/products/dino-ranch-tonie
   shop-id: '8057958105239'
-  track-desc: []
+  track-desc:
+  - Dino Ranch Theme Song 🎵
+  - Pterodactyl-Doodle-Doo
+  - Small Wonder
+  - Goliath's Little Helper
+  - Good Neighbors
   ids:
   - audio-id: 1732107288
     hash: fe5112b8f2383e5f6d5c9bf0c2bb0cfe75b5721b

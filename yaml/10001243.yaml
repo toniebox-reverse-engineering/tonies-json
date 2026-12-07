@@ -11,10 +11,30 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CoComelon-10001243-PLPTB2MainImageTransparent.png?v=1774883298
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/CoComelon_sample.mp3?v=1661881011
   web: https://us.tonies.com/products/cocomelon-tonie
   shop-id: '7750244991127'
-  track-desc: []
+  track-desc:
+  - Hello Song 🎵
+  - Wheels on the Bus 🎵
+  - First Day of School 🎵
+  - My Name Song 🎵
+  - Teacher Song 🎵
+  - ABC Song 🎵
+  - Shape Song 🎵
+  - The Colors Song 🎵
+  - Sharing Song 🎵
+  - Sorry Excuse Me 🎵
+  - Looby Loo 🎵
+  - Train Song 🎵
+  - Balloon Boat Race 🎵
+  - Yes Yes Vegetable Song 🎵
+  - Playdate with Cody 🎵
+  - Peek A Boo 🎵
+  - Heads Shoulders Knees Toes 🎵
+  - Boo Boo Song 🎵
+  - Doctor Check Up 🎵
+  - Funny Face Song 🎵
   ids:
   - audio-id: 1731458738
     hash: ea8da8f2243bcaec995aec359bc1859a74289045

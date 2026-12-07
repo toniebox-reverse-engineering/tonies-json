@@ -11,10 +11,11 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Minion-10000504-PLPTB2MainImageTransparent.png?v=1774883315
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Despicable_Me_9781607883715_003_01_snippet.mp3?v=1598036837
   web: https://us.tonies.com/products/despicable-me-tonie
   shop-id: '5519699443863'
-  track-desc: []
+  track-desc:
+  - 'Despicable Me: The Junior Novel'
   ids:
   - audio-id: 1582899899
     hash: 6cd8a4decda710fbff89c8534e62d9360172deb7

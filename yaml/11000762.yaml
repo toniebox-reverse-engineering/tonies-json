@@ -11,10 +11,17 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Batwheels-11000762-PLPTB2MainImageTransparent.png?v=1774883295
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Batwheels_Audio_Sample.mp3?v=1724954370
   web: https://us.tonies.com/products/dc-batwheels-tonie
   shop-id: '8491443126423'
-  track-desc: []
+  track-desc:
+  - Bam Intro
+  - To The Batmobile
+  - Bam's Upgrade
+  - Sidekicked to the Curb
+  - Bam's Clawful Mistake
+  - Zoomsday
+  - Mindfulness Moment
   ids:
   - audio-id: 1725994841
     hash: 8de25acc9fc312cfb2d81d4f640cbe42325b6b39

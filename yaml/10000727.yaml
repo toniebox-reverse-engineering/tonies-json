@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Gekko-10000727-PLPTB2MainImageTransparent.png?v=1774883313
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PJ_Masks_Gekko_sample_8356fe6d-c9a5-4d15-bb0b-d0b9c4a52bd4.mp3?v=1661290574
   web: https://us.tonies.com/products/pj-masks-gekko-tonie
   shop-id: '7745043103895'
-  track-desc: []
+  track-desc:
+  - PJ Masks Theme Song 🎵
+  - Super-Sized Gekko
+  - Gekko Loves Lionel
+  - Pirate Robot
+  - Mighty Little Gekko 🎵
   ids:
   - audio-id: 1731454695
     hash: dc303390c9f8359130c8c590e5e5ee827897e167

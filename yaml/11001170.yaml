@@ -11,10 +11,20 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elephant--Piggie-11001170-PLPTB2MainImageTransparent.png?v=1786732453
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/PDP_ElephantandPiggie_01.mp3?v=1742408065
   web: https://us.tonies.com/products/elephant-piggie-tonie
   shop-id: '8911599468695'
-  track-desc: []
+  track-desc:
+  - Let’s Go for a Drive
+  - Funky Trunky song 🎵
+  - Watch Me Throw the Ball
+  - Lucky To See You song 🎵
+  - Can I Play Too?
+  - Swimming Fancy song 🎵
+  - Today I Will Fly
+  - We’ll Be Friends song 🎵
+  - I Really Like Slop
+  - We’ve Been Lucky song 🎵
   ids:
   - audio-id: 1752688599
     hash: 6356d63dfd55cbdf4532282e461fca2499dc44be

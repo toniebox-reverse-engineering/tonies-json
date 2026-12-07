@@ -11,10 +11,28 @@ data:
   age: 8
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wonder-11001505-PLPTB2MainImageTransparent.png?v=1774883330
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wonder_Audio_Sample_final.mp3?v=1759939893
   web: https://us.tonies.com/products/wonder-tonie
   shop-id: '9185415331991'
-  track-desc: []
+  track-desc:
+  - Intro - Jack Will, Julian, and Charlotte
+  - The Grand Tour - Around the Room
+  - Lamb to the Slaughter - Jack Will
+  - Mr. Browne's October Precept - Names
+  - 'Part Two: Via - The Padawan Bites the Dust'
+  - An Apparition at the Door - Time to Think
+  - 'Part Three: Summer - The Egyptian Tomb'
+  - 'Part Four: Jack - Snow'
+  - Fortune Favors the Bold - Letters, Emails, Facebook, Texts
+  - Back from Winter Break - The Boyfriend
+  - 'Part Five: Justin - The Universe'
+  - 'Part Six: August - Via''s Secret'
+  - My Cave - The Ending
+  - 'Part Seven: Miranda - After the Show'
+  - 'Part Eight: August - The Woods Are Alive'
+  - Alien - The Shift
+  - Ducks - The Walk Home
+  - Appendix Acknowledgments / Permissions
   ids:
   - audio-id: 1759961684
     hash: 8ca617a8ef249c2e074eea1d954c1767f7684b8b

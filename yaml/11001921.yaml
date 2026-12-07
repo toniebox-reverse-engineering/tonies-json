@@ -11,10 +11,21 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Charlie-Brown-Christmas-11001921-PLPTB2MainImageTransparent.png?v=1774883326
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Peanuts__A_Charlie_Brown_Christmas_Vince_Guaraldi_Trio.wav?v=1756832304
   web: https://us.tonies.com/products/peanuts-charlie-brown-christmas-tonie
   shop-id: '9166191100055'
-  track-desc: []
+  track-desc:
+  - O Tannenbaum 🎵
+  - What Child Is This 🎵
+  - My Little Drum 🎵
+  - Linus And Lucy 🎵
+  - Christmas Time Is Here - Instrumental 🎵
+  - Christmas Time Is Here - Vocal 🎵
+  - Skating 🎵
+  - Hark The Herald Angels Sing 🎵
+  - Christmas Is Coming 🎵
+  - Für Elise 🎵
+  - The Christmas Song 🎵
   ids:
   - audio-id: 1759345037
     hash: a4a1dcf2dc0daad91e4327f22d41e50848a1f530

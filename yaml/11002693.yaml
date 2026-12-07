@@ -11,14 +11,30 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sunspeed-Explorers-11002693-PLPTB2MainImageTransparent.png?v=1775052473
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/US_SE_Sample.wav?v=1752078419
   web: https://us.tonies.com/products/clever-tonies-set-sunspeed-explorers
   shop-id: '9095589593239'
   track-desc:
-  - Diving In!
-  - No Waste!
-  - Share It!
-  - Use Again!
+  - Diving In - Intro
+  - Diving In - The Australia Coral Reef Rescue Adventure
+  - Diving In - Why Coral Reefs Matter
+  - Diving In - Over To You
+  - Diving In - Outro
+  - No Waste - Intro
+  - No Waste - The Japan Waste Reduction Adventure
+  - No Waste - How Zero Waste Happens
+  - No Waste - Over To You
+  - No Waste - Outro
+  - Share It - Intro
+  - Share It - The Copenhagen Recycling Adventure
+  - Share It - Why Repairing Works
+  - Share It - Over To You
+  - Share It - Outro
+  - Use Again - Intro
+  - Use Again - The Lamu Island Reuse Adventure
+  - Use Again - Why Plastic Reuse Wins
+  - Use Again - Over To You
+  - Use Again - Outro
   ids:
   - audio-id: 1756235447
     hash: 231ec227e0ad16344355ef5aa5ff0106c0d52292

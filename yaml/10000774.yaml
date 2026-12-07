@@ -11,10 +11,12 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Elinor-Wonders-Why-10000774-PLPTB2MainImageTransparent.png?v=1774967460
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/ElinorWondersWhy_AudioClip.mp3?v=1679598412
   web: https://us.tonies.com/products/elinor-wonders-why-tonie
   shop-id: '7651198238871'
-  track-desc: []
+  track-desc:
+  - Ms. Mole's Glasses
+  - Backyard Soup
   ids:
   - audio-id: 1731452810
     hash: 1f56819198d96953434c9a078df9d0212691f502

@@ -11,10 +11,17 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy-Crocodile-11002386-PLPTB2MainImageTransparent.png?v=1774883308
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleepy_Crocodile_Bedtime_Story_sample.mp3?v=1770224734
   web: https://us.tonies.com/products/sleepy-crocodile-tonie
   shop-id: '9425040408727'
-  track-desc: []
+  track-desc:
+  - Nightfall in the Jungle 🎵
+  - Crocky & The Red Parrot
+  - Take Me to the Waterfall
+  - Frog Friend
+  - Build Our Cave
+  - A Ride on the Turtle's Shell
+  - Back to the Jungle
   ids:
   - audio-id: 1770634755
     hash: 26ba36e3520b89ae37eea3f31c3297ce35db4f65

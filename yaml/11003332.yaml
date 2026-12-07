@@ -11,10 +11,13 @@ data:
   age: 7
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spider-Man-11003332-PLPTB2MainImageTransparent.png?v=1781204114
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/769326ffe789c54437c364114f832671542546ead123b16ae688d51d/marvel_spider_man_sample.mp3
   web: https://us.tonies.com/products/marvel-spider-man-tonie
   shop-id: '9620437991575'
-  track-desc: []
+  track-desc:
+  - 'Spider-Man: The Story of Spider-Man'
+  - 'Spider-Man: Shock and Awe'
+  - 'Spider-Man: Attack of the Portal Crashers'
   ids:
   - audio-id: 1780391471
     hash: 4de843c83a9c33983ac24d4241f53e3fec965570

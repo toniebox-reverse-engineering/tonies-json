@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ghost-Spider-11000358-PLPTB2MainImageTransparent.png?v=1774883316
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Spidey_and_His_Amazing_Friends_Ghost_Spider_sample.mp3?v=1696020186
   web: https://us.tonies.com/products/marvel-spidey-his-amazing-friends-ghost-spider-tonie
   shop-id: '8072395915415'
-  track-desc: []
+  track-desc:
+  - Marvel’s Spidey and His Amazing Friends Theme Song 🎵
+  - Webs Up 🎵
+  - Super Hero on the Beat 🎵
+  - Marvel's Spidey and His Amazing Friends - Swing With A Stomp
   ids:
   - audio-id: 1692625103
     hash: f6d9f2229da16ded83356624c74ac638f40b735a

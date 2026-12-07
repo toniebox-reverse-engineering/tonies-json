@@ -11,10 +11,15 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Pinocchio-10000505-PLPTB2MainImageTransparent.png?v=1774883278
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/01_Tonies_US_Pinnochio_MIX_18m18s_01_snippet.mp3?v=1598036836
   web: https://us.tonies.com/products/pinocchio-other-classic-stories-tonie
   shop-id: '5519079047319'
-  track-desc: []
+  track-desc:
+  - Pinocchio
+  - Alice’s Adventures in Wonderland
+  - The Jungle Book
+  - The Wonderful Wizard of Oz
+  - Treasure Island
   ids:
   - audio-id: 1729944277
     hash: 1551bbc4ce33aa2cfef83a68ab462fb2e9a7575f

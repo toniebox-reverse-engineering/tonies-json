@@ -11,10 +11,16 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleeping-Beauty-10001134-PLPTB2MainImageTransparent.png?v=1774883272
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Sleeping_Beauty_sample.mp3?v=1666372418
   web: https://us.tonies.com/products/disney-sleeping-beauty-tonie
   shop-id: '7806514233495'
-  track-desc: []
+  track-desc:
+  - Main Title (Once Upon a Dream) 🎵
+  - Hail to the Princess Aurora 🎵
+  - The Gifts of Beauty and Song/True Love Conquers All 🎵
+  - I Wonder 🎵
+  - Once Upon a Dream 🎵
+  - Sleeping Beauty
   ids:
   - audio-id: 1658913917
     hash: 2e102ac60d6d981687d513b833dfd9a0de4d623f

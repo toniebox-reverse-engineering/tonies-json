@@ -11,10 +11,18 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Penguin-10001039-PLPTB2MainImageTransparent.png?v=1774967463
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Penguins_Audio_Sample.mp3?v=1642181056
   web: https://us.tonies.com/products/national-geographic-kids-penguin-tonie
   shop-id: '7326666096791'
-  track-desc: []
+  track-desc:
+  - What Are Penguins?
+  - Where Do Penguins Live?
+  - Not Just Any Bird
+  - What’s for Dinner?
+  - Life on Land
+  - A Chick is Born
+  - The Longest March
+  - Penguin Play
   ids:
   - audio-id: 1730749634
     hash: 19f095d70cd4d2623e8cc69b25ba073445cc6b01

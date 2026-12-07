@@ -11,8 +11,22 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Country-Music-11005188-PLPTB2MainImageTransparent.png?v=1791914594
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Country_Sample.mp3?v=1791910182
   web: https://us.tonies.com/products/pocket-tonie-country-music-mixtape
   shop-id: '15403239833751'
-  track-desc: []
+  track-desc:
+  - Best Day Ever (song)
+  - Home (song)
+  - Farm Pal Frenzy (song)
+  - Family Jamboree (song)
+  - Horse Named George (song)
+  - Let's Go for a Walk (song)
+  - Everybody Dance (song)
+  - Muddy Boots (song)
+  - Firefly Dance (song)
+  - Just Be Yourself (song)
+  - Buddy's the Best (song)
+  - Just How You Are (song)
+  - My Best Friend Has Four Paws (song)
+  - It's Bedtime (song)
   ids: []

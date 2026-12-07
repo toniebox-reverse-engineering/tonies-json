@@ -11,10 +11,16 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Kung-Fu-Panda-11000529-PLPTB2MainImageTransparent.png?v=1774883271
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Kung_Fu_Panda_PDP_Sample.mp3?v=1720280500
   web: https://us.tonies.com/products/kung-fu-panda-tonie
   shop-id: '8472681414807'
-  track-desc: []
+  track-desc:
+  - Introduction
+  - Noodle Dreams
+  - The Dragon Warrior
+  - Training
+  - Tai Lung
+  - The Secret Ingredient
   ids:
   - audio-id: 1722586792
     hash: 31d5df7f5f43c946bd02421a8e1caa1828d794d9

@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Blue_s-Clues-10000777-PLPTB2MainImageTransparent.png?v=1774883275
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Blue_s_Clues_You_Audio_Clip.mp3?v=1651771815
   web: https://us.tonies.com/products/blues-clues-you-tonie
   shop-id: '7565380911255'
-  track-desc: []
+  track-desc:
+  - Blue’s Clues & You! Theme Song 🎵
+  - Blue’s Beat Band
+  - Blue’s Big Neighborhood Adventure
+  - ABC Scavenger Hunt
+  - ABC’s with Blue 🎵
   ids:
   - audio-id: 1730772780
     hash: 377da1cccaebdf91830e4b837dfe466c1cfc2c2a

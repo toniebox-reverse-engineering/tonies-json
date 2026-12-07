@@ -11,10 +11,25 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Traveling-Songs-10000560-PLPTB2MainImageTransparent.png?v=1774883272
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Traveling_Songs_sample_medley.mp3?v=1650920962
   web: https://us.tonies.com/products/traveling-songs-tonie
   shop-id: '6661694652567'
-  track-desc: []
+  track-desc:
+  - Traveling 🎵
+  - My Suitcase 🎵
+  - Loud & Clear 🎵
+  - I Spy 🎵
+  - She'll Be Comin’ Round the Mountain 🎵
+  - Around The Globe In A Circle 🎵
+  - Tell Me The Continents 🎵
+  - Hello! 🎵
+  - Wonders Of The World 🎵
+  - Solar System 🎵
+  - Once Around The Sun 🎵
+  - Going On A Bear Hunt 🎵
+  - All Around The Kitchen 🎵
+  - Train Is A Comin' 🎵
+  - Home On the Range 🎵
   ids:
   - audio-id: 1730377767
     hash: 7828d4c20e6670a474c13fbc8a27fff8baef35c8

@@ -11,10 +11,31 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holiday-Mickey-10001132-PLPTB2MainImageTransparent.png?v=1774883310
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/HolidayMickey_AudioClip.mp3?v=1667315882
   web: https://us.tonies.com/products/disney-holiday-mickey-tonie
   shop-id: '7801059999895'
-  track-desc: []
+  track-desc:
+  - Mickey's Welcome
+  - Santa's Invitation
+  - Delivery in Norway
+  - A Visit in Sweden
+  - Santa Lucia 🎵
+  - Farewell Sweden
+  - Christmas Traditions in Germany, Italy and Austria
+  - A Visit in France
+  - Jeanette Isabella 🎵
+  - Au Revoir France
+  - Christmas Traditions in Spain and Greece
+  - Christmas in India
+  - We Wish You a Merry Christmas 🎵
+  - The Traditions of India
+  - Christmas Traditions in China, Japan and South America
+  - A Closer Look at Mexico
+  - El Rorro 🎵
+  - The Traditions of Mexico
+  - What a Night!
+  - Back at Mickey's House
+  - From All of Us to All of You 🎵
   ids:
   - audio-id: 1651051953
     hash: a67b776753bcbe7d2ea02bdc9cee8330cbcc814b

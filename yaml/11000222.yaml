@@ -11,10 +11,29 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Kwazii-11000222-PLPTB2MainImageTransparent.png?v=1774967460
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Octonauts_Kwazii_Audio_Clip.mp3?v=1689619077
   web: https://us.tonies.com/products/octonauts-kwazii-tonie
   shop-id: '8031614369943'
-  track-desc: []
+  track-desc:
+  - Kwazii Intro
+  - Monster Map Part 1
+  - Monster Map Part 2
+  - Monster Map Part 3
+  - Interstitial
+  - Amazon Adventure Part 1
+  - Amazon Adventure Part 2
+  - Amazon Adventure Part 3
+  - Amazon Adventure Part 4
+  - Beetle Invasion Part 1
+  - Beetle Invasion Part 2
+  - Harlequin Duck Part 1
+  - Harlequin Duck Part 2
+  - Golden Mole Part 1
+  - Golden Mole Part 2
+  - Swashbuckling Swordfish Part 1
+  - Swashbuckling Swordfish Part 2
+  - Kwazii Outro
+  - Credits
   ids:
   - audio-id: 1790760869
     hash: 4aacc9f05fd2c691a713e3775cca2c27b27e3a5a

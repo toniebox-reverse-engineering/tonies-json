@@ -11,10 +11,24 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The-Secret-Garden-11000619-PLPTB2MainImageTransparent.png?v=1774883336
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/The_Secret_Garden_Sample_1.mp3?v=1767895587
   web: https://us.tonies.com/products/secret-garden-tonie
   shop-id: '9409150124183'
-  track-desc: []
+  track-desc:
+  - Prologue
+  - The Journey
+  - Arriving at Misselthwaite Manor
+  - The Hidden Door
+  - A New Friend
+  - Meeting Colin and Mr. Craven
+  - Finding the Garden
+  - Bringing Colin to the Garden
+  - Growing Strong
+  - Suspicions
+  - The Forgotten Room of Mrs. Craven
+  - The Grandest Dance of All
+  - Happily Ever After
+  - Epilogue
   ids:
   - audio-id: 1768986281
     hash: 284a3992e13d57146fdef86da8bee84f2f55e2b6

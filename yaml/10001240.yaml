@@ -11,10 +11,19 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Karma_s-World-10001240-PLPTB2MainImageTransparent.png?v=1774883275
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Karma_s_World_Audio_Clip.mp3?v=1667858834
   web: https://us.tonies.com/products/karmas-world-tonie
   shop-id: '7723138416791'
-  track-desc: []
+  track-desc:
+  - Intro
+  - Welcome to Karma’s World 🎵
+  - Proud of My Hair 🎵
+  - Freestyle Knockout
+  - Dance Full Out 🎵
+  - Legend of the Lost Lyrics Part 1
+  - Legend of the Lost Lyrics Part 2
+  - Everyday 🎵
+  - The Final Showdown
   ids:
   - audio-id: 1668503649
     hash: 6b765de6d020947cd92a617014df7f3a481ca4db

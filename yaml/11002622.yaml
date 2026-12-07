@@ -11,14 +11,14 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Amelia-Bedelia-11002622-PLPTB2MainImageTransparent.png?v=1775052475
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Audiobooks_Amelia_Bedelia_sample1.wav?v=1756922856
   web: https://us.tonies.com/products/audiobook-tonies-amelia-bedelia
   shop-id: '9166229176471'
   track-desc:
-  - Beat the Clock
-  - The Cat's Meow
-  - Arise and Shine
-  - Paint the Town
+  - Amelia Bedelia & Friends Beat the Clock
+  - Amelia Bedelia & Friends The Cat's Meow
+  - Amelia Bedelia & Friends Arise and Shine
+  - Amelia Bedelia & Friends Paint the Town
   ids:
   - audio-id: 1758737851
     hash: 947564736bce9e406e9f0e307d4b37dafaf5a3e3

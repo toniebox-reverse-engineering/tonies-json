@@ -11,10 +11,19 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/SpongeBob-SquarePants-10000654-PLPTB2MainImageTransparent.png?v=1774883295
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/SpongeBob_Audio_Sample.mp3?v=1716923548
   web: https://us.tonies.com/products/spongebob-squarepants-tonie
   shop-id: '8260101734551'
-  track-desc: []
+  track-desc:
+  - SpongeBob SquarePants Theme Song 🎵
+  - Patchy Welcome
+  - Band Geeks
+  - Sweet Victory Song 🎵
+  - Pizza Delivery (with Krusty Krab Pizza Song 🎵)
+  - Ripped Pants
+  - Ripped Pants Song 🎵
+  - Chocolate with Nuts
+  - Patchy Goodbye
   ids:
   - audio-id: 1718739326
     hash: 99329a7399804d6c27111ba157326fdfcf0d6c4e

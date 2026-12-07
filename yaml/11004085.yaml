@@ -11,8 +11,27 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ally--the-Alebrije-11004085-PLPTB2MainImageTransparent.png?v=1790118013
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Alebrije_Audio_Sample.mp3?v=1790255390
   web: https://us.tonies.com/products/ally-and-the-alebrije-tonie
   shop-id: '9685641035927'
-  track-desc: []
+  track-desc:
+  - Ally’s Most Important Day! Intro
+  - The Most Important Day! (song)
+  - The Council
+  - Finding El Alebrije
+  - The Mystical Forest
+  - Finding El Alebrije-je-je! (song)
+  - Ally and El Alebrije Meet
+  - Guided by Me! (song)
+  - The Test of Calma
+  - The Test of Creatividad
+  - The Mountaintop
+  - The Test of Valentía
+  - Each Step I Take (song)
+  - A Helping Hand
+  - When You’re Courageous (song)
+  - Valley of Jaguars
+  - The Most Special Day
+  - The Most Special Day (song)
+  - Outro
   ids: []

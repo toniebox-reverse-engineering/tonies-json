@@ -11,10 +11,17 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Astronaut-10000795-PLPTB2MainImageTransparent.png?v=1774967461
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Astronaut_Sample.mp3?v=1637354669
   web: https://us.tonies.com/products/national-geographic-kids-astronaut-tonie
   shop-id: '7227426209943'
-  track-desc: []
+  track-desc:
+  - Our Solar System
+  - Galaxies, Stars, and Black Holes
+  - Humans in Space
+  - Aliens?
+  - Blast Off
+  - Space Mysteries
+  - Exploring the Night Sky
   ids:
   - audio-id: 1634821743
     hash: 205fd87ecab2003fc6dbadbd766c2d6a1cedb422

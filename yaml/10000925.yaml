@@ -11,10 +11,22 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/LMNO-Peas-10000925-PLPTB2MainImageTransparent.png?v=1774883336
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/LMNO_Peas_Audio_Clip.mp3?v=1659988099
   web: https://us.tonies.com/products/lmno-peas-tonie
   shop-id: '7727258665111'
-  track-desc: []
+  track-desc:
+  - LMNO Peas
+  - LMNO Peas 🎵
+  - 1-2-3 Peas
+  - Counting Peas 🎵
+  - Little Green Peas
+  - Little Green Peas 🎵
+  - Hap-Pea All Year
+  - Hap-pea All Year 🎵
+  - No Two Alike
+  - Almost But Not Quite 🎵
+  - My Octopus Arms
+  - Otto the Octopus 🎵
   ids:
   - audio-id: 1731453839
     hash: a9d1c25c6fc63fca55aa990e15a5c8e6070c176d

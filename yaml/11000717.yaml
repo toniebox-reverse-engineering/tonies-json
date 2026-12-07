@@ -11,10 +11,14 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wondery-Kids-11000717-PLPTB2MainImageTransparent.png?v=1775052472
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Wondery_Kids_Clever_Tonies_Set_Audio_Sample.mp3?v=1712164587
   web: https://us.tonies.com/products/clever-tonies-set-wondery-kids
   shop-id: '8260118282391'
-  track-desc: []
+  track-desc:
+  - 'Wow in the World: Octopus Punch'
+  - 'Who When Wow: Loch Ness Monster'
+  - 'Whose Amazing Life: The Protector'
+  - 'Little Stories Everywhere: Wish Upon a Starfish'
   ids:
   - audio-id: 1739267550
     hash: f611c7483ad3f3fd071dcde641c369d5d97b0891

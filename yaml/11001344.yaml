@@ -11,8 +11,32 @@ data:
   age: 1
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ms.-Rachel-11001344-PLPTB2MainImageTransparent.png?v=1774883317
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Ms_Rachel_SAMPLE.mp3?v=1748887178
   web: https://us.tonies.com/products/ms-rachel-tonie
   shop-id: '8988405661847'
-  track-desc: []
+  track-desc:
+  - Welcome!
+  - I’m So Happy 🎵
+  - 'Episode 1: Field Trip to the Farm'
+  - Old MacDonald Had A Farm 🎵
+  - BINGO 🎵
+  - Itsy Bitsy Spider 🎵
+  - I Love a Rainbow 🎵
+  - Hop Little Bunnies 🎵
+  - Three Hungry Ants 🎵
+  - 'Episode 2: Field Trip to School'
+  - Wheels on the Bus 🎵
+  - Counting to 20🎵
+  - I Could Be Your Friend 🎵
+  - ABCs 🎵
+  - Phonics 🎵
+  - 'Episode 3: Field Trip to the Big City'
+  - Take the Elevator Up 🎵
+  - Big Feelings 🎵
+  - Row, Row, Row Your Boat 🎵
+  - Bubble Bubble Pop 🎵
+  - Walkin’ at the Zoo 🎵
+  - Lazy Lion 🎵
+  - If You Should Meet An Elephant 🎵
+  - Bye Bye Friends 🎵
   ids: []

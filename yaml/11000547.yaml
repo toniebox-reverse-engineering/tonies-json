@@ -11,10 +11,14 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Piglet-11000547-PLPTB2MainImageTransparent.png?v=1776273036
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/0be24529cc63eaea11305be712f0879775cf80f3660a237ff7e4504d/disney_piglet_sample.mp3
   web: https://us.tonies.com/products/disney-piglet-tonie
   shop-id: '9409150058647'
-  track-desc: []
+  track-desc:
+  - 'Winnie the Pooh: Piglet Story'
+  - If I Wasn’t So Small (The Piglet Song) 🎵
+  - Sing Ho for the Life of a Bear (Expotition March) 🎵
+  - With a Few Good Friends 🎵
   ids:
   - audio-id: 1763749699
     hash: 60bcb7b4c8289a7bf9ab2356fbab0c514ed877cf

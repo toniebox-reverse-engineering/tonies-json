@@ -11,10 +11,15 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Frozen-en-Espanol-11001864-PLPTB2MainImageTransparent.png?v=1774883291
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Disney_Frozen_Una_Aventura_Congelada_Audio_Sample.mp3?v=1727717667
   web: https://us.tonies.com/products/disney-frozen-espanol
   shop-id: '8565948055703'
-  track-desc: []
+  track-desc:
+  - Libre Soy 🎵
+  - ¿Y Si Hacemos Un Muñeco? 🎵
+  - Finalmente y Como Nunca  🎵
+  - La Puerta Es el Amor🎵
+  - 'Frozen: Una Aventura Congelada'
   ids:
   - audio-id: 1729198536
     hash: 9d2476a3df8474acbedb9360b05abef01b3599d8

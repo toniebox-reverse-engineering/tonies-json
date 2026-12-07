@@ -11,10 +11,11 @@ data:
   age: 6
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Shrek-10000575-PLPTB2MainImageTransparent.png?v=1774883277
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Shrek_sample.mp3?v=1632260218
   web: https://us.tonies.com/products/shrek-tonie
   shop-id: '7173724930199'
-  track-desc: []
+  track-desc:
+  - Shrek
   ids:
   - audio-id: 1731017732
     hash: 7ef9a177a360832f2ac42ac886a1c896ce802663

@@ -11,10 +11,16 @@ data:
   age: 5
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Brave-10001073-PLPTB2MainImageTransparent.png?v=1774883293
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Brave_sample.mp3?v=1666372418
   web: https://us.tonies.com/products/disney-pixar-brave-tonie
   shop-id: '7806523342999'
-  track-desc: []
+  track-desc:
+  - Touch the Sky 🎵
+  - Into the Open Air 🎵
+  - My Spirit Flies 🎵
+  - Like I'm Alive 🎵
+  - Song of Mor'du 🎵
+  - Brave
   ids:
   - audio-id: 1666942056
     hash: ee6ef663029f820a9f9ca2b186775adfa017c2fa

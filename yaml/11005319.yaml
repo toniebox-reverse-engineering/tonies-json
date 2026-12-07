@@ -11,10 +11,36 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holly_s-Christmas-Adventure-11005319-PLPTB2MainImageTransparent.png?v=1785168833
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Holly_s_Christmas_Adventure_Sample.mp3?v=1787072945
   web: https://us.tonies.com/products/advent-calendar-tonie-hollys-christmas-adventure
   shop-id: '9682017288343'
-  track-desc: []
+  track-desc:
+  - Welcome to your Advent Calendar Tonie
+  - Meet Holly!
+  - 'December 1st: Holly’s Big Dream'
+  - 'December 2nd: Gladys Knows What to Do'
+  - 'December 3rd: Grandma Mimi Knows Something Special'
+  - 'December 4th: The Real Story of the Night of Stardust'
+  - 'December 5th: Noel Doesn’t Give Up'
+  - 'December 6th: Gladys Says No'
+  - 'December 7th: A Journey With the Wind'
+  - 'December 8th: The Gate to Christmas Corner'
+  - 'December 9th: Glissa the Sugar Plum Fairy'
+  - 'December 10th: Glissa Told a Fib'
+  - 'December 11th: A Visit to the Christmas Elves'
+  - 'December 12th: A Problem Too Big for Tiny Paws'
+  - 'December 13th: Goodbye Homesickness'
+  - 'December 14th: A Secret, Magical Ingredient'
+  - 'December 15th: A Hat, A Shimmer, and a False Step'
+  - 'December 16th: A Difficult Rescue'
+  - 'December 17th: A Dash of Sugar Plum Power'
+  - 'December 18th: A Dream Takes Wing'
+  - 'December 19th: A Tiny Tear With a Touch of Magic'
+  - 'December 20th: Glissa in Danger'
+  - 'December 21st: Holly Takes Flight!'
+  - 'December 22nd: The Great Fox Guard Fight'
+  - 'December 23rd: Ho Ho Ho, Here Comes Santa Claus'
+  - 'December 24th: The Christmas Journey'
   ids:
   - audio-id: 1787323635
     hash: 5f5451c2f433ae1ac9bfbc7109b81a71859d17ec

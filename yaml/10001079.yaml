@@ -11,10 +11,15 @@ data:
   age: 4
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Let_s-Go-Luna-10001079-PLPTB2MainImageTransparent.png?v=1774883325
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lets_Go_Luna_Audio_Clip.mp3?v=1663611933
   web: https://us.tonies.com/products/lets-go-luna-tonie
   shop-id: '7774607343767'
-  track-desc: []
+  track-desc:
+  - San Francisco
+  - Mexico City
+  - Paris
+  - Beijing
+  - Nairobi
   ids:
   - audio-id: 1731462022
     hash: 83b067e7408618583adbaf144a7598d26c6799a7

@@ -11,10 +11,37 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Leo_s-Day-10002140-PLPTB2MainImageTransparent.png?v=1774883267
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Leo_s_Day_Routines_sample.mp3?v=1687289804
   web: https://us.tonies.com/products/leos-day-routines-tonie
   shop-id: '8020002308247'
-  track-desc: []
+  track-desc:
+  - Leo's Routines
+  - Brand New Day 🎵
+  - Waking Up
+  - Use The Potty 🎵
+  - Stay Healthy with Clean Hands
+  - Wash Your Hands 🎵
+  - Morning Stretches with Leo
+  - Brush Your Teeth 🎵
+  - Getting Ready for the Day
+  - Get Dressed 🎵
+  - Food Gives Us Energy
+  - Breakfast 🎵
+  - Leo's Pets
+  - Taking Care Of My Pets 🎵
+  - Leo Goes To School
+  - School Is Where I Want To Be 🎵
+  - After School Rest
+  - Take A Break 🎵
+  - Family Dinners
+  - Dinner Time 🎵
+  - Baths Are Fun
+  - Taking A Bath 🎵
+  - Shiny & Bright Teeth
+  - Brush Your Teeth Reprise 🎵
+  - Nighttime Stretches with Leo
+  - Goodnight 🎵
+  - Leo's Day
   ids:
   - audio-id: 1760039661
     hash: 06d2baa137b5bf30426bcaa2a6702c583cb8d664

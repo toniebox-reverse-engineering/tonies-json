@@ -11,10 +11,31 @@ data:
   age: 3
   origin: stock
   image: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lucky-Diaz-11001085-PLPTB2MainImageTransparent.png?v=1774883334
-  sample: null
+  sample: https://cdn.shopify.com/s/files/1/0403/5431/6439/files/Lucky_Diaz_Sample_mixdown.mp3?v=1764006276
   web: https://us.tonies.com/products/lucky-diaz-tonie
   shop-id: '9179492253847'
-  track-desc: []
+  track-desc:
+  - Say what?  🎵
+  - Mix It Up 🎵
+  - Dinomite 🎵
+  - Casa Alegria 🎵
+  - Thingamajig 🎵
+  - Vámonos 🎵
+  - Sábado 🎵
+  - Elevator 🎵
+  - Taco Tuesday 🎵
+  - Fix-it Familia 🎵
+  - Ridiculous 🎵
+  - Oso Azul 🎵
+  - Brillo, Brillo 🎵
+  - Dame Cinco 🎵
+  - Elephant 🎵
+  - Pato Loco 🎵
+  - Goodnight My Love 🎵
+  - Paseo Lunar 🎵
+  - Seguimos 🎵
+  - Qué emoción 🎵
+  - ¿Cómo Se Dice? 🎵
   ids:
   - audio-id: 1757420507
     hash: 899a5b2ef502a89255cc1aebd6492af23377ef3a
