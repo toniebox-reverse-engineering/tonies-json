@@ -8,11 +8,11 @@ data:
   language: ''
   category: ''
   runtime: ''
-  age: tonies-us-en-us,
+  age: ''
   origin: ''
   image: ''
-  sample: ''
+  sample: tonies-us-en-us,
   web: ''
   shop-id: ''
-  track-desc: ''
+  track-desc: tonies-us-en-us,
   ids: []

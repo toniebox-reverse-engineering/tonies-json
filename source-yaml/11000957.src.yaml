@@ -2,15 +2,15 @@ article: '11000957'
 lock-data: false
 data:
 - series: ''
-  series-id: ''
+  series-id: tonies-json-en-gb,
   episode: ''
-  release: ''
+  release: tonies-json-en-gb,
   language: ''
   category: ''
   runtime: ''
   age: ''
   origin: ''
-  image: tonies-shopapi-en-gb-image,
+  image: ''
   sample: ''
   web: ''
   shop-id: ''

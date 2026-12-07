@@ -10,9 +10,9 @@ data:
   runtime: ''
   age: ''
   origin: ''
-  image: tonies-us-en-us,
-  sample: ''
+  image: ''
+  sample: tonies-us-en-us,
   web: ''
   shop-id: ''
-  track-desc: ''
+  track-desc: tonies-us-en-us,
   ids: []

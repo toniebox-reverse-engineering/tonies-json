@@ -6,13 +6,13 @@ data:
   episode: ''
   release: ''
   language: ''
-  category: tonies-us-en-us,
+  category: ''
   runtime: ''
   age: ''
   origin: ''
   image: ''
-  sample: ''
+  sample: tonies-us-en-us,
   web: ''
   shop-id: ''
-  track-desc: ''
+  track-desc: tonies-us-en-us,
   ids: []

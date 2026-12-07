@@ -4,15 +4,15 @@ data:
 - series: ''
   series-id: ''
   episode: ''
-  release: tonies-us-en-us,
+  release: ''
   language: ''
   category: ''
   runtime: ''
   age: ''
   origin: ''
   image: ''
-  sample: ''
+  sample: tonies-us-en-us,
   web: ''
   shop-id: ''
-  track-desc: ''
+  track-desc: tonies-us-en-us,
   ids: []
