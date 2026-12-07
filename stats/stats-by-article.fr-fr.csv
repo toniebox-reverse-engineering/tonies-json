@@ -2,9 +2,9 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 10000853,Mes Comptines Préférées,lieblings-kinderlieder,De Noël,fr-fr,music,stock,ae04bc05-87f3-4212-88ac-5a66ace6138f,https://tonies.com/fr-fr/tonies/mes-comptines-preferees/de-noel/,1,1,1,0
 10000854,Mes Comptines Préférées,lieblings-kinderlieder,Pour S'Endormir,fr-fr,music,stock,9bf6ee1e-0274-4281-9430-6c6f46d75e59,https://tonies.com/fr-fr/tonies/mes-comptines-preferees/pour-sendormir/,1,1,1,0
 10000855,Mes Comptines Préférées,lieblings-kinderlieder,De La Maternelle,fr-fr,music,stock,ad3cbc3c-e047-49ac-a45a-20dbf09fa373,https://tonies.com/fr-fr/tonies/mes-comptines-preferees/de-la-maternelle/,1,2,2,0
-10000858,La Reine Des Neiges,disney-frozen,La Reine Des Neiges,fr-fr,audio-play-songs,stock,8fcd15ed-3848-41e0-bc08-e6ed53290266,https://tonies.com/fr-fr/tonies/disney-la-reine-des-neiges/la-reine-des-neiges/,1,0,0,0
+10000858,La Reine Des Neiges,disney-frozen,La Reine Des Neiges,fr-fr,audio-play-songs,stock,8fcd15ed-3848-41e0-bc08-e6ed53290266,https://tonies.com/fr-fr/tonies/disney-la-reine-des-neiges/la-reine-des-neiges/,1,1,0,0
 10000859,Elmer,elmer,Elmer Et Ses Amis,fr-fr,audio-play,stock,258309b8-9662-4b9f-a7ff-e22849c6af73,https://tonies.com/fr-fr/tonies/elmer/elmer-et-ses-amis/,1,1,1,0
-10000860,Le Monde De Nemo,disney-finding-nemo,Le Monde de Nemo,fr-fr,audio-play,stock,393898d2-0aad-4838-b188-c1f180748fe7,https://tonies.com/fr-fr/tonies/disney-le-monde-de-nemo/le-monde-de-nemo/,1,0,0,0
+10000860,Le Monde De Nemo,disney-finding-nemo,Le Monde de Nemo,fr-fr,audio-play,stock,393898d2-0aad-4838-b188-c1f180748fe7,https://tonies.com/fr-fr/tonies/disney-le-monde-de-nemo/le-monde-de-nemo/,1,1,0,0
 10000862,Cars,disney-cars,Cars,fr-fr,audio-play,stock,51f37e39-b99e-49f8-b5e9-c6b8d56f27e9,https://tonies.com/fr-fr/tonies/disney-cars/cars/,1,1,0,0
 10000864,La Petite Sirène,disney-the-little-mermaid,"Ariel, La Petite Sirène",fr-fr,audio-play-songs,stock,95249de2-f2fd-4c69-a805-339b569860ad,https://tonies.com/fr-fr/tonies/disney-la-petite-sirene/ariel-la-petite-sirene/,1,1,1,0
 10000865,Le Livre De La Jungle,disney-the-jungle-book,Le Livre De La Jungle,fr-fr,audio-play-songs,stock,5f3b8601-90e7-4724-afef-3994c1db4665,https://tonies.com/fr-fr/tonies/disney-le-livre-de-la-jungle/le-livre-de-la-jungle/,1,1,1,0
@@ -32,7 +32,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 10001041,Maya L'Abeille,maya-l-abeille,Maya L'Abeille,fr-fr,audio-play-songs,stock,bb7a2283-5b34-45fb-a7dd-fe31f9e6bb38,https://tonies.com/fr-fr/tonies/maya-l-abeille/maya-l-abeille/,1,1,1,0
 10001043,Heidi,heidi,Heidi,fr-fr,audio-play-songs,stock,a2fbe823-ac77-40a5-8d08-3242793c7ae9,https://tonies.com/fr-fr/tonies/heidi/heidi/,1,1,1,0
 10001101,Sam Le Pompier,feuerwehrmann-sam,Sam Le Pompier,fr-fr,audio-play,stock,89f24260-e629-4b19-a78d-a896d9bc101c,https://tonies.com/fr-fr/tonies/sam-le-pompier/sam-le-pompier/,1,0,0,0
-10001104,Cendrillon,disney-cinderella,Cendrillon,fr-fr,audio-play-songs,stock,843fc10b-e16e-4ee2-a8e1-1a187a2dd895,https://tonies.com/fr-fr/tonies/disney-cendrillon/cendrillon/,1,0,0,0
+10001104,Cendrillon,disney-cinderella,Cendrillon,fr-fr,audio-play-songs,stock,843fc10b-e16e-4ee2-a8e1-1a187a2dd895,https://tonies.com/fr-fr/tonies/disney-cendrillon/cendrillon/,1,1,0,0
 10001217,Mes Comptines Préférées,lieblings-kinderlieder,En Anglais,fr-fr,music,stock,4a869e3c-3a17-430a-ae11-d73eef261823,https://tonies.com/fr-fr/tonies/mes-comptines-preferees/en-anglais/,1,1,1,0
 10001220,Les 101 Dalmatiens,disney-101-dalmatians,Les 101 Dalmatiens,fr-fr,audio-play-songs,stock,bb3d5f35-347f-4e04-8478-44ac94e99926,https://tonies.com/fr-fr/tonies/disney-les-101-dalmatiens/les-101-dalmatiens/,1,1,0,0
 10001229,Miraculous,miraculous,Ladybug,fr-fr,audio-play,stock,b7641cf4-d3e4-4910-8018-5839b0208d78,https://tonies.com/fr-fr/tonies/miraculous/ladybug/,1,1,1,0
@@ -42,7 +42,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 10001261,C'Est Toujours Pas Sorcier,c-est-toujours-pas-sorcier,Plongée Dans Les Océans,fr-fr,audio-play-educational,stock,eec0c5c9-e292-4d0a-b48a-eec64d447cc8,https://tonies.com/fr-fr/tonies/c-est-toujours-pas-sorcier/plongee-dans-les-oceans/,1,0,0,0
 10001262,C'Est Toujours Pas Sorcier,c-est-toujours-pas-sorcier,Les Secrets De L'Espace,fr-fr,audio-play-educational,stock,f0f0f01e-7fe2-4b10-beab-f6fd0f645a29,https://tonies.com/fr-fr/tonies/c-est-toujours-pas-sorcier/les-secrets-de-l-espace/,1,1,0,0
 10001263,La Belle Et La Bête,disney-beauty-and-the-beast,La Belle Et La Bête,fr-fr,audio-play-songs,stock,086010d5-5f16-446f-b40b-11f180287aaa,https://tonies.com/fr-fr/tonies/disney-la-belle-et-la-bete/la-belle-et-la-bete/,1,1,1,0
-10001266,La Pat' Patrouille,paw-patrol,Stella,fr-fr,audio-play,stock,464a08bb-7421-4ae0-a113-42f57c19142d,https://tonies.com/fr-fr/tonies/la-pat-patrouille/stella/,1,0,0,0
+10001266,La Pat' Patrouille,paw-patrol,Stella,fr-fr,audio-play,stock,464a08bb-7421-4ae0-a113-42f57c19142d,https://tonies.com/fr-fr/tonies/la-pat-patrouille/stella/,1,1,0,0
 10001267,Mes Classiques Préférés,mes-classiques-preferes,Les Fables De La Fontaine,fr-fr,audio-play,stock,354fbf7a-9b7d-43e3-b4ce-486b311fd704,https://tonies.com/fr-fr/tonies/mes-classiques-preferes/les-fables-de-la-fontaine/,1,1,1,0
 10001268,Peppa Pig,peppa-pig-2,George,fr-fr,audio-play,stock,c635652d-7763-4d14-a3fc-737c6f73e066,https://tonies.com/fr-fr/tonies/peppa-pig/george/,1,0,0,0
 10001269,Mes Comptines Préférées,lieblings-kinderlieder,Pour Voyager,fr-fr,music,stock,8965d694-8ef4-4720-8996-ab2e3079f095,https://tonies.com/fr-fr/tonies/mes-comptines-preferees/pour-voyager/,1,1,1,0
@@ -54,7 +54,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 10001281,Petit Ours Brun,petit-ours-brun-2,Petit Ours Brun (Vol. 1),fr-fr,audio-book,stock,904745eb-ce4f-4682-a39a-f2c3588fb2b4,https://tonies.com/fr-fr/tonies/petit-ours-brun/petit-ours-brun/,1,1,1,0
 10001282,La Reine Des Neiges II,disney-frozen-2,La Reine Des Neiges 2,fr-fr,audio-play-songs,stock,aaa5a870-ab5e-4390-bc87-2406c3513c29,https://tonies.com/fr-fr/tonies/disney-la-reine-des-neiges-ii/la-reine-des-neiges-2/,1,1,1,0
 10001283,Molang,molang,Molang,fr-fr,audio-play,stock,3a221db1-2e9d-47aa-b27d-3dfc5d974ba9,https://tonies.com/fr-fr/tonies/molang/molang/,1,0,0,0
-10001287,Joyeuses Fêtes Avec Olaf,disney-olafs-frozen-adventure,Joyeuses Fêtes Avec Olaf,fr-fr,audio-play-songs,stock,73ede02d-f524-412d-b675-0d5091abd561,https://tonies.com/fr-fr/tonies/disney-la-reine-des-neiges-joyeuses-fetes-avec-olaf/joyeuses-fetes-avec-olaf/,1,0,0,0
+10001287,Joyeuses Fêtes Avec Olaf,disney-olafs-frozen-adventure,Joyeuses Fêtes Avec Olaf,fr-fr,audio-play-songs,stock,73ede02d-f524-412d-b675-0d5091abd561,https://tonies.com/fr-fr/tonies/disney-la-reine-des-neiges-joyeuses-fetes-avec-olaf/joyeuses-fetes-avec-olaf/,1,1,0,0
 10001288,Didou,didou,Didou,fr-fr,audio-play,stock,38c5638a-f03f-4576-b154-c0c2a5833f24,https://tonies.com/fr-fr/tonies/didou/didou/,1,1,1,0
 10001289,L'École Des Loisirs,lecole-des-loisirs,Florilège D'Émotions,fr-fr,audio-book,stock,0786119f-2dae-48b5-b2f7-6fb1ab10e6ea,https://tonies.com/fr-fr/tonies/l-ecole-des-loisirs/florilege-d-emotions/,1,1,1,0
 10001290,Marlène Jobert Raconte,marlene-jobert-raconte,Les Sorcières De La Rue Des Tempêtes Et 2 Autres Contes,fr-fr,audio-book,stock,aec6c858-d340-437a-be50-e29f935d5630,https://tonies.com/fr-fr/tonies/marlene-jobert-raconte/les-sorcieres-de-la-rue-des-tempetes-et-2-autres-contes/,1,1,1,0
@@ -123,7 +123,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11000301,Tara Duncan,tara-duncan,Que Ta Magie Illumine !,fr-fr,audio-play,stock,ee1e39e5-21ad-439a-81fa-fa47bb7dad4d,https://tonies.com/fr-fr/tonies/tara-duncan/que-ta-magie-illumine/,1,0,0,0
 11000303,Alix Pix,alix-pix-1,Du Rififi Au Royaume Des Contes,fr-fr,audio-play,stock,06c4f1e7-205a-48d9-92e6-8f5809842c7e,https://tonies.com/fr-fr/tonies/alix-pix-1/du-rififi-au-royaume-des-contes/,1,1,1,0
 11000304,Le Journal De Gurty,le-journal-de-gurty,Vacances En Provence,fr-fr,audio-book,stock,47739710-4cb9-438b-82fb-2785da31123e,https://tonies.com/fr-fr/tonies/le-journal-de-gurty/vacances-en-provence/,1,0,0,0
-11000307,Les As De La Jungle,les-as-de-la-jungle-2,Miguel,fr-fr,audio-play,stock,25fe1c6c-657f-4573-9621-e9f3a1fbbb3a,https://tonies.com/fr-fr/tonies/les-as-de-la-jungle/miguel/,1,0,0,0
+11000307,Les As De La Jungle,les-as-de-la-jungle-2,Miguel,fr-fr,audio-play,stock,25fe1c6c-657f-4573-9621-e9f3a1fbbb3a,https://tonies.com/fr-fr/tonies/les-as-de-la-jungle/miguel/,1,1,0,0
 11000309,Contes Des 7 Secrets,tales-secrets-2,Contes Des 7 Secrets,fr-fr,audio-book,stock,df3019b5-074e-439d-9510-92b937dcd225,https://tonies.com/fr-fr/tonies/tales-secrets-2/contes-des-7-secrets/,1,0,0,0
 11000310,Milo,milo-2,À La Découverte Des Métiers,fr-fr,audio-play,stock,7df5f16e-f018-4872-96ed-bd713ee25fe7,https://tonies.com/fr-fr/tonies/milo-2/a-la-decouverte-des-metiers/,1,0,0,0
 11000312,Ernest & Célestine,ernest-celestine-2,Mon Ami Ernest,fr-fr,audio-play,stock,c609908f-1e60-499f-ae3d-370ff6b508a4,https://tonies.com/fr-fr/tonies/ernest-celestine/mon-ami-ernest/,1,1,1,0
@@ -135,7 +135,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11000322,Séléna Sans Chichis Ni Tralala,selena-sans-chichis-ni-tralala-2,Le Tour Du Monde En 80 Jours (Ou Presque),fr-fr,audio-play-songs,stock,c9a979cf-40a7-4d8e-9c39-cdd8f58ca91f,https://tonies.com/fr-fr/tonies/selena-sans-chichis-ni-tralala/le-tour-du-monde-en-80-jours-ou-presque/,1,1,1,0
 11000325,À L'Écoute Des Animaux,a-lecoute-des-animaux,De La Ferme,fr-fr,audio-play-songs,stock,25db37df-51a4-48cb-abe4-c600f1035b68,https://tonies.com/fr-fr/tonies/a-lecoute-des-animaux/de-la-ferme/,1,0,0,0
 11000329,Secrets D'Aventure,secrets-daventure,Sherlock Holmes,fr-fr,audio-play,stock,ace92292-9598-4dab-a391-2b77e64b691a,https://tonies.com/fr-fr/tonies/secrets-daventure/sherlock-holmes/,1,0,0,0
-11000333,Les As De La Jungle,les-as-de-la-jungle,Maurice,fr-fr,audio-play,stock,fa395856-b929-4dd0-9ebf-61cddff2c262,https://tonies.com/fr-fr/tonies/les-as-de-la-jungle/maurice/,1,0,0,0
+11000333,Les As De La Jungle,les-as-de-la-jungle,Maurice,fr-fr,audio-play,stock,fa395856-b929-4dd0-9ebf-61cddff2c262,https://tonies.com/fr-fr/tonies/les-as-de-la-jungle/maurice/,1,1,0,0
 11000338,Le Journal De Gurty,le-journal-de-gurty,Parée Pour L'Hiver,fr-fr,audio-book,stock,39da76ad-63d0-4d70-af6a-70578a2055a5,https://tonies.com/fr-fr/tonies/le-journal-de-gurty/paree-pour-l-hiver/,1,0,0,0
 11000339,Mumfie,mumfie-2,Histoires Douces Pour Rêver,fr-fr,audio-play,stock,81bb996d-d247-4af6-88e3-df90204f628b,https://tonies.com/fr-fr/tonies/mumfie/histoires-douces-pour-rever/,1,2,2,0
 11000342,La Pat' Patrouille,la-pat-patrouille,Rocky,fr-fr,audio-play,stock,3371cd5e-4b84-4a37-a9b9-f84a1871091a,https://tonies.com/fr-fr/tonies/la-pat-patrouille/rocky/,1,0,0,0
@@ -149,23 +149,23 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11000361,Gigantosaurus,gigantosaurus-2,Mazu,fr-fr,audio-play,stock,fcf2688b-0b26-43ee-9bae-99dcc89e9d87,https://tonies.com/fr-fr/tonies/gigantosaurus/mazu/,1,0,0,0
 11000362,Gigantosaurus,gigantosaurus-2,Bill,fr-fr,audio-play,stock,3a9f307b-ba51-4379-a628-9f41d19a4d9f,https://tonies.com/fr-fr/tonies/gigantosaurus/bill/,1,1,1,0
 11000363,Totally Spies,totally-spies,Sam,fr-fr,audio-play,stock,43d52cc1-ebf8-48f7-940c-5ca4663b61c9,https://tonies.com/fr-fr/tonies/totally-spies/sam/,1,0,0,0
-11000503,La Pat' Patrouille,la-pat-patrouille,Liberty,fr-fr,audio-play,stock,0041af69-1f3a-4432-91ce-f31baec80fdf,https://tonies.com/fr-fr/tonies/la-pat-patrouille/liberty/,1,0,0,0
-11000509,C'Est Toujours Pas Sorcier,was-ist-was,Nos Amis Les Animaux,fr-fr,audio-play-educational,stock,bb7c7283-d4d7-4ff9-94ab-9ff803d826b1,https://tonies.com/fr-fr/tonies/c-est-toujours-pas-sorcier/nos-amis-les-animaux/,1,0,0,0
+11000503,La Pat' Patrouille,la-pat-patrouille,Liberty,fr-fr,audio-play,stock,0041af69-1f3a-4432-91ce-f31baec80fdf,https://tonies.com/fr-fr/tonies/la-pat-patrouille/liberty/,1,1,0,0
+11000509,C'Est Toujours Pas Sorcier,was-ist-was,Nos Amis Les Animaux,fr-fr,audio-play-educational,stock,bb7c7283-d4d7-4ff9-94ab-9ff803d826b1,https://tonies.com/fr-fr/tonies/c-est-toujours-pas-sorcier/nos-amis-les-animaux/,1,1,0,0
 11000512,Foot 2 Rue,foot-2-rue,Petit Dragon,fr-fr,audio-play,stock,47d446af-df19-4209-852c-37205075ffc2,https://tonies.com/fr-fr/tonies/foot-2-rue/petit-dragon/,1,0,0,0
 11000513,Sacha Danse Le Chachacha,sacha-dans-le-chachacha,Sacha,fr-fr,audio-play,stock,1f01dc51-c39e-48f0-8664-5d29b98e46bb,https://tonies.com/fr-fr/tonies/sacha-dans-le-chachacha/sacha/,1,0,0,0
 11000514,Timoté,timote,Je Grandis Avec Timoté,fr-fr,audio-book,stock,98d0c3f8-fad7-4079-aa91-00dabdadf6f1,https://tonies.com/fr-fr/tonies/timote/je-grandis-avec-timote/,1,2,2,0
 11000569,Mes Comptines Préférées,lieblings-kinderlieder,Les Animaux,fr-fr,music,stock,937193cb-1373-4862-b40f-4ba2e115d24d,https://tonies.com/fr-fr/tonies/mes-comptines-preferees/les-animaux/,1,1,1,0
 11000572,Mon Petit Science & Vie,sciences-et-vie,Dans Le Labo De Nano,fr-fr,audio-play,stock,7d30af55-ce8c-45fc-8e0a-2d65d67044b8,https://tonies.com/fr-fr/tonies/sciences-et-vie/dans-le-labo-de-nano/,1,0,0,0
 11000573,Foot 2 Rue,foot-2-rue,Jérémy,fr-fr,audio-play,stock,1b0bea2a-79f2-4dd3-bc26-dd2477d481d9,https://tonies.com/fr-fr/tonies/foot-2-rue/jeremy/,1,0,0,0
-11000575,Drôles De Petites Bêtes,droles-de-petites-betes,Mireille L'Abeille,fr-fr,audio-book,stock,874ccbc7-0eac-4240-a8ea-dfa3028f4841,https://tonies.com/fr-fr/tonies/droles-de-petites-betes/mireille-l-abeille/,1,0,0,0
-11000576,Drôles De Petites Bêtes,droles-de-petites-betes,Camille La Chenille,fr-fr,audio-book,stock,1ede1777-a81d-4ba8-88d7-3831ca8972e8,https://tonies.com/fr-fr/tonies/droles-de-petites-betes/camille-la-chenille/,1,0,0,0
+11000575,Drôles De Petites Bêtes,droles-de-petites-betes,Mireille L'Abeille,fr-fr,audio-book,stock,874ccbc7-0eac-4240-a8ea-dfa3028f4841,https://tonies.com/fr-fr/tonies/droles-de-petites-betes/mireille-l-abeille/,1,1,0,0
+11000576,Drôles De Petites Bêtes,droles-de-petites-betes,Camille La Chenille,fr-fr,audio-book,stock,1ede1777-a81d-4ba8-88d7-3831ca8972e8,https://tonies.com/fr-fr/tonies/droles-de-petites-betes/camille-la-chenille/,1,1,0,0
 11000577,Mini-Loup,mini-loup,Mini-Loup À L'École,fr-fr,audio-play,stock,7179ae82-db42-4163-bfb5-76f186e58e34,https://tonies.com/fr-fr/tonies/mini-loup/mini-loup-a-l-ecole/,1,0,0,0
 11000578,Tara Duncan,tara-duncan-2,Vive La Magie !,fr-fr,audio-play,stock,d8b13c6d-2add-42af-98b9-8c22e24115c4,https://tonies.com/fr-fr/tonies/tara-duncan/vive-la-magie/,1,0,0,0
 11000579,Pokémon,bdca2572-8434-4369-8e7b-5eeabbb0bb1f,Pikachu,fr-fr,audio-play,stock,d2c94b34-8630-49b4-9d49-38bb6b7aba2a,https://tonies.com/fr-fr/tonies/pokemon/pikachu/,1,1,0,0
 11000580,Totally Spies,totally-spies,Alex,fr-fr,audio-play,stock,d322ad3d-3d19-4b5c-b3c2-f38e268bed93,https://tonies.com/fr-fr/tonies/totally-spies/alex/,1,0,0,0
 11000581,Totally Spies,totally-spies,Clover,fr-fr,audio-play,stock,25812e47-d636-41b8-811a-3d3fc6fd7396,https://tonies.com/fr-fr/tonies/totally-spies/clover/,1,0,0,0
 11000583,Alix Pix,alix-pix-1,"Mystères, Petits Pièges Et Sortilèges",fr-fr,audio-play,stock,d75a824b-f197-44c2-8c0a-b41bc691b8dc,https://tonies.com/fr-fr/tonies/alix-pix/mysteres-petits-pieges-et-sortileges/,1,0,0,0
-11000586,Batwheels - DC,dc-batwheels,Bam,fr-fr,audio-play,stock,9bae4ad5-03f6-4622-8a0d-58ccf39f1f39,https://tonies.com/fr-fr/tonies/batwheels-dc/bam/,1,0,0,0
+11000586,Batwheels - DC,dc-batwheels,Bam,fr-fr,audio-play,stock,9bae4ad5-03f6-4622-8a0d-58ccf39f1f39,https://tonies.com/fr-fr/tonies/batwheels-dc/bam/,1,1,0,0
 11000589,Kung Fu Panda,kung-fu-panda,Po,fr-fr,audio-play,stock,7c710c9e-c6df-42b2-95fd-34528ba58fca,https://tonies.com/fr-fr/tonies/kung-fu-panda/po/,1,0,0,0
 11000608,Spidey Et Ses Amis Extraordinaires,spidey-et-ses-amis-extraordinaires,Ghost-Spider,fr-fr,audio-play-songs,stock,4b745f3a-0e10-42a9-990f-6c5b1ec0c8ad,https://tonies.com/fr-fr/tonies/spidey-et-ses-amis-extraordinaires/ghost-spider/,1,0,0,0
 11000609,Spidey Et Ses Amis Extraordinaires,spidey-et-ses-amis-extraordinaires,Miles Morales,fr-fr,audio-play-songs,stock,1b73316c-a179-4b6f-9e38-a773b8c3b606,https://tonies.com/fr-fr/tonies/spidey-et-ses-amis-extraordinaires/miles-morales/,1,0,0,0
@@ -180,9 +180,9 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11000831,Lalalinos,lalalinos,Les Superstars De Bumbaloo (Akio),fr-fr,audio-play-songs,stock,5706f214-2bff-41fd-b529-110d7bff1964,https://tonies.com/fr-fr/tonies/lalalinos/les-superstars-de-bumbaloo/,1,0,0,0
 11000832,Mini-Loup,mini-loup,Mini-Loup Pirate,fr-fr,audio-play,stock,c1d29abb-9aaf-4058-9473-70ed6c1ca2b8,https://tonies.com/fr-fr/tonies/mini-loup/mini-loup-pirate/,1,0,0,0
 11000833,Mini-Loup,mini-loup,Mini-Loup Pompier,fr-fr,audio-play,stock,9e094ca3-895d-4a45-af20-02b92a09a51e,https://tonies.com/fr-fr/tonies/mini-loup/mini-loup-pompier/,1,0,0,0
-11000951,Encanto,disney-encanto,Encanto,fr-fr,audio-play-songs,stock,d0536670-b258-44fd-ad27-a6ee9a8f3172,https://tonies.com/fr-fr/tonies/disney-encanto/encanto/,1,0,0,0
+11000951,Encanto,disney-encanto,Encanto,fr-fr,audio-play-songs,stock,d0536670-b258-44fd-ad27-a6ee9a8f3172,https://tonies.com/fr-fr/tonies/disney-encanto/encanto/,1,1,0,0
 11000953,Coco,disney-coco,Coco,fr-fr,audio-play-songs,stock,434052c2-3e93-436d-a8d1-880462959d7f,https://tonies.com/fr-fr/tonies/disney-coco/coco/,1,0,0,0
-11000954,Dragons,how-to-train-your-dragon,Cavaliers De Beurk (Krokmou),fr-fr,audio-play,stock,e8fd0230-ff58-4c91-8ad2-3a6617ed713c,https://tonies.com/fr-fr/tonies/dragons/cavaliers-de-beurk/,1,0,0,0
+11000954,Dragons,how-to-train-your-dragon,Cavaliers De Beurk (Krokmou),fr-fr,audio-play,stock,e8fd0230-ff58-4c91-8ad2-3a6617ed713c,https://tonies.com/fr-fr/tonies/dragons/cavaliers-de-beurk/,1,1,0,0
 11000955,Les Copains Du Dodo,sleepy-friends,Doudou Mouton Noir,fr-fr,music,stock,3e7bfe3a-44c8-4fe1-a65f-d2554d5cbd92,https://tonies.com/fr-fr/tonies/les-copains-du-dodo/doudou-mouton-noir/,1,0,0,0
 11000956,Les Copains Du Dodo,sleepy-friends,Doudou Baleine,fr-fr,music,stock,0ecab802-0af5-4b11-b34e-d891dede7b7a,https://tonies.com/fr-fr/tonies/les-copains-du-dodo/doudou-baleine/,1,0,0,0
 11001088,Les Copains Du Dodo,sleepy-friends,Tonie-Veilleuse - Doudou Nounours,fr-fr,music,stock,70abd56e-8c47-4b1f-8388-2935f109f32b,https://tonies.com/fr-fr/tonies/les-copains-du-dodo/tonie-veilleuse-doudou-nounours/,1,0,0,0
@@ -196,7 +196,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11001179,Trolls,trolls,Les Trolls 3 - Viva,fr-fr,audio-play-songs,stock,446588eb-56bd-4f9d-a8b6-6dbab1755d1b,https://tonies.com/fr-fr/tonies/trolls/les-trolls-3-viva/,1,0,0,0
 11001184,Fabuleuses Créatures,fabuleuses-creatures,Étincelle,fr-fr,audio-play,stock,828d3557-6c10-4604-83b8-a3aaf44e8085,https://tonies.com/fr-fr/tonies/fabuleuses-creatures/etincelle/,1,0,0,0
 11001185,Simon,simon,SuperLou,fr-fr,audio-play,stock,2ca8c52d-aadd-4155-82ec-5403a5fbc1bd,https://tonies.com/fr-fr/tonies/simon/super-lou/,1,0,0,0
-11001187,Petit Ours Brun,petit-ours-brun-2,Petit Ours Brun (Vol. 3),fr-fr,audio-book,stock,00a4cf53-8ceb-47b1-b491-dde2aa41a599,https://tonies.com/fr-fr/tonies/petit-ours-brun/petit-ours-brun-vol-3/,1,0,0,0
+11001187,Petit Ours Brun,petit-ours-brun-2,Petit Ours Brun (Vol. 3),fr-fr,audio-book,stock,00a4cf53-8ceb-47b1-b491-dde2aa41a599,https://tonies.com/fr-fr/tonies/petit-ours-brun/petit-ours-brun-vol-3/,1,1,0,0
 11001188,Qui Que Quoi,qui-que-quoi,Le Corps Humain,fr-fr,audio-play-educational,stock,607ba4e1-38d2-4c8e-8e8e-082d8bb0940a,https://tonies.com/fr-fr/tonies/qui-que-quoi/le-corps-humain/,1,0,0,0
 11001189,Qui Que Quoi,qui-que-quoi,Les Châteaux Forts,fr-fr,audio-play-educational,stock,fc101ccb-d84a-48db-bb2d-cb37a633b4f5,https://tonies.com/fr-fr/tonies/qui-que-quoi/les-chateaux-forts/,1,0,0,0
 11001256,Alix Pix,alix-pix-1,Excalibur Et La Quête Des Joyaux Magiques,fr-fr,audio-play,stock,c4f77f4a-05f9-4920-a0c9-df617d3af6f7,https://tonies.com/fr-fr/tonies/alix-pix/excalibur-et-la-quete-des-joyaux-magiques/,1,0,0,0
@@ -210,7 +210,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11001521,La Maison De Gabby,gab-dollhouse-us,P'tichou,fr-fr,audio-play,stock,35757ba0-5b59-4c6d-a8ff-233e256898a6,https://tonies.com/fr-fr/tonies/la-maison-de-gabby/ptichou/,1,0,0,0
 11001522,La Maison De Gabby,gab-dollhouse-us,Fée Minette,fr-fr,audio-play,stock,3a44f6d6-7c45-42de-b166-cbff33ba10c1,https://tonies.com/fr-fr/tonies/la-maison-de-gabby/fee-minette/,1,0,0,0
 11001551,Les Copains Du Dodo,sleepy-friends,Doudou Caneton,fr-fr,music,stock,2431fc60-d22c-445f-b445-236ddfbd00e2,https://tonies.com/fr-fr/tonies/les-copains-du-dodo/doudou-caneton/,1,0,0,0
-11001565,Lilo & Stitch,disney-lilo-stitch,Lilo Et Stitch,fr-fr,audio-play,stock,ddf7b05d-0e3f-44ca-a94f-aa64e720dfd3,https://tonies.com/fr-fr/tonies/disney-lilo-stitch/lilo-et-stitch/,1,0,0,0
+11001565,Lilo & Stitch,disney-lilo-stitch,Lilo Et Stitch,fr-fr,audio-play,stock,ddf7b05d-0e3f-44ca-a94f-aa64e720dfd3,https://tonies.com/fr-fr/tonies/disney-lilo-stitch/lilo-et-stitch/,1,1,0,0
 11001764,Pocahontas,disney-pocahontas,Pocahontas,fr-fr,audio-play-songs,stock,5cff1ee1-8f87-430d-8025-a91ba22c2424,https://tonies.com/fr-fr/tonies/disney-pocahontas/pocahontas/,1,0,0,0
 11001765,Wish,disney-wish,Wish : Asha Et La Bonne Étoile,fr-fr,audio-play-songs,stock,f78f7170-706b-47c4-a504-40dec671b6ae,https://tonies.com/fr-fr/tonies/disney-wish/wish-asha-et-la-bonne-etoile/,1,0,0,0
 11001772,Les Copains Du Dodo,sleepy-friends,Tonie-Veilleuse - Doudou Lapinou,fr-fr,music,stock,02898656-f7d7-4ed1-a030-4be5dd817ccd,https://tonies.com/fr-fr/tonies/les-copains-du-dodo/tonie-veilleuse-doudou-lapinou/,1,0,0,0
@@ -221,7 +221,7 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11001975,La Journée De Léo,la-journee-de-leo,C'Est L'Heure Du Bain !,fr-fr,music,stock,9143ac09-0078-4408-883b-799306832ffa,https://tonies.com/fr-fr/tonies/la-journee-de-leo/c-est-l-heure-du-bain/,1,0,0,0
 11001976,La Pat' Patrouille,paw-patrol,Ryder,fr-fr,audio-play,stock,01559a89-d6ee-42d6-bccd-f2f4e1d1d601,https://tonies.com/fr-fr/tonies/la-pat-patrouille/ryder/,1,0,0,0
 11001980,La Pat' Patrouille,paw-patrol,Chase - Jungle Pups,fr-fr,audio-play,stock,2edf62a9-2d9d-4e1c-bd70-5edcb21aaf08,https://tonies.com/fr-fr/tonies/la-pat-patrouille/chase-jungle-pups/,1,0,0,0
-11001981,La Pat' Patrouille,paw-patrol,Marcus - Jungle Pups,fr-fr,audio-play,stock,9bf594ac-8b59-456a-afcd-0c4beee1e2c0,https://tonies.com/fr-fr/tonies/la-pat-patrouille/marcus-jungle-pups/,1,0,0,0
+11001981,La Pat' Patrouille,paw-patrol,Marcus - Jungle Pups,fr-fr,audio-play,stock,9bf594ac-8b59-456a-afcd-0c4beee1e2c0,https://tonies.com/fr-fr/tonies/la-pat-patrouille/marcus-jungle-pups/,1,1,0,0
 11001982,La Pat' Patrouille,paw-patrol,Stella - Jungle Pups,fr-fr,audio-play,stock,0b725fc7-8051-488c-adce-d19ab60a9ec9,https://tonies.com/fr-fr/tonies/la-pat-patrouille/stella-jungle-pups/,1,0,0,0
 11002020,tonies Originals,tonies-originals-2,Un Noël À Croquer,fr-fr,audio-play,stock,e6a1ba95-c7f5-4aa5-949e-e14c7129032e,https://tonies.com/fr-fr/tonies/tonies-originals/un-noel-a-croquer/,1,1,1,0
 11002028,La Journée De Léo,la-journee-de-leo,Mission : Tous Sur Le Pot !,fr-fr,audio-play-songs,stock,5af60dc6-f4c6-415a-8f03-1b765a65447d,https://tonies.com/fr-fr/tonies/la-journee-de-leo/mission-tous-sur-le-pot/,1,0,0,0
@@ -253,9 +253,9 @@ article,series,series-id,episode,language,category,origin,shop-id,web,data-sets,
 11003506,Peppa Pig,peppa-pig-2,La Nouvelle Petite Sœur,fr-fr,audio-play-songs,stock,2bb3f5fe-3d9d-471b-9c3b-3e1c63b4bb00,https://tonies.com/fr-fr/tonies/peppa-pig/la-nouvelle-petite-soeur/,1,0,0,0
 11003537,Vice-Versa,disney-inside-out,Vice-Versa (1 et 2),fr-fr,audio-play,stock,656d3ff9-af33-4eef-a9b2-cf752637d758,https://tonies.com/fr-fr/tonies/disney-vice-versa/vice-versa-1-et-2/,1,0,0,0
 11003664,Bêtes De Champions,all-star-animals,Le Grand Tournoi De Foot,fr-fr,audio-play,stock,e73c40e3-c6ba-4086-bbf6-7b76ef647b2a,https://tonies.com/fr-fr/tonies/betes-de-champions/le-grand-tournoi-de-foot/,1,0,0,0
-11003816,Pokémon,bdca2572-8434-4369-8e7b-5eeabbb0bb1f,Bulbizarre,fr-fr,audio-play,stock,d49e4afc-db68-4014-87c7-7d079c8d93f7,https://tonies.com/fr-fr/tonies/pokemon/bulbizarre/,1,0,0,0
+11003816,Pokémon,bdca2572-8434-4369-8e7b-5eeabbb0bb1f,Bulbizarre,fr-fr,audio-play,stock,d49e4afc-db68-4014-87c7-7d079c8d93f7,https://tonies.com/fr-fr/tonies/pokemon/bulbizarre/,1,1,0,0
 11003818,Pokémon,bdca2572-8434-4369-8e7b-5eeabbb0bb1f,Salamèche,fr-fr,audio-play,stock,cb03ed56-c794-4273-b60f-295bea1f6d2e,https://tonies.com/fr-fr/tonies/pokemon/salameche/,1,0,0,0
-11003820,Pokémon,bdca2572-8434-4369-8e7b-5eeabbb0bb1f,Carapuce,fr-fr,audio-play,stock,f0cf90a9-9d12-4f9d-8544-361e393e5c90,https://tonies.com/fr-fr/tonies/pokemon/carapuce/,1,0,0,0
+11003820,Pokémon,bdca2572-8434-4369-8e7b-5eeabbb0bb1f,Carapuce,fr-fr,audio-play,stock,f0cf90a9-9d12-4f9d-8544-361e393e5c90,https://tonies.com/fr-fr/tonies/pokemon/carapuce/,1,1,0,0
 11003833,Sous l'océan,ocean-set,Coffret Mes Premiers Tonies - Sous L'Océan,fr-fr,audio-play-songs,stock,0ca4b8e0-caba-41c7-9fa9-d1494c77b64a,https://tonies.com/fr-fr/mes-premiers-tonies/sous-l-ocean/mes-premiers-tonies-sous-l-ocean/,1,0,0,0
 11003834,Fabuleuses Créatures,fabuleuses-creatures,Nori,fr-fr,audio-play,stock,dfe3a29b-62e2-493d-a28e-14f426462d5a,https://tonies.com/fr-fr/tonies/fabuleuses-creatures/nori/,1,0,0,0
 11003860,Mickey Et Ses Amis,disney-mickey-mouse-friends,Tonie-Câlin - Disney - Mickey,fr-fr,audio-play,stock,cb9c93a6-7e8f-41de-bb80-637475bd22b5,https://tonies.com/fr-fr/tonies-calins/disney-mickey-et-ses-amis/tonie-calin-disney-mickey/,1,0,0,0
