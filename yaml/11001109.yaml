@@ -31,6 +31,11 @@ data:
   - 27th November
   - Joke of The Day Jingle
   ids:
+  - audio-id: 1796861142
+    hash: 29bd19af45ed6f92b15b91b93a654c1098d76a1e
+    size: 23435241
+    tracks: 15
+    confidence: 1
   - audio-id: 1796774721
     hash: f6bf8888836b98975d7046b4ebd8fe08741743fd
     size: 23124802
