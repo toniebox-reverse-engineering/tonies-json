@@ -23,4 +23,9 @@ data:
   - Le micro magique (inclus les chansons "Je me sens au top !", "Le micro magique")
   - La boum de Bumbaloo (inclus les chansons "Tout ce que tu veux", "Pop corn", "Bumba
     Bumba")
-  ids: []
+  ids:
+  - audio-id: 1737534455
+    hash: 15b4510365e2c2f520b2ed01bf18f4355c4f2b63
+    size: 39045729
+    tracks: 6
+    confidence: 0
