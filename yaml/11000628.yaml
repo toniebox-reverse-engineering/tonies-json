@@ -30,4 +30,9 @@ data:
   - Petit Ours Brun aide son papa
   - Petit Ours Brun campe dans le jardin
   - Petit Ours Brun et son chat
-  ids: []
+  ids:
+  - audio-id: 1724827603
+    hash: 22239e559c17eb68db046b376a9d80829254a311
+    size: 44364922
+    tracks: 15
+    confidence: 0
