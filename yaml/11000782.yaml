@@ -31,6 +31,11 @@ data:
   - Thursday 3rd December
   - Today With Tonies Jingle
   ids:
+  - audio-id: 1797379523
+    hash: ba5a640426dd14308bc640cb65cea65a5623b5fc
+    size: 143470171
+    tracks: 15
+    confidence: 1
   - audio-id: 1797206743
     hash: e3e81b94d4524e32ad63cbe374cf2983632ea690
     size: 143560629
