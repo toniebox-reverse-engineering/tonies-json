@@ -15,6 +15,8 @@ data:
   web: https://tonies.com/en-gb/clever-tonies/joke-of-the-day/joke-of-the-day/
   shop-id: c31bee4a-d638-47da-b7c5-f27bd51ebb1d
   track-desc:
+  - 16th December
+  - 15th December
   - 14th December
   - 13th December
   - 12th December
@@ -27,8 +29,6 @@ data:
   - 5th December
   - 4th December
   - 3rd December
-  - 2nd December
-  - 1st December
   - Joke of The Day Jingle
   ids:
   - audio-id: 1797206743
