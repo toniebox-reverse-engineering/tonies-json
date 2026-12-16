@@ -28,6 +28,11 @@ data:
   - Der große Waldgeist 3
   - Der große Waldgeist 4
   ids:
+  - audio-id: 1797416192
+    hash: 919227f55150dec47f6c36e13c5ec0083526db6e
+    size: 44932540
+    tracks: 12
+    confidence: 1
   - audio-id: 1790759037
     hash: c04883a04551b54fe129b4564fe159c3b0006136
     size: 44924348
