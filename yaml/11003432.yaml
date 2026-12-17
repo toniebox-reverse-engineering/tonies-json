@@ -27,4 +27,19 @@ data:
   - Cheval - Tu entends le cheval ?
   - Cheval - Maman cheval et son poulain
   - Cheval - Au trot jusqu'au pommier (ambiance sonore et musique)
-  ids: []
+  ids:
+  - audio-id: 1756374124
+    hash: 9722c364d7284d62b7f65056244aa47d39830336
+    size: 9074429
+    tracks: 4
+    confidence: 0
+  - audio-id: 1756374062
+    hash: f8a02a8d9c420f2f7ee677c3c3ce9b9cee99c24f
+    size: 8980809
+    tracks: 4
+    confidence: 0
+  - audio-id: 1756374143
+    hash: 4628e97cff407faa260fb1bb46607162508b821e
+    size: 8824822
+    tracks: 4
+    confidence: 0
