@@ -1,0 +1,20 @@
+article: '2000011876'
+lock-data: false
+data:
+- series: Bauernhof Set
+  series-id: bauernhof-set
+  episode: Auf dem kleinen bunten Bauernhof - Das kleine Ferkel
+  release: 1797465600
+  language: de-de
+  category: audio-play-songs
+  runtime: 589
+  age: 2
+  origin: tunes
+  image: https://cdn.tonies.de/o/images/1_cd653081347ed0da80f922117b5c4d07506d31b00ad1f3db6d78ce33/3_k6JZf9dyqZvtrWfY/farm_set_auf_dem_kleinen_bunten_bauernhof_das__530x530.jpg
+  sample: https://cdn.tonies.de/o/audio_samples/434595285cf265e7a096c69817a0b11b22b99a1277199d041edac82e/audio_sample_mf_farm_pig.wav
+  web: https://tonies.com/de-de/audio-content/bauernhof-set/auf-dem-kleinen-bunten-bauernhof-ferkel/
+  shop-id: 2fcd0a63-1123-4437-92ae-c1c102090ee3
+  track-desc:
+  - Auf dem Bauernhof ist was los (Lied) ♫
+  - Hallo, ich bin das kleine Ferkel
+  ids: []

@@ -1,0 +1,21 @@
+article: '2000011875'
+lock-data: false
+data:
+- series: Bauernhof Set
+  series-id: bauernhof-set
+  episode: Auf dem kleinen bunten Bauernhof - Das kleine Fohlen
+  release: 1797465600
+  language: de-de
+  category: audio-play-songs
+  runtime: 895
+  age: 2
+  origin: tunes
+  image: https://cdn.tonies.de/o/images/1_14ec340db40b94831eee46257df661098997bd6c3cb7066188026a30/3_k6JZf9dyqZvtrWfY/farm_set_auf_dem_kleinen_bunten_bauernhof_das__530x530.jpg
+  sample: https://cdn.tonies.de/o/audio_samples/d8c38e7b4833ea5f8db306311ef0180e7f69b1dd2bb1903b88ddcac6/audio_sample_mf_farm_horse.wav
+  web: https://tonies.com/de-de/audio-content/bauernhof-set/auf-dem-kleinen-bunten-bauernhof-fohlen/
+  shop-id: e699a456-ae1d-40aa-9e40-76e2efd4a6f1
+  track-desc:
+  - Auf dem Bauernhof ist was los (Lied) ♫
+  - Hallo, ich bin das kleine Fohlen
+  - Morgens auf dem Bauernhof! (Ein Mitmach-Rätsel)
+  ids: []

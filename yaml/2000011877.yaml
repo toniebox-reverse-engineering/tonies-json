@@ -11,7 +11,7 @@ data:
   age: 2
   origin: tunes
   image: https://cdn.tonies.de/o/images/1_8340efff0a89537f44e606d644d7415ad143735383d3a9edd8513608/3_z5MpB~n5k2qqTPg9/farm_set_on_the_sunny_farm_the_little_calf_530x530.jpg
-  sample: null
+  sample: https://cdn.tonies.de/o/audio_samples/a62f38b9620ac1eb40ae50fbeecd5f3e2bda183e4235bc24d6fa72b1/little_calf_s_story_sample_05m.mp3
   web: https://tonies.com/en-gb/audio-content/farm-set/on-the-sunny-farm-cow/
   shop-id: 37b0c9fa-22cc-4c44-b5eb-c20d5048241e
   track-desc:
