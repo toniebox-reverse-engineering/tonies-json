@@ -12,7 +12,7 @@ data:
   origin: ''
   image: ''
   sample: ''
-  web: tonies-json-en-gb,
+  web: ''
   shop-id: ''
-  track-desc: ''
+  track-desc: tonies-json-en-gb,
   ids: []
