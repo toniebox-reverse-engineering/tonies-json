@@ -1,0 +1,21 @@
+article: '2000011877'
+lock-data: false
+data:
+- series: Farm Set
+  series-id: farm-set
+  episode: On The Sunny Farm - The Little Calf
+  release: 1797465600
+  language: en-gb
+  category: audio-play-songs
+  runtime: 998
+  age: 2
+  origin: tunes
+  image: https://cdn.tonies.de/o/images/1_8340efff0a89537f44e606d644d7415ad143735383d3a9edd8513608/3_z5MpB~n5k2qqTPg9/farm_set_on_the_sunny_farm_the_little_calf_530x530.jpg
+  sample: null
+  web: https://tonies.com/en-gb/audio-content/farm-set/on-the-sunny-farm-cow/
+  shop-id: 37b0c9fa-22cc-4c44-b5eb-c20d5048241e
+  track-desc:
+  - SONG - There's So Much Going On At the Farm ♫
+  - STORY - Little Calf's Story
+  - STORY - The Dear Old Tractor
+  ids: []
