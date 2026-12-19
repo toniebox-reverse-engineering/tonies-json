@@ -21,4 +21,9 @@ data:
   - Interlude
   - Paul, l'ours polaire
   - Conclusion
-  ids: []
+  ids:
+  - audio-id: 1758289271
+    hash: 75a9f144af458de40bf48425066419ad08ba72df
+    size: 36866531
+    tracks: 6
+    confidence: 1
