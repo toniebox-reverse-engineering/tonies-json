@@ -15,6 +15,7 @@ data:
   web: https://tonies.com/en-gb/clever-tonies/today-with-tonies/today-with-tonies/
   shop-id: a742a774-63b0-450f-8303-6552b3c99bc9
   track-desc:
+  - Sunday, December 20th
   - Saturday, December 19th
   - Friday, December 18th
   - Thursday, December 17th
@@ -28,7 +29,6 @@ data:
   - Wednesday, December 9th
   - Tuesday, December 8th
   - Monday, December 7th
-  - Sunday, December 6th
   - Today With Tonies Jingle
   ids:
   - audio-id: 1797638730
