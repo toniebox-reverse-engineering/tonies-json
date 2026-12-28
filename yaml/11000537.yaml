@@ -2,7 +2,7 @@ article: '11000537'
 lock-data: false
 data:
 - series: Thomas and Friends
-  series-id: thomas-and-friends
+  series-id: thomas-seine-freunde
   episode: 'All Engines Go: Thomas the Tank Engine'
   release: 1741824000
   language: en-gb
@@ -15,19 +15,15 @@ data:
   web: https://tonies.com/en-gb/tonies/thomas-and-friends/all-engines-go-thomas/
   shop-id: 1f87fc67-4ec3-42e8-a155-986314df5532
   track-desc:
-  - INTRO
-  - STORY Thomas Day Off
-  - STORY Race For The Sodor Cup
-  - INTERSTITAL 1
-  - STORY Dragon Run
-  - STORY Chasing Rainbows
-  - INTERSTITAL 2
-  - STORY A Quiet Delivery
-  - STORY Thomas Blasts Off
-  - INTERSTITAL 3
-  - STORY Rock Slide Warning
-  - STORY Christmas Tree Surprise
-  - INTERSTITAL 4
-  - STORY Nia's Balloon Blunder
-  - STORY The Promise Problem
+  - 01. INTRO
+  - 02. STORY - Thomas' Day Off
+  - 03. STORY - Race for the Sodor Cup
+  - 04. STORY - Dragon Run
+  - 05. STORY - Chasing Rainbows
+  - 06. STORY - A Quiet Delivery
+  - 07. STORY - Thomas Blasts Off
+  - 08. STORY - A Rockslide Warning
+  - 09. STORY - A Christmas Tree Surprise
+  - 10. STORY - Nia's Balloon Blunder
+  - 11. STORY - The Promise Problem
   ids: []
