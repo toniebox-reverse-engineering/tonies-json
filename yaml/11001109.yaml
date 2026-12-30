@@ -31,6 +31,11 @@ data:
   - 17th December
   - Joke of The Day Jingle
   ids:
+  - audio-id: 1798589130
+    hash: 9fe3f3dabc7d020165a1a8a4a428d2d37dff58a9
+    size: 18172662
+    tracks: 15
+    confidence: 1
   - audio-id: 1798502704
     hash: b7a51440fd63d5506c2446bb320d9dda534dc82d
     size: 18368060
