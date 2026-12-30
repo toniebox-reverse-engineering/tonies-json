@@ -1,0 +1,21 @@
+article: '11000584'
+lock-data: false
+data:
+- series: Les Légendaires
+  series-id: 6cd24f66-f303-4c19-a21b-9cf4fe1307ed
+  episode: Danaël
+  release: 1798675200
+  language: fr-fr
+  category: audio-play
+  runtime: 77
+  age: 7
+  origin: stock
+  image: https://images.cdn.europe-west1.gcp.commercetools.com/cffb5678-47af-495c-9f19-1c2ccfc5910c/51003497-Tonie_Shado-qmmuIDHR.png
+  sample: https://cdn.tonies.de/o/audio_samples/7a17d74a178948b23d276d71d59d7803b20623de7f2d2fac9cdd0147/11000584_00_les_legendaires_extrait.mp3
+  web: https://tonies.com/fr-fr/tonies/les-legendaires/danael/
+  shop-id: ec3d0c51-3ec8-48bf-85df-746aefa0c43e
+  track-desc:
+  - 'Les Légendaires : Danaël - Partie 1'
+  - 'Les Légendaires : Danaël - Partie 2'
+  - 'Les Légendaires : Danaël - Partie 3'
+  ids: []

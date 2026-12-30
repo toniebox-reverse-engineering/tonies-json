@@ -1,0 +1,30 @@
+article: '11004307'
+lock-data: false
+data:
+- series: Qui Que Quoi
+  series-id: qui-que-quoi
+  episode: Les Lettres
+  release: 1798675200
+  language: fr-fr
+  category: audio-play
+  runtime: 62
+  age: 3
+  origin: stock
+  image: https://images.cdn.europe-west1.gcp.commercetools.com/cffb5678-47af-495c-9f19-1c2ccfc5910c/51023240-Tonie_Shado-mIiAP5Oj.png
+  sample: https://cdn.tonies.de/o/audio_samples/4aa19e177df1b5d020805e6998048d19c412a1f4dc75789dab7c150d/11004307_00_qqq_les_lettres_extrait.mp3
+  web: https://tonies.com/fr-fr/tonies/qui-que-quoi/les-lettres/
+  shop-id: 3c7d2f03-534f-4b3d-8273-9583b367f199
+  track-desc:
+  - Générique
+  - Introduction
+  - Arrivée Au Pays Des Écritures
+  - La Rivière Des Voyelles Chantantes
+  - Bonjour Lettre Mystère
+  - La Montagne Aux Sommets Pointus
+  - La Tête Dans Les Nuages
+  - Le Marais Des Lettres Soufflées
+  - La Forêt Sifflante
+  - La Plage Des Lettres Perdues
+  - Le Palais Du Grand Livre Des Histoires Du Dodo
+  - Générique De Fin
+  ids: []
