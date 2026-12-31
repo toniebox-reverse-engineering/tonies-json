@@ -23,6 +23,11 @@ data:
   - Wenn das Stadion leise wird...
   - Outro
   ids:
+  - audio-id: 1798758018
+    hash: d06090dedf094c2e23c0a62d3bd9b0fc84808c01
+    size: 76764646
+    tracks: 11
+    confidence: 1
   - audio-id: 1797548434
     hash: ee80d45c8b788d14ffb67080fe5f6dc97b0b59c6
     size: 67444358
