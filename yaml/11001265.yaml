@@ -29,4 +29,9 @@ data:
   - Chapitre 12 - Le signe des sept
   - Chapitre 13 - Épilogue et longues oreilles
   - 'Bonus : La chanson de Stricta'
-  ids: []
+  ids:
+  - audio-id: 1764077787
+    hash: daec42629c5d1ebc1ba9e8d5e7894a7a6d52c983
+    size: 51852779
+    tracks: 14
+    confidence: 0
